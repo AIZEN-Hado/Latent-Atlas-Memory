@@ -1,0 +1,111 @@
+{
+  "synthetic_only": true,
+  "max_checks": 2,
+  "budget_units": 3,
+  "results": {
+    "truthful": {
+      "cheapest-fixed": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "greedy": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 16,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "diagnose-then-check": {
+        "detection_opportunities": 4,
+        "detected": 4,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "lookahead": {
+        "detection_opportunities": 4,
+        "detected": 4,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      }
+    },
+    "broad-affordable": {
+      "cheapest-fixed": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "greedy": {
+        "detection_opportunities": 4,
+        "detected": 4,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "diagnose-then-check": {
+        "detection_opportunities": 4,
+        "detected": 4,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "lookahead": {
+        "detection_opportunities": 4,
+        "detected": 4,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      }
+    },
+    "invisible-mirror": {
+      "cheapest-fixed": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "greedy": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 16,
+        "unexpected_evidence_fallbacks": 2
+      },
+      "diagnose-then-check": {
+        "detection_opportunities": 4,
+        "detected": 0,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 4
+      },
+      "lookahead": {
+        "detection_opportunities": 4,
+        "detected": 0,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 4
+      }
+    },
+    "explicit-no-signal": {
+      "cheapest-fixed": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 0
+      },
+      "greedy": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 16,
+        "unexpected_evidence_fallbacks": 4
+      },
+      "diagnose-then-check": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 6
+      },
+      "lookahead": {
+        "detection_opportunities": 4,
+        "detected": 2,
+        "cost_units": 18,
+        "unexpected_evidence_fallbacks": 6
+      }
+    }
+  }
+}
