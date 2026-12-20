@@ -1,0 +1,266 @@
+{
+  "click_pin": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "costs_are_simulated": true,
+  "summary": {
+    "fresh/broad=False": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      }
+    },
+    "fresh/broad=True": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      }
+    },
+    "preexisting/broad=False": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      }
+    },
+    "preexisting/broad=True": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      }
+    },
+    "stale-receipt/broad=False": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      }
+    },
+    "stale-receipt/broad=True": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 2,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 4,
+        "found_groups": 4,
+        "cost_units": 12
+      }
+    },
+    "two-failures/broad=False": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 4,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 4,
+        "cost_units": 8
+      }
+    },
+    "two-failures/broad=True": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 4,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 4,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 8,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 8,
+        "found_groups": 8,
+        "cost_units": 12
+      }
+    },
+    "clean-edit/broad=False": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 8
+      }
+    },
+    "clean-edit/broad=True": {
+      "fixed": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 8
+      },
+      "scope-only": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "revision-guarded": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 12
+      },
+      "broad-if-affordable": {
+        "trials": 4,
+        "affected_groups": 0,
+        "found_groups": 0,
+        "cost_units": 12
+      }
+    }
+  }
+}
