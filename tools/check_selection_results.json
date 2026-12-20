@@ -1,0 +1,127 @@
+{
+  "synthetic_only": true,
+  "budget_units": 2,
+  "one_check": true,
+  "results": {
+    "stable-mixed": {
+      "cheapest": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      },
+      "exact-retrieval": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 44,
+        "missed": 4,
+        "cost_units": 94
+      },
+      "full-replay": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 48,
+        "missed": 0,
+        "cost_units": 88
+      },
+      "compact-state": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 48,
+        "missed": 0,
+        "cost_units": 88
+      }
+    },
+    "one-combined": {
+      "cheapest": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      },
+      "exact-retrieval": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 40,
+        "missed": 8,
+        "cost_units": 98
+      },
+      "full-replay": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 40,
+        "missed": 8,
+        "cost_units": 98
+      },
+      "compact-state": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 40,
+        "missed": 8,
+        "cost_units": 98
+      }
+    },
+    "changed-revision": {
+      "cheapest": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      },
+      "exact-retrieval": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      },
+      "full-replay": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      },
+      "compact-state": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      }
+    },
+    "hidden-reversal": {
+      "cheapest": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 32,
+        "missed": 16,
+        "cost_units": 80
+      },
+      "exact-retrieval": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 28,
+        "missed": 20,
+        "cost_units": 94
+      },
+      "full-replay": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 16,
+        "missed": 32,
+        "cost_units": 88
+      },
+      "compact-state": {
+        "scenarios": 64,
+        "opportunities": 48,
+        "detected": 16,
+        "missed": 32,
+        "cost_units": 88
+      }
+    }
+  }
+}

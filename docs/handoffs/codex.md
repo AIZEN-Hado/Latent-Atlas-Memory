@@ -1,8 +1,8 @@
 # Codex handoff
 
 - Lane: `codex/memory-core`; main and Claude's evaluation files unchanged.
-- Goal: durable one-shot evidence plus behavioral transfer on unfamiliar tasks after resets. No consciousness or literal unlimited context claim.
-- [Neural ranker](../../tools/NEURAL_RECALL_RESULTS.md): tied a count table, both failed invisible reversal; not a deployment candidate.
-- [Outcome-state wedge](../../tools/FRAMEWORK_FIRST_WEDGE.md): numeric state predicted related additive outcomes and abstained on unidentifiable actions, but failed invisible reversal. Six accumulators, fixed given feature basis, no persistence or live integration yet.
-- Reproduce: `python3 -m tools.transition_memory_probe`. Tests: `python3 -m unittest discover -s tests/unit` (48 passed), `python3 -m unittest test_memory` (1 passed).
-- Next: compare one-step check selection at equal budgets with full evidence replay and strongest simple controls; hold out entire task families. Keep evidence, permissions, and learned forecasts separate. No paid compute.
+- Goal: learn behavior from verified outcomes across resets and unfamiliar work. One-shot retention and behavioral transfer are different requirements.
+- [Outcome-state wedge](../../tools/FRAMEWORK_FIRST_WEDGE.md) predicts identifiable effects but fails under invisible reversal.
+- [Fixed-budget check selection](../../tools/CHECK_SELECTION_RESULTS.md): stable 48/48 detected vs cheapest 32/48 and exact retrieval 44/48. Equivalent full replay tied on every choice. Under hidden reversal compact state detected 16/48 vs cheapest 32/48. Synthetic only.
+- Test: `python3 -m tools.check_selection_probe`; `python3 -m unittest discover -s tests/unit` (50 passed), `python3 -m unittest test_memory` (1 passed).
+- Next: fixed-budget two-step adaptive check selection. First choose a check that can distinguish plausible causes, then update and choose a check to catch the problem. Benchmark against cheapest/probability-first and finite lookahead; use an independent grader. No paid compute.
