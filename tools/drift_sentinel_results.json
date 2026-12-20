@@ -1,0 +1,187 @@
+{
+  "representative_reversal": {
+    "blocks": 500,
+    "cases": 40000,
+    "direction_counts": {
+      "-1": 462,
+      "0": 38,
+      "1": 0
+    },
+    "fresh_wins_over_fixed_blocks": 462,
+    "policies": {
+      "fixed": {
+        "cost": 0.0,
+        "detections": 19902,
+        "utility": 0.49755
+      },
+      "fresh_only": {
+        "cost": 3478.4,
+        "detections": 34879,
+        "utility": 0.785015
+      },
+      "history": {
+        "cost": 1600.0,
+        "detections": 3904,
+        "utility": 0.0576
+      },
+      "oracle": {
+        "cost": 1600.0,
+        "detections": 36096,
+        "utility": 0.8624
+      },
+      "sentinel_veto": {
+        "cost": 2000.0,
+        "detections": 19902,
+        "utility": 0.44755
+      }
+    }
+  },
+  "short_reversal": {
+    "blocks": 500,
+    "cases": 4000,
+    "direction_counts": {
+      "-1": 467,
+      "0": 33,
+      "1": 0
+    },
+    "fresh_wins_over_fixed_blocks": 107,
+    "policies": {
+      "fixed": {
+        "cost": 0.0,
+        "detections": 2017,
+        "utility": 0.50425
+      },
+      "fresh_only": {
+        "cost": 2149.44,
+        "detections": 3497,
+        "utility": 0.33689
+      },
+      "history": {
+        "cost": 160.0,
+        "detections": 391,
+        "utility": 0.05775
+      },
+      "oracle": {
+        "cost": 160.0,
+        "detections": 3609,
+        "utility": 0.86225
+      },
+      "sentinel_veto": {
+        "cost": 2000.0,
+        "detections": 2017,
+        "utility": 0.00425
+      }
+    }
+  },
+  "stable": {
+    "blocks": 500,
+    "cases": 40000,
+    "direction_counts": {
+      "-1": 0,
+      "0": 32,
+      "1": 468
+    },
+    "fresh_wins_over_fixed_blocks": 468,
+    "policies": {
+      "fixed": {
+        "cost": 0.0,
+        "detections": 19902,
+        "utility": 0.49755
+      },
+      "fresh_only": {
+        "cost": 3497.6,
+        "detections": 34940,
+        "utility": 0.78606
+      },
+      "history": {
+        "cost": 1600.0,
+        "detections": 35974,
+        "utility": 0.85935
+      },
+      "oracle": {
+        "cost": 1600.0,
+        "detections": 35974,
+        "utility": 0.85935
+      },
+      "sentinel_veto": {
+        "cost": 3497.6,
+        "detections": 34940,
+        "utility": 0.78606
+      }
+    }
+  },
+  "unrepresentative_control": {
+    "blocks": 500,
+    "cases": 40000,
+    "direction_counts": {
+      "-1": 0,
+      "0": 32,
+      "1": 468
+    },
+    "fresh_wins_over_fixed_blocks": 0,
+    "policies": {
+      "fixed": {
+        "cost": 0.0,
+        "detections": 19902,
+        "utility": 0.49755
+      },
+      "fresh_only": {
+        "cost": 3497.6,
+        "detections": 4923,
+        "utility": 0.035635
+      },
+      "history": {
+        "cost": 1600.0,
+        "detections": 3904,
+        "utility": 0.0576
+      },
+      "oracle": {
+        "cost": 1600.0,
+        "detections": 36096,
+        "utility": 0.8624
+      },
+      "sentinel_veto": {
+        "cost": 3497.6,
+        "detections": 4923,
+        "utility": 0.035635
+      }
+    }
+  },
+  "weak_current_cue": {
+    "blocks": 500,
+    "cases": 40000,
+    "direction_counts": {
+      "-1": 3,
+      "0": 490,
+      "1": 7
+    },
+    "fresh_wins_over_fixed_blocks": 2,
+    "policies": {
+      "fixed": {
+        "cost": 0.0,
+        "detections": 19902,
+        "utility": 0.49755
+      },
+      "fresh_only": {
+        "cost": 2032.0,
+        "detections": 19931,
+        "utility": 0.447475
+      },
+      "history": {
+        "cost": 1600.0,
+        "detections": 20042,
+        "utility": 0.46105
+      },
+      "oracle": {
+        "cost": 0.0,
+        "detections": 19902,
+        "utility": 0.49755
+      },
+      "sentinel_veto": {
+        "cost": 2022.4,
+        "detections": 19928,
+        "utility": 0.44764
+      }
+    }
+  }
+}
