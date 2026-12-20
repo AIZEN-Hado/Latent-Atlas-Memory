@@ -1,8 +1,8 @@
 # Codex handoff
 
-- Lane: `codex/memory-core`; main and the evaluation lane are unchanged.
-- Implemented: typed `Evidence`, `Query`, `Recall`, and `State` in `atlas/`.
-- Contract: trusted ingest supplies verification and exact input provenance. Read policy checks the workspace and each evidence scope on every recall. Inaccessible evidence is not surfaced by ID or stale-state hints.
-- Verified with `python3 -m unittest discover -s tests/unit -v` and `python3 -m unittest test_memory -v`.
-- Limits: exact caller-provided inputs only; no inferred conditions, semantic retrieval, permission store, or model benchmark. Authorization changes during a single in-flight read are the adapter's responsibility.
-- Next: agree on the evaluator adapter, then implement candidate-condition inference with a chronological held-out split.
+- Lane: `codex/memory-core`. Evaluation lane and main are unchanged.
+- Exact engine: `atlas/store.py` persists verified, input-bound evidence and rechecks source access at recall.
+- Experimental interface for evaluation: `atlas.conditions.fit(outcomes, fields)`; each `Outcome(workspace, fields, passed)` describes a verified attempt for one lesson. `model.predict(fields)` returns advisory `True`, `False`, or `None` (abstain). It is not wired into Store or allowed to replace verification.
+- Commands: `python3 -m unittest discover -s tests/unit -v` (11 passed); `python3 -m unittest test_memory -v` (1 passed); `python3 -m tools.probe_conditions`.
+- Results: see [condition probe](../../tools/CONDITION_PROBE.md). Rules tied exact-feature nearest recall on stable fixtures; disagreed or abstained on ambiguous clues; failed under an invisible shift. No real model, semantic feature extraction, or GPU.
+- Next: independently freeze features and hold out entire repos and later timelines; compare matched-budget learning and retrieval baselines. On the engine side, prototype rechecking a proposed transfer locally and dropping the advisory rule on counterevidence.
