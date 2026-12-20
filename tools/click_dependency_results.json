@@ -1,0 +1,326 @@
+{
+  "pin": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "assigned_cost_units": true,
+  "summary": {
+    "fresh-direct/broad=False": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      }
+    },
+    "fresh-direct/broad=True": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      }
+    },
+    "fresh-helper-only/broad=False": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      }
+    },
+    "fresh-helper-only/broad=True": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      }
+    },
+    "helper-and-cosmetic/broad=False": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 0,
+        "possible": 2,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      }
+    },
+    "helper-and-cosmetic/broad=True": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 0,
+        "possible": 2,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      }
+    },
+    "preexisting-helper/broad=False": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "ast-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "dependency": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "declared": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "broad-first": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      }
+    },
+    "preexisting-helper/broad=True": {
+      "fixed": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "ast-direct": {
+        "found": 1,
+        "possible": 2,
+        "cost": 4
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 2,
+        "possible": 2,
+        "cost": 6
+      }
+    },
+    "two-regressions/broad=False": {
+      "fixed": {
+        "found": 2,
+        "possible": 4,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 2,
+        "possible": 4,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 2,
+        "possible": 4,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 2,
+        "possible": 4,
+        "cost": 6
+      },
+      "declared": {
+        "found": 2,
+        "possible": 4,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 2,
+        "possible": 4,
+        "cost": 4
+      }
+    },
+    "two-regressions/broad=True": {
+      "fixed": {
+        "found": 2,
+        "possible": 4,
+        "cost": 4
+      },
+      "text-direct": {
+        "found": 2,
+        "possible": 4,
+        "cost": 6
+      },
+      "ast-direct": {
+        "found": 2,
+        "possible": 4,
+        "cost": 6
+      },
+      "dependency": {
+        "found": 4,
+        "possible": 4,
+        "cost": 6
+      },
+      "declared": {
+        "found": 4,
+        "possible": 4,
+        "cost": 6
+      },
+      "broad-first": {
+        "found": 4,
+        "possible": 4,
+        "cost": 6
+      }
+    }
+  }
+}
