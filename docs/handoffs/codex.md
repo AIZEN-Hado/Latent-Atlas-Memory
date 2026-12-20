@@ -1,7 +1,8 @@
 # Codex handoff
 
 - Lane: `codex/memory-core`; main and evaluation lane unchanged.
-- [Frozen gate](../../tools/MODEL_CAPABILITY_GATE.md): 0.5B scored 0/4, 1.5B scored 1/4. The earlier 3B run lost its transient workspace before a score was recovered. Do not infer a score.
-- [3B reproduction](../../tools/RUN_3B_GATE.md): pinned public weight with verified ranges and full digest. CPU-only run restarted. Publish scores only after verification.
-- [History-dependent pilot](../../tools/HISTORY_NECESSITY_PROTOCOL.md): matched and swapped observations under indistinguishable task inputs. `python3 -m tools.history_pair_smoke` validates the toy pair (2/2 matched, 1/2 none, 0/2 swapped); no model result.
-- Next: report the unchanged 3B gate and any diagnostic replay; then freeze independently held-out history-dependent pairs and compare matched budgets.
+- [3B result](../../tools/3B_CAPABILITY_RESULT.md): 2/4, below fixed gate; 1.5B 1/4, 0.5B 0/4. No new scored memory comparison.
+- [3B reproduction](../../tools/RUN_3B_GATE.md): verified ranges and full publisher digest, CPU only.
+- [History-dependent pilot](../../tools/HISTORY_NECESSITY_PROTOCOL.md): scripted pair validated 2/2 matched, 1/2 none, 0/2 swapped. Not a language-model result.
+- Tests: `python3 -m unittest discover -s tests/unit` (40 passed); `python3 -m unittest test_memory` (1 passed).
+- Next: freeze new development cases, test a syntax-constrained adapter versus current response format with the same 3B model, then activate matched-history testing only after qualification.
