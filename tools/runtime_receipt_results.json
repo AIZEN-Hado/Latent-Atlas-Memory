@@ -1,0 +1,554 @@
+{
+  "pin": "43d3b04725ab9731727fb1126e35980c62f32377",
+  "repeat_timings": 5,
+  "check_opportunities": 12,
+  "summary": {
+    "source-only": {
+      "stale_passes": 3,
+      "checks_run": 0,
+      "checks_reused": 12,
+      "time_samples_ms": [
+        0.021,
+        0.007,
+        0.007,
+        0.007,
+        0.25
+      ],
+      "median_reuse_phase_ms": 0.007
+    },
+    "observed-files": {
+      "stale_passes": 1,
+      "checks_run": 2,
+      "checks_reused": 10,
+      "time_samples_ms": [
+        316.332,
+        430.088,
+        340.635,
+        435.706,
+        201.078
+      ],
+      "median_reuse_phase_ms": 340.635
+    },
+    "observed-files+explicit-env": {
+      "stale_passes": 0,
+      "checks_run": 3,
+      "checks_reused": 9,
+      "time_samples_ms": [
+        679.276,
+        682.779,
+        454.794,
+        385.409,
+        500.117
+      ],
+      "median_reuse_phase_ms": 500.117
+    },
+    "coarse-all-inputs": {
+      "stale_passes": 0,
+      "checks_run": 10,
+      "checks_reused": 2,
+      "time_samples_ms": [
+        1896.205,
+        2064.621,
+        2398.461,
+        2321.709,
+        2165.869
+      ],
+      "median_reuse_phase_ms": 2165.869
+    },
+    "always-rerun": {
+      "stale_passes": 0,
+      "checks_run": 12,
+      "checks_reused": 0,
+      "time_samples_ms": [
+        2473.867,
+        2884.954,
+        2823.438,
+        2499.267,
+        2602.506
+      ],
+      "median_reuse_phase_ms": 2602.506
+    }
+  },
+  "cases": [
+    {
+      "case": "unchanged",
+      "group": "alert",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "info",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "alert",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "info",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "alert",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": false
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "info",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "selector-change",
+      "group": "alert",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": false
+    },
+    {
+      "case": "selector-change",
+      "group": "info",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "alert",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": false
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "info",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "alert",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "info",
+      "arm": "source-only",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "alert",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "info",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "alert",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "info",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "alert",
+      "arm": "observed-files",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "info",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "selector-change",
+      "group": "alert",
+      "arm": "observed-files",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "selector-change",
+      "group": "info",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "alert",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": false
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "info",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "alert",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "info",
+      "arm": "observed-files",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "alert",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "info",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "alert",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "info",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "alert",
+      "arm": "observed-files+explicit-env",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "info",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "selector-change",
+      "group": "alert",
+      "arm": "observed-files+explicit-env",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "selector-change",
+      "group": "info",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "alert",
+      "arm": "observed-files+explicit-env",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "info",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "alert",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "info",
+      "arm": "observed-files+explicit-env",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "alert",
+      "arm": "coarse-all-inputs",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "info",
+      "arm": "coarse-all-inputs",
+      "ran": false,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "alert",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "info",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "alert",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "info",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "selector-change",
+      "group": "alert",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "selector-change",
+      "group": "info",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "alert",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "info",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "alert",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "info",
+      "arm": "coarse-all-inputs",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "alert",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "info",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "alert",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated-file",
+      "group": "info",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "alert",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "runtime-theme-edit",
+      "group": "info",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "selector-change",
+      "group": "alert",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "selector-change",
+      "group": "info",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "alert",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "unobserved-environment",
+      "group": "info",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "alert",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unread-theme-edit",
+      "group": "info",
+      "arm": "always-rerun",
+      "ran": true,
+      "returned_pass": true,
+      "actual_pass": true
+    }
+  ]
+}
