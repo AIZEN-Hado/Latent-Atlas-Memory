@@ -1,0 +1,148 @@
+{
+  "model": "qwen-coder-3b",
+  "singleton_control_passed": true,
+  "summary": {
+    "json": {
+      "usable": 2,
+      "passed": 0,
+      "tasks": 4,
+      "gate_pass": false
+    },
+    "grammar": {
+      "usable": 4,
+      "passed": 0,
+      "tasks": 4,
+      "gate_pass": false
+    }
+  },
+  "rows": [
+    {
+      "task": "inclusive_span",
+      "arm": "json",
+      "status": "invalid",
+      "expression": null,
+      "checks_passed": 0,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 109,
+        "total_tokens": 127,
+        "prompt_tokens_details": {
+          "cached_tokens": 77
+        }
+      }
+    },
+    {
+      "task": "inclusive_span",
+      "arm": "grammar",
+      "status": "valid",
+      "expression": "int(max(0, abs(end - start)))",
+      "checks_passed": 0,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 109,
+        "total_tokens": 124,
+        "prompt_tokens_details": {
+          "cached_tokens": 108
+        }
+      }
+    },
+    {
+      "task": "distance_outside",
+      "arm": "grammar",
+      "status": "valid",
+      "expression": "min(abs(value - low), abs(value - high))",
+      "checks_passed": 3,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 116,
+        "total_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 78
+        }
+      }
+    },
+    {
+      "task": "distance_outside",
+      "arm": "json",
+      "status": "valid",
+      "expression": "abs(value - min(low, high))",
+      "checks_passed": 2,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 116,
+        "total_tokens": 133,
+        "prompt_tokens_details": {
+          "cached_tokens": 115
+        }
+      }
+    },
+    {
+      "task": "shorter_first",
+      "arm": "json",
+      "status": "invalid",
+      "expression": null,
+      "checks_passed": 0,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 107,
+        "total_tokens": 124,
+        "prompt_tokens_details": {
+          "cached_tokens": 78
+        }
+      }
+    },
+    {
+      "task": "shorter_first",
+      "arm": "grammar",
+      "status": "valid",
+      "expression": "min(first, second)",
+      "checks_passed": 3,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 107,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 106
+        }
+      }
+    },
+    {
+      "task": "one_above",
+      "arm": "grammar",
+      "status": "valid",
+      "expression": "(left > threshold) or (right > threshold)",
+      "checks_passed": 3,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 112,
+        "total_tokens": 128,
+        "prompt_tokens_details": {
+          "cached_tokens": 77
+        }
+      }
+    },
+    {
+      "task": "one_above",
+      "arm": "json",
+      "status": "valid",
+      "expression": "(left > threshold) or (right > threshold)",
+      "checks_passed": 3,
+      "task_passed": false,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 112,
+        "total_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      }
+    }
+  ]
+}
