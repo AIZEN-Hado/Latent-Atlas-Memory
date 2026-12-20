@@ -1,0 +1,42 @@
+{
+  "Textualize/rich": {
+    "tag": "v13.9.4",
+    "sha": "43d3b04725ab9731727fb1126e35980c62f32377"
+  },
+  "encode/httpx": {
+    "tag": "0.28.1",
+    "sha": "26d48e0634e6ee9cdc0533996db289ce4b430177"
+  },
+  "fastapi/fastapi": {
+    "tag": "0.115.8",
+    "sha": "7128971f1d61e2e1e6f220a5f66baa925b635278"
+  },
+  "pallets/click": {
+    "tag": "8.1.8",
+    "sha": "934813e4d421071a1b3db3973c02fe2721359a6e"
+  },
+  "psf/black": {
+    "tag": "25.1.0",
+    "sha": "8a737e727ac5ab2f1d4cf5876720ed276dc8dc4b"
+  },
+  "psf/requests": {
+    "tag": "v2.32.3",
+    "sha": "0e322af87745eff34caffe4df68456ebc20d9068"
+  },
+  "pydantic/pydantic": {
+    "tag": "v2.10.6",
+    "sha": "df05e69a8a3fb37628a0e3a33518ca0425334bc9"
+  },
+  "pypa/packaging": {
+    "tag": "24.2",
+    "sha": "d8e3b31b734926ebbcaff654279f6855a73e052f"
+  },
+  "python-attrs/attrs": {
+    "tag": "25.1.0",
+    "sha": "fbff14eeaf817e4b34e9c5727c8d546dc118a346"
+  },
+  "urllib3/urllib3": {
+    "tag": "2.3.0",
+    "sha": "2f68c5363ef632d73dd4d9300289d7ce5ff275b4"
+  }
+}
