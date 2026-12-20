@@ -1,0 +1,109 @@
+{
+  "pin": "43d3b04725ab9731727fb1126e35980c62f32377",
+  "distinct_reader_process_per_case": true,
+  "totals": {
+    "reused": 8,
+    "stale_passes": 0,
+    "live_checks": 6
+  },
+  "cases": [
+    {
+      "case": "unchanged",
+      "group": "alert",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unchanged",
+      "group": "info",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated",
+      "group": "alert",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "unrelated",
+      "group": "info",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "theme-edited",
+      "group": "alert",
+      "reused": false,
+      "passed": false,
+      "actual_pass": false
+    },
+    {
+      "case": "theme-edited",
+      "group": "info",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "selector-edited",
+      "group": "alert",
+      "reused": false,
+      "passed": false,
+      "actual_pass": false
+    },
+    {
+      "case": "selector-edited",
+      "group": "info",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "environment-edited",
+      "group": "alert",
+      "reused": false,
+      "passed": false,
+      "actual_pass": false
+    },
+    {
+      "case": "environment-edited",
+      "group": "info",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "environment-unknown",
+      "group": "alert",
+      "reused": false,
+      "passed": false,
+      "actual_pass": false
+    },
+    {
+      "case": "environment-unknown",
+      "group": "info",
+      "reused": true,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "receipt-permission-revoked",
+      "group": "alert",
+      "reused": false,
+      "passed": true,
+      "actual_pass": true
+    },
+    {
+      "case": "receipt-permission-revoked",
+      "group": "info",
+      "reused": false,
+      "passed": true,
+      "actual_pass": true
+    }
+  ]
+}

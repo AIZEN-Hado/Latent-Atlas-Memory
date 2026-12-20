@@ -1,8 +1,8 @@
 # Codex handoff
 
 - Lane: `codex/memory-core`; main and Claude's evaluation files unchanged.
-- Goal: learn transferable behavior from verified experience, with durable one-shot evidence and fixed-budget evaluation. Reuse and prediction must stay separate.
-- [Runtime input test](../../tools/RUNTIME_RECEIPT_RESULTS.md): real Rich source plus controlled fixture changes. File observation alone missed an environment override. Explicit binding reran 3/12, zero stale passes, 500 ms median vs 2,603 ms always rerun. Five timings; limited fixture, not global safety or learning.
-- Run `python3 -m tools.runtime_receipts_probe`. Tests: `python3 -m unittest discover -s tests/unit` (59 passed), `python3 -m unittest test_memory` (1 passed).
-- Next: wire a versioned receipt into persisted reuse behind conservative coverage and verifier requirements. Test in a fresh process with changed inputs, missing/undeclared input rejection, and setup-inclusive cost. Keep referrals from learned scoring advisory.
-- No GPU, new accounts, or spending.
+- Fixed goal: one-shot evidence plus transferable behavior across tasks, not a larger transcript or an unverified breakthrough claim.
+- [Runtime input study](../../tools/RUNTIME_RECEIPT_RESULTS.md): file observation alone missed an environment override. Explicit binding prevented that stale pass in pinned Rich.
+- [Persisted receipt probe](../../tools/PERSISTED_RECEIPT_RESULTS.md): fresh processes, 8 reused/6 live/0 stale. Contract binds declared values exactly and fails closed for unknown, changed, conflicting or inaccessible evidence. Not automatic dependency discovery.
+- Tests: `python3 -m unittest discover -s tests/unit` (62 passed), `python3 -m unittest test_memory` (1 passed). Reproduce: `python3 -m tools.persisted_receipt_probe`.
+- Next: connect outcome state, check selector, and persisted receipts in one pilot. Measure comparable decisions across restart versus strongest simple replay, keep independent scorers, and test a drift or missing-input case. No paid compute.
