@@ -1,0 +1,62 @@
+{
+  "synthetic_only": true,
+  "cases_per_shape": 4,
+  "scores": {
+    "one-observation": {
+      "global-prior": {
+        "wrong": 2,
+        "correct": 2
+      },
+      "exact-action": {
+        "abstain": 4
+      },
+      "numerical-state": {
+        "correct": 4
+      }
+    },
+    "full-rank-mixed": {
+      "global-prior": {
+        "wrong": 4
+      },
+      "exact-action": {
+        "abstain": 4
+      },
+      "numerical-state": {
+        "correct": 4
+      }
+    },
+    "unknown-direction": {
+      "global-prior": {
+        "wrong": 4
+      },
+      "exact-action": {
+        "abstain": 4
+      },
+      "numerical-state": {
+        "abstain": 4
+      }
+    },
+    "changed-context": {
+      "global-prior": {
+        "wrong": 4
+      },
+      "exact-action": {
+        "abstain": 4
+      },
+      "numerical-state": {
+        "abstain": 4
+      }
+    },
+    "invisible-reversal": {
+      "global-prior": {
+        "wrong": 4
+      },
+      "exact-action": {
+        "abstain": 4
+      },
+      "numerical-state": {
+        "wrong": 4
+      }
+    }
+  }
+}
