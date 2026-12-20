@@ -1,0 +1,196 @@
+{
+  "pin": "43d3b04725ab9731727fb1126e35980c62f32377",
+  "per_recovery_budget": 1,
+  "rows": [
+    {
+      "scenario": "unchanged",
+      "arm": "fixed",
+      "spent": 0,
+      "detections": 0,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "unchanged",
+      "arm": "outcome-state",
+      "spent": 0,
+      "detections": 0,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "both-invalidated-alert-fails",
+      "arm": "fixed",
+      "spent": 1,
+      "detections": 0,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "both-invalidated-alert-fails",
+      "arm": "outcome-state",
+      "spent": 1,
+      "detections": 1,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "both-invalidated-info-fails",
+      "arm": "fixed",
+      "spent": 1,
+      "detections": 1,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "both-invalidated-info-fails",
+      "arm": "outcome-state",
+      "spent": 1,
+      "detections": 0,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "unknown-env",
+      "arm": "fixed",
+      "spent": 1,
+      "detections": 1,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "unknown-env",
+      "arm": "outcome-state",
+      "spent": 1,
+      "detections": 1,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "no-live-authorization",
+      "arm": "fixed",
+      "spent": 0,
+      "detections": 0,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-not-authorized",
+          "receipt_written": false
+        }
+      ]
+    },
+    {
+      "scenario": "no-live-authorization",
+      "arm": "outcome-state",
+      "spent": 0,
+      "detections": 0,
+      "stale_passes": 0,
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-not-authorized",
+          "receipt_written": false
+        }
+      ]
+    }
+  ]
+}

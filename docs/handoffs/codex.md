@@ -1,8 +1,7 @@
 # Codex handoff
 
 - Lane: `codex/memory-core`; main and Claude's evaluation files unchanged.
-- Fixed goal: one-shot evidence plus transferable behavior across tasks, not a larger transcript or an unverified breakthrough claim.
-- [Runtime input study](../../tools/RUNTIME_RECEIPT_RESULTS.md): file observation alone missed an environment override. Explicit binding prevented that stale pass in pinned Rich.
-- [Persisted receipt probe](../../tools/PERSISTED_RECEIPT_RESULTS.md): fresh processes, 8 reused/6 live/0 stale. Contract binds declared values exactly and fails closed for unknown, changed, conflicting or inaccessible evidence. Not automatic dependency discovery.
-- Tests: `python3 -m unittest discover -s tests/unit` (62 passed), `python3 -m unittest test_memory` (1 passed). Reproduce: `python3 -m tools.persisted_receipt_probe`.
-- Next: connect outcome state, check selector, and persisted receipts in one pilot. Measure comparable decisions across restart versus strongest simple replay, keep independent scorers, and test a drift or missing-input case. No paid compute.
+- Goal: durable one-shot evidence plus transferable behavior across tasks; same context/check budget, no unsupported breakthrough claim.
+- [Integrated restart loop](../../tools/CHECK_LOOP_RESULTS.md): receipts verify skips; learned state orders only authorized checks. Fixed and learned each found 2 failures in 5 controlled Rich cases, 0 stale passes. Learner caught earlier-regime failure and missed reversal. No net gain.
+- Reproduce: `python3 -m tools.check_loop_restart_probe`. Tests: `python3 -m unittest discover -s tests/unit` (66 passed), `python3 -m unittest test_memory` (1 passed).
+- Next: use live regime evidence before ranking, add equal-budget diagnostic and stateless/full-replay controls, hold out task families, and verify no stale acceptance. No GPU or paid compute.
