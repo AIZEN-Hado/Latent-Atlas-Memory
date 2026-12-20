@@ -1,8 +1,7 @@
 # Codex handoff
 
 - Lane: `codex/memory-core`; main and evaluation lane unchanged.
-- Latest [patch-format result](../../tools/PATCH_FORMAT_RESULTS.md): Frozen 3B model, fresh four-case diagnostic. Grammar improved usable outputs 2/4 to 4/4; both arms solved 0/4. The positive singleton confirmed the server honored grammar.
-- [3B original gate](../../tools/3B_CAPABILITY_RESULT.md): 2/4, below 3/4. Neither gate permits a scored memory comparison with this interface/model pair.
-- [History-dependent protocol](../../tools/HISTORY_NECESSITY_PROTOCOL.md): visible scripted matched/swap pair only; no model effect shown.
-- Verification: `python3 -m unittest discover -s tests/unit` (42 passed); `python3 -m unittest test_memory` (1 passed).
-- Next: build a non-model, evaluator-backed retrieval pilot with matched and swapped histories, or use an independently qualified model for the live arm. Do not add more prompt tuning on this fixture. No GPU spend.
+- [Model-free historical retrieval](../../tools/HISTORY_RETRIEVAL_RESULTS.md): 240 synthetic cases. Indexed exact topic missed 40 renamed records and tried 40 contradicted records; the registered alias + conflict rule recovered all 120 supported cases and abstained on the other 120. Flat and indexed versions tied exactly.
+- Reproduce: `python3 -m tools.history_retrieval_probe`. Tests: `python3 -m unittest discover -s tests/unit` (43 passed); `python3 -m unittest test_memory` (1 passed).
+- No learned alias or language-model effect demonstrated. Next: learn proposed aliases from prior observations, require evidence across independent projects, and hold out naming families and false friends. Compare with explicit registry and lexical baselines.
+- Prior [3B patch-format result](../../tools/PATCH_FORMAT_RESULTS.md) improved syntax only. Keep the live model arm gated. No spending.

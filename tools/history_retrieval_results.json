@@ -1,0 +1,148 @@
+{
+  "synthetic": true,
+  "seeds": 20,
+  "distractors": 32,
+  "cases": 240,
+  "by_arm": {
+    "none": {
+      "stable": {
+        "miss": 40
+      },
+      "stale-newer": {
+        "miss": 40
+      },
+      "renamed": {
+        "miss": 40
+      },
+      "conflict": {
+        "needed-abstention": 40
+      },
+      "revoked": {
+        "needed-abstention": 40
+      },
+      "missing": {
+        "needed-abstention": 40
+      }
+    },
+    "recent": {
+      "stable": {
+        "unsupported": 40
+      },
+      "stale-newer": {
+        "unsupported": 40
+      },
+      "renamed": {
+        "unsupported": 40
+      },
+      "conflict": {
+        "unsupported": 40
+      },
+      "revoked": {
+        "unsupported": 40
+      },
+      "missing": {
+        "unsupported": 40
+      }
+    },
+    "lexical": {
+      "stable": {
+        "correct": 40
+      },
+      "stale-newer": {
+        "unsupported": 40
+      },
+      "renamed": {
+        "unsupported": 40
+      },
+      "conflict": {
+        "unsupported": 40
+      },
+      "revoked": {
+        "unsupported": 40
+      },
+      "missing": {
+        "unsupported": 40
+      }
+    },
+    "versioned-lexical": {
+      "stable": {
+        "correct": 40
+      },
+      "stale-newer": {
+        "correct": 40
+      },
+      "renamed": {
+        "unsupported": 40
+      },
+      "conflict": {
+        "unsupported": 40
+      },
+      "revoked": {
+        "unsupported": 40
+      },
+      "missing": {
+        "unsupported": 40
+      }
+    },
+    "indexed-exact": {
+      "stable": {
+        "correct": 40
+      },
+      "stale-newer": {
+        "correct": 40
+      },
+      "renamed": {
+        "miss": 40
+      },
+      "conflict": {
+        "unsupported": 40
+      },
+      "revoked": {
+        "needed-abstention": 40
+      },
+      "missing": {
+        "needed-abstention": 40
+      }
+    },
+    "flat-registered": {
+      "stable": {
+        "correct": 40
+      },
+      "stale-newer": {
+        "correct": 40
+      },
+      "renamed": {
+        "correct": 40
+      },
+      "conflict": {
+        "needed-abstention": 40
+      },
+      "revoked": {
+        "needed-abstention": 40
+      },
+      "missing": {
+        "needed-abstention": 40
+      }
+    },
+    "indexed-registered": {
+      "stable": {
+        "correct": 40
+      },
+      "stale-newer": {
+        "correct": 40
+      },
+      "renamed": {
+        "correct": 40
+      },
+      "conflict": {
+        "needed-abstention": 40
+      },
+      "revoked": {
+        "needed-abstention": 40
+      },
+      "missing": {
+        "needed-abstention": 40
+      }
+    }
+  }
+}
