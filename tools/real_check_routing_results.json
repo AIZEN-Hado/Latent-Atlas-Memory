@@ -1,0 +1,1040 @@
+{
+  "arms": {
+    "all-direct": {
+      "checks_with_fallback": 32,
+      "fallback_hits": 12,
+      "fallback_ms": {
+        "median": 4.68359275,
+        "samples": [
+          5.276447,
+          3.46885,
+          4.68359275,
+          6.12848375,
+          4.322976,
+          8.8342695,
+          4.12268775
+        ]
+      },
+      "first_hits": 8,
+      "first_ms": {
+        "median": 6.20632025,
+        "samples": [
+          9.8401715,
+          26.383594,
+          5.9544585,
+          6.51942775,
+          3.513995,
+          6.20632025,
+          4.598302
+        ]
+      },
+      "rows": [
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        }
+      ]
+    },
+    "direct": {
+      "checks_with_fallback": 24,
+      "fallback_hits": 12,
+      "fallback_ms": {
+        "median": 4.68946125,
+        "samples": [
+          5.70732675,
+          2.56109075,
+          4.2241875,
+          4.6112515,
+          6.153024,
+          4.96030375,
+          4.68946125
+        ]
+      },
+      "first_hits": 8,
+      "first_ms": {
+        "median": 2.08553275,
+        "samples": [
+          5.5769975,
+          5.69434875,
+          1.8954795,
+          1.9379345,
+          1.743556,
+          2.08553275,
+          2.41247825
+        ]
+      },
+      "rows": [
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        }
+      ]
+    },
+    "expanded": {
+      "checks_with_fallback": 20,
+      "fallback_hits": 12,
+      "fallback_ms": {
+        "median": 10.06654,
+        "samples": [
+          10.06654,
+          7.703287,
+          12.81140925,
+          8.93903425,
+          14.39782675,
+          24.0602635,
+          7.10568175
+        ]
+      },
+      "first_hits": 12,
+      "first_ms": {
+        "median": 7.439325,
+        "samples": [
+          14.9402065,
+          8.90471725,
+          9.08568025,
+          7.203353,
+          7.20165725,
+          7.439325,
+          5.96850875
+        ]
+      },
+      "rows": [
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        }
+      ]
+    },
+    "history": {
+      "checks_with_fallback": 20,
+      "fallback_hits": 12,
+      "fallback_ms": {
+        "median": 8.3147935,
+        "samples": [
+          7.26134725,
+          7.17452375,
+          7.57760525,
+          8.75795325,
+          8.3147935,
+          11.33947475,
+          9.84427775
+        ]
+      },
+      "first_hits": 12,
+      "first_ms": {
+        "median": 8.501152,
+        "samples": [
+          15.413879,
+          8.92832175,
+          11.718714,
+          6.219786,
+          6.42480675,
+          8.501152,
+          8.053519
+        ]
+      },
+      "rows": [
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        }
+      ]
+    },
+    "raw": {
+      "checks_with_fallback": 24,
+      "fallback_hits": 12,
+      "fallback_ms": {
+        "median": 9.2055235,
+        "samples": [
+          7.6047265,
+          11.706834,
+          9.27070625,
+          7.654107,
+          9.2055235,
+          12.64490325,
+          8.3455815
+        ]
+      },
+      "first_hits": 8,
+      "first_ms": {
+        "median": 9.65828625,
+        "samples": [
+          11.69424525,
+          12.4253635,
+          20.7577215,
+          5.761042,
+          6.5497345,
+          7.767518,
+          9.65828625
+        ]
+      },
+      "rows": [
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        }
+      ]
+    },
+    "selector": {
+      "checks_with_fallback": 22,
+      "fallback_hits": 12,
+      "fallback_ms": {
+        "median": 4.3725395,
+        "samples": [
+          3.881084,
+          2.9945295,
+          4.3725395,
+          6.154678,
+          8.213672,
+          5.3550675,
+          3.0349605
+        ]
+      },
+      "first_hits": 10,
+      "first_ms": {
+        "median": 3.8216495,
+        "samples": [
+          5.34972225,
+          3.62859825,
+          4.203987,
+          3.8216495,
+          3.5516135,
+          4.125855,
+          3.543318
+        ]
+      },
+      "rows": [
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "literal"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 2,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "interpolation"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "route"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        },
+        {
+          "any_hit": false,
+          "checks_with_fallback": 2,
+          "expected_failures": [],
+          "first_hit": false,
+          "group": "environment"
+        },
+        {
+          "any_hit": true,
+          "checks_with_fallback": 1,
+          "expected_failures": [
+            "alert",
+            "info"
+          ],
+          "first_hit": true,
+          "group": "environment"
+        }
+      ]
+    }
+  },
+  "failing_incidents": 12,
+  "held_out_choices": {
+    "environment": "expanded",
+    "interpolation": "expanded",
+    "literal": "expanded",
+    "route": "expanded"
+  },
+  "pin": "43d3b04725ab9731727fb1126e35980c62f32377",
+  "python": "3.12.16",
+  "training_ms_four_folds": 42.873691
+}
