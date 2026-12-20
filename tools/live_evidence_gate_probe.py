@@ -1,6 +1,7 @@
 """Current evidence versus historical priority on the restartable Rich loop."""
 import argparse
 from configparser import ConfigParser, Error as ConfigError
+from dataclasses import asdict
 import json
 from pathlib import Path
 import subprocess
@@ -72,7 +73,9 @@ def child(arm, package, baseline, root, db, *flags):
     r = subprocess.run([sys.executable, "-m", "tools.live_evidence_gate_probe", "--worker", arm,
                         "--package", str(package), "--baseline", str(baseline),
                         "--root", str(root), "--database", str(db), *map(str, flags)],
-                       capture_output=True, check=True, timeout=30, text=True)
+                       capture_output=True, timeout=30, text=True)
+    if r.returncode:
+        raise RuntimeError(f"worker {arm} failed: {r.stderr.strip()}")
     return json.loads(r.stdout)
 
 
