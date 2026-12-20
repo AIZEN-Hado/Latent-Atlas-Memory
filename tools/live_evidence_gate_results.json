@@ -1,0 +1,636 @@
+{
+  "source": "43d3b04725ab9731727fb1126e35980c62f32377",
+  "budget_units": 3,
+  "trials": [
+    {
+      "case": "unchanged",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        }
+      ],
+      "spent": 0,
+      "cost": 0,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "unchanged",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        }
+      ],
+      "spent": 0,
+      "cost": 0,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "unchanged",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        }
+      ],
+      "spent": 0,
+      "cost": 1,
+      "hints": {
+        "info": "unchanged",
+        "alert": "unchanged"
+      },
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "unchanged",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "alert",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        }
+      ],
+      "spent": 0,
+      "cost": 1,
+      "hints": {
+        "info": "unchanged",
+        "alert": "unchanged"
+      },
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "alert-regime",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "alert-regime",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "alert-regime",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "unchanged",
+        "alert": "modified"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "alert-regime",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "unchanged",
+        "alert": "modified"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "info-regime",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "info-regime",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "info-regime",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "modified",
+        "alert": "unchanged"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "info-regime",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "modified",
+        "alert": "unchanged"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-info-fails",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-info-fails",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-info-fails",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "modified",
+        "alert": "modified"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-info-fails",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "modified",
+        "alert": "modified"
+      },
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-alert-fails",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-alert-fails",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-alert-fails",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "modified",
+        "alert": "modified"
+      },
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "ambiguous-alert-fails",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "modified",
+        "alert": "modified"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "misleading-preview",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "live-fail",
+          "receipt_written": true
+        },
+        {
+          "job": "alert",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "misleading-preview",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "misleading-preview",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "unchanged",
+        "alert": "modified"
+      },
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "misleading-preview",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "alert",
+          "status": "live-pass",
+          "receipt_written": true
+        },
+        {
+          "job": "info",
+          "status": "budget-deferred",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "unchanged",
+        "alert": "modified"
+      },
+      "detected": 0,
+      "stale_passes": 0
+    },
+    {
+      "case": "unknown-override",
+      "policy": "fixed",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "unknown-override",
+      "policy": "history-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 2,
+      "hints": {},
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "unknown-override",
+      "policy": "current-only",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "unchanged",
+        "alert": "unknown"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    },
+    {
+      "case": "unknown-override",
+      "policy": "current+history",
+      "results": [
+        {
+          "job": "info",
+          "status": "verified-cache-pass",
+          "receipt_written": false
+        },
+        {
+          "job": "alert",
+          "status": "live-fail",
+          "receipt_written": false
+        }
+      ],
+      "spent": 2,
+      "cost": 3,
+      "hints": {
+        "info": "unchanged",
+        "alert": "unknown"
+      },
+      "detected": 1,
+      "stale_passes": 0
+    }
+  ]
+}
