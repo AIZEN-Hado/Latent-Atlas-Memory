@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "train_cases": 96,
+  "test_cases_per_partition": 160,
+  "scores": {
+    "stable": {
+      "recent": {
+        "helpful_top1": 89,
+        "wrong_top1": 71
+      },
+      "linear": {
+        "helpful_top1": 80,
+        "wrong_top1": 80
+      },
+      "frequency": {
+        "helpful_top1": 160,
+        "wrong_top1": 0
+      },
+      "neural-73": {
+        "helpful_top1": 160,
+        "wrong_top1": 0
+      },
+      "neural-91": {
+        "helpful_top1": 160,
+        "wrong_top1": 0
+      },
+      "neural-137": {
+        "helpful_top1": 160,
+        "wrong_top1": 0
+      }
+    },
+    "hidden-reversal": {
+      "recent": {
+        "helpful_top1": 68,
+        "wrong_top1": 92
+      },
+      "linear": {
+        "helpful_top1": 80,
+        "wrong_top1": 80
+      },
+      "frequency": {
+        "helpful_top1": 0,
+        "wrong_top1": 160
+      },
+      "neural-73": {
+        "helpful_top1": 0,
+        "wrong_top1": 160
+      },
+      "neural-91": {
+        "helpful_top1": 0,
+        "wrong_top1": 160
+      },
+      "neural-137": {
+        "helpful_top1": 0,
+        "wrong_top1": 160
+      }
+    }
+  }
+}
