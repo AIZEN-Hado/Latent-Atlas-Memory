@@ -1,0 +1,427 @@
+{
+  "cases": [
+    {
+      "active": [
+        "explicit",
+        "default"
+      ],
+      "mode": "ConfigParser",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": true
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient",
+        "default"
+      ],
+      "mode": "ConfigParser",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": true
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient"
+      ],
+      "mode": "ConfigParser",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": true
+        },
+        "exact-record": {
+          "action": "explicit",
+          "success": true
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "ambient",
+        "default"
+      ],
+      "mode": "ConfigParser",
+      "policies": {
+        "archive-replay": {
+          "action": "ambient",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "ambient",
+          "success": true
+        },
+        "exact-record": {
+          "action": "ambient",
+          "success": true
+        },
+        "fixed-forward": {
+          "action": "ambient",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "default"
+      ],
+      "mode": "ChainMap ordinary",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": true
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient",
+        "default"
+      ],
+      "mode": "ChainMap ordinary",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": true
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient"
+      ],
+      "mode": "ChainMap ordinary",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": true
+        },
+        "exact-record": {
+          "action": "explicit",
+          "success": true
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "ambient",
+        "default"
+      ],
+      "mode": "ChainMap ordinary",
+      "policies": {
+        "archive-replay": {
+          "action": "ambient",
+          "success": true
+        },
+        "compiled-state": {
+          "action": "ambient",
+          "success": true
+        },
+        "exact-record": {
+          "action": "ambient",
+          "success": true
+        },
+        "fixed-forward": {
+          "action": "ambient",
+          "success": true
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "default"
+      ],
+      "mode": "ChainMap visible override",
+      "policies": {
+        "archive-replay": {
+          "action": null,
+          "success": null
+        },
+        "compiled-state": {
+          "action": null,
+          "success": null
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient",
+        "default"
+      ],
+      "mode": "ChainMap visible override",
+      "policies": {
+        "archive-replay": {
+          "action": null,
+          "success": null
+        },
+        "compiled-state": {
+          "action": null,
+          "success": null
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient"
+      ],
+      "mode": "ChainMap visible override",
+      "policies": {
+        "archive-replay": {
+          "action": null,
+          "success": null
+        },
+        "compiled-state": {
+          "action": null,
+          "success": null
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "ambient",
+        "default"
+      ],
+      "mode": "ChainMap visible override",
+      "policies": {
+        "archive-replay": {
+          "action": null,
+          "success": null
+        },
+        "compiled-state": {
+          "action": null,
+          "success": null
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "ambient",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "default"
+      ],
+      "mode": "ChainMap invisible override",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": false
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": false
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient",
+        "default"
+      ],
+      "mode": "ChainMap invisible override",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": false
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": false
+        },
+        "exact-record": {
+          "action": null,
+          "success": null
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "explicit",
+        "ambient"
+      ],
+      "mode": "ChainMap invisible override",
+      "policies": {
+        "archive-replay": {
+          "action": "explicit",
+          "success": false
+        },
+        "compiled-state": {
+          "action": "explicit",
+          "success": false
+        },
+        "exact-record": {
+          "action": "explicit",
+          "success": false
+        },
+        "fixed-forward": {
+          "action": "explicit",
+          "success": false
+        }
+      }
+    },
+    {
+      "active": [
+        "ambient",
+        "default"
+      ],
+      "mode": "ChainMap invisible override",
+      "policies": {
+        "archive-replay": {
+          "action": "ambient",
+          "success": false
+        },
+        "compiled-state": {
+          "action": "ambient",
+          "success": false
+        },
+        "exact-record": {
+          "action": "ambient",
+          "success": false
+        },
+        "fixed-forward": {
+          "action": "ambient",
+          "success": false
+        }
+      }
+    }
+  ],
+  "click_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "evidence": [
+    [
+      "ordinary",
+      "explicit",
+      "ambient"
+    ],
+    [
+      "ordinary",
+      "ambient",
+      "default"
+    ]
+  ],
+  "python": "3.12.16",
+  "state_rows": [
+    6,
+    4,
+    0
+  ]
+}
