@@ -63,6 +63,8 @@ class Store:
             );
             CREATE INDEX IF NOT EXISTS episode_lookup
                 ON episode(workspace, topic, verified, inputs);
+            CREATE INDEX IF NOT EXISTS episode_scope_lookup
+                ON episode(workspace, topic, verified, scope, inputs);
         """)
 
     def close(self) -> None:
@@ -105,13 +107,43 @@ class Store:
             if len(claim) + len(event_id) > q.max_chars:
                 return Recall(State.APPLICABLE, truncated=True)
             return Recall(State.APPLICABLE, claim, event_id)
-        old = self._db.execute("""
-            SELECT DISTINCT scope FROM episode
-            WHERE workspace=? AND topic=? AND verified=1 AND inputs<>?
-        """, (q.workspace, q.topic, key))
-        if any(self._can_read(q.workspace, scope) for (scope,) in old):
+        if self._has_readable_stale(q, key):
             return Recall(State.STALE)
         return Recall(State.UNKNOWN)
+
+    def _has_readable_stale(self, q: Query, key: str) -> bool:
+        # Jump to the next distinct scope by its covering index. Scanning all
+        # mismatched episodes would make an inaccessible archive a slow miss.
+        last = ""  # record() requires a nonempty scope.
+        for _ in range(32):
+            row = self._db.execute("""
+                SELECT scope FROM episode
+                WHERE workspace=? AND topic=? AND verified=1 AND scope>?
+                ORDER BY scope LIMIT 1
+            """, (q.workspace, q.topic, last)).fetchone()
+            if row is None:
+                return False
+            last = row[0]
+            if not self._can_read(q.workspace, last):
+                continue
+            bindings = (q.workspace, q.topic, last, key)
+            # Two indexed ranges express inequality without scanning matches.
+            for op in ("<", ">"):
+                row = self._db.execute(f"""
+                    SELECT 1 FROM episode
+                    WHERE workspace=? AND topic=? AND verified=1 AND scope=? AND inputs{op}?
+                    LIMIT 1
+                """, bindings).fetchone()
+                if row is not None:
+                    return True
+        # At high scope cardinality, a single covering scan avoids one SQL
+        # round trip per scope. The range starts after all scopes seen above.
+        remaining = self._db.execute("""
+            SELECT DISTINCT scope FROM episode INDEXED BY episode_scope_lookup
+            WHERE workspace=? AND topic=? AND verified=1 AND scope>? AND inputs<>?
+            ORDER BY scope
+        """, (q.workspace, q.topic, last, key))
+        return any(self._can_read(q.workspace, scope) for (scope,) in remaining)
 
     def history(self, evidence_id: str) -> Evidence | None:
         """Do not distinguish absent evidence from inaccessible evidence."""
