@@ -1,9 +1,8 @@
 # Codex handoff
 
-- Lane: `codex/memory-core`. Main and independent evaluation lane unchanged.
+- Lane: `codex/memory-core`; main and independent evaluation lane unchanged.
 - Exact verified recall: `atlas/store.py`. Advisory learning: `atlas/conditions.py`. Snapshot-bound local check adapter: `atlas/verify.py`. No production integration.
-- Latest engine probe: [check ordering on pinned real repos](../../tools/CHECK_ORDER_PROBE.md); 10 public repositories, 5 grammar targets, entire owners held out of training.
-- Reproduce: `python3 -W ignore::SyntaxWarning -m tools.probe_check_order`; add `--library-only` for sensitivity. [Per-trial counts](../../tools/check_order_results.csv).
-- All orderings preserved parse verdicts. On broad scope, smallest-first used 52.82 MB versus 53.53 MB for contextual history; library-only tied on bytes. Keep learned ordering out of the default path.
-- Tests: `python3 -m unittest discover -s tests/unit` (19 passed); `python3 -m unittest test_memory` (1 passed).
-- Next: freeze the adapter contract and evaluate cold-start versus recovered agents on tasks that require prior incidents or exceptions; fixed per-call budget, sealed holdout, measure success and repeated work. No model benchmark or GPU spend yet.
+- [Restart pilot](../../tools/RESTART_RECOVERY_PILOT.md) specifies the planned paired same-model trial on real tasks, with budgets, holdout, and an applicability ablation.
+- [CPU smoke](../../tools/RESTART_SMOKE_RESULTS.md): 12 toy cases, three arms, 36 trials per runner. Exact scope scored 12/12 with a scripted chooser but 6/12 with Qwen Coder 0.5B, tied with no memory and lexical. The model chose identity in all scored trials; positive controls returned all four instructed actions. Not a real-repo or learning result.
+- Verify: `python3 -m unittest discover -s tests/unit` (22 passed); `python3 -m unittest test_memory` (1 passed); `python3 -m tools.restart_dry_run`.
+- Next: use actual benign repair tasks across pinned repositories and verified prior failure evidence, without embedding the answer. Test whether a model that can solve controls translates memory into decisions before any spend.
