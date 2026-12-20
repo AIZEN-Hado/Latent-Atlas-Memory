@@ -1,0 +1,138 @@
+{
+  "synthetic_only": true,
+  "utility": "detection minus diagnostic cost",
+  "cases": [
+    {
+      "case": "trustworthy-cheap",
+      "calibration_pairs": 512,
+      "calibration_gain": 0.3945,
+      "lower_net_gain": 0.1864,
+      "selected": "diagnostic",
+      "fixed_only": {
+        "detections": 235,
+        "trials": 500,
+        "utility_per_trial": 0.47
+      },
+      "always_diagnostic": {
+        "detections": 450,
+        "trials": 500,
+        "utility_per_trial": 0.8
+      },
+      "gated": {
+        "detections": 450,
+        "trials": 500,
+        "utility_per_trial": 0.8
+      }
+    },
+    {
+      "case": "too-little-evidence",
+      "calibration_pairs": 24,
+      "calibration_gain": 0.3333,
+      "lower_net_gain": -0.2663,
+      "selected": "fixed",
+      "fixed_only": {
+        "detections": 246,
+        "trials": 500,
+        "utility_per_trial": 0.492
+      },
+      "always_diagnostic": {
+        "detections": 453,
+        "trials": 500,
+        "utility_per_trial": 0.806
+      },
+      "gated": {
+        "detections": 246,
+        "trials": 500,
+        "utility_per_trial": 0.492
+      }
+    },
+    {
+      "case": "cost-exceeds-return",
+      "calibration_pairs": 512,
+      "calibration_gain": 0.3887,
+      "lower_net_gain": -0.2695,
+      "selected": "fixed",
+      "fixed_only": {
+        "detections": 250,
+        "trials": 500,
+        "utility_per_trial": 0.5
+      },
+      "always_diagnostic": {
+        "detections": 451,
+        "trials": 500,
+        "utility_per_trial": 0.352
+      },
+      "gated": {
+        "detections": 250,
+        "trials": 500,
+        "utility_per_trial": 0.5
+      }
+    },
+    {
+      "case": "strong-fixed-prior",
+      "calibration_pairs": 512,
+      "calibration_gain": -0.0352,
+      "lower_net_gain": -0.2433,
+      "selected": "fixed",
+      "fixed_only": {
+        "detections": 485,
+        "trials": 500,
+        "utility_per_trial": 0.97
+      },
+      "always_diagnostic": {
+        "detections": 440,
+        "trials": 500,
+        "utility_per_trial": 0.78
+      },
+      "gated": {
+        "detections": 485,
+        "trials": 500,
+        "utility_per_trial": 0.97
+      }
+    },
+    {
+      "case": "visible-regime-change",
+      "calibration_pairs": 512,
+      "calibration_gain": 0.4336,
+      "lower_net_gain": 0.2254,
+      "selected": "fixed",
+      "fixed_only": {
+        "detections": 265,
+        "trials": 500,
+        "utility_per_trial": 0.53
+      },
+      "always_diagnostic": {
+        "detections": 52,
+        "trials": 500,
+        "utility_per_trial": 0.004
+      },
+      "gated": {
+        "detections": 265,
+        "trials": 500,
+        "utility_per_trial": 0.53
+      }
+    },
+    {
+      "case": "invisible-regime-change",
+      "calibration_pairs": 512,
+      "calibration_gain": 0.416,
+      "lower_net_gain": 0.2078,
+      "selected": "diagnostic",
+      "fixed_only": {
+        "detections": 253,
+        "trials": 500,
+        "utility_per_trial": 0.506
+      },
+      "always_diagnostic": {
+        "detections": 42,
+        "trials": 500,
+        "utility_per_trial": -0.016
+      },
+      "gated": {
+        "detections": 42,
+        "trials": 500,
+        "utility_per_trial": -0.016
+      }
+    }
+  ]
+}
