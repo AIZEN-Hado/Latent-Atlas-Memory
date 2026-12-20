@@ -1,8 +1,7 @@
 # Codex handoff
 
 - Lane: `codex/memory-core`; main and evaluation lane unchanged.
-- [Rich and attrs replay](../../tools/CROSS_REPO_RESTART_RESULTS.md): Qwen Coder 0.5B solved neither with or without verified negative evidence; answer-supplied controls passed.
-- [Frozen model gate](../../tools/MODEL_CAPABILITY_GATE.md) at `a0a7705aaab673f8c3ee6c70b09767e8c909a1ad`, [results](../../tools/MODEL_CAPABILITY_RESULTS.md): 0.5B scored 0/4, 1.5B scored 1/4. Neither qualified. No scored 1.5B memory comparisons were run.
-- Qwen Coder 1.5B Q4_K_M artifact verified against publisher digest and run on CPU. Post-hoc diagnostics found actual constraint and output-form failures; do not modify the frozen gate on these cases and call it a clean pass.
-- Commands: `python3 -m unittest discover -s tests/unit` (37 passed); `python3 -m unittest test_memory` (1 passed); `python3 -m tools.model_capability_gate --model ALIAS`.
-- Next: keep the gate unchanged for a stronger local model, then use blinded, history-necessary cases at matched budgets if it qualifies. No GPU or paid compute.
+- [Frozen gate](../../tools/MODEL_CAPABILITY_GATE.md): 0.5B scored 0/4, 1.5B scored 1/4. The earlier 3B run lost its transient workspace before a score was recovered. Do not infer a score.
+- [3B reproduction](../../tools/RUN_3B_GATE.md): pinned public weight with verified ranges and full digest. CPU-only run restarted. Publish scores only after verification.
+- [History-dependent pilot](../../tools/HISTORY_NECESSITY_PROTOCOL.md): matched and swapped observations under indistinguishable task inputs. `python3 -m tools.history_pair_smoke` validates the toy pair (2/2 matched, 1/2 none, 0/2 swapped); no model result.
+- Next: report the unchanged 3B gate and any diagnostic replay; then freeze independently held-out history-dependent pairs and compare matched budgets.
