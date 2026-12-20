@@ -1,0 +1,236 @@
+{
+  "32": {
+    "abstentions": 356,
+    "events": 1024,
+    "medians": {
+      "compiled": {
+        "build_ms": 8.147838,
+        "cached_ms": 1.425333,
+        "disk_bytes": 32768,
+        "first_ms": 0.211237,
+        "read_ms": 10.245939,
+        "update_ms": 1.104108
+      },
+      "indexed": {
+        "build_ms": 6.673163,
+        "cached_ms": 1.608899,
+        "disk_bytes": 28672,
+        "first_ms": 0.598466,
+        "read_ms": 16.649349,
+        "update_ms": 1.221529
+      }
+    },
+    "queries_per_phase": 512,
+    "samples": {
+      "compiled": [
+        {
+          "build_ms": 8.147838,
+          "cached_ms": 0.977441,
+          "disk_bytes": 32768,
+          "first_ms": 0.677205,
+          "read_ms": 10.245939,
+          "update_ms": 1.062901
+        },
+        {
+          "build_ms": 11.714158,
+          "cached_ms": 2.792697,
+          "disk_bytes": 32768,
+          "first_ms": 0.211237,
+          "read_ms": 14.891969,
+          "update_ms": 5.367865
+        },
+        {
+          "build_ms": 6.030293,
+          "cached_ms": 1.425333,
+          "disk_bytes": 32768,
+          "first_ms": 0.140805,
+          "read_ms": 6.704638,
+          "update_ms": 1.104108
+        }
+      ],
+      "indexed": [
+        {
+          "build_ms": 6.673163,
+          "cached_ms": 1.608899,
+          "disk_bytes": 28672,
+          "first_ms": 0.141847,
+          "read_ms": 14.53311,
+          "update_ms": 0.846794
+        },
+        {
+          "build_ms": 6.754055,
+          "cached_ms": 1.076737,
+          "disk_bytes": 28672,
+          "first_ms": 0.598466,
+          "read_ms": 16.649349,
+          "update_ms": 1.664794
+        },
+        {
+          "build_ms": 4.354377,
+          "cached_ms": 2.085185,
+          "disk_bytes": 28672,
+          "first_ms": 0.902672,
+          "read_ms": 23.368692,
+          "update_ms": 1.221529
+        }
+      ]
+    },
+    "verified_decisions": 156
+  },
+  "512": {
+    "abstentions": 304,
+    "events": 16384,
+    "medians": {
+      "compiled": {
+        "build_ms": 125.6369,
+        "cached_ms": 3.164808,
+        "disk_bytes": 290816,
+        "first_ms": 0.315434,
+        "read_ms": 8.446822,
+        "update_ms": 21.716051
+      },
+      "indexed": {
+        "build_ms": 68.50743,
+        "cached_ms": 4.098335,
+        "disk_bytes": 278528,
+        "first_ms": 0.150985,
+        "read_ms": 11.997396,
+        "update_ms": 2.443189
+      }
+    },
+    "queries_per_phase": 512,
+    "samples": {
+      "compiled": [
+        {
+          "build_ms": 175.982031,
+          "cached_ms": 3.164808,
+          "disk_bytes": 290816,
+          "first_ms": 0.54174,
+          "read_ms": 7.738608,
+          "update_ms": 21.716051
+        },
+        {
+          "build_ms": 116.578252,
+          "cached_ms": 2.726612,
+          "disk_bytes": 290816,
+          "first_ms": 0.315434,
+          "read_ms": 8.446822,
+          "update_ms": 14.86273
+        },
+        {
+          "build_ms": 125.6369,
+          "cached_ms": 4.250641,
+          "disk_bytes": 290816,
+          "first_ms": 0.207009,
+          "read_ms": 23.046302,
+          "update_ms": 25.546354
+        }
+      ],
+      "indexed": [
+        {
+          "build_ms": 65.550196,
+          "cached_ms": 2.47546,
+          "disk_bytes": 278528,
+          "first_ms": 0.139573,
+          "read_ms": 11.997396,
+          "update_ms": 2.077822
+        },
+        {
+          "build_ms": 71.546387,
+          "cached_ms": 5.52144,
+          "disk_bytes": 278528,
+          "first_ms": 0.407548,
+          "read_ms": 11.980489,
+          "update_ms": 2.443189
+        },
+        {
+          "build_ms": 68.50743,
+          "cached_ms": 4.098335,
+          "disk_bytes": 278528,
+          "first_ms": 0.150985,
+          "read_ms": 13.192235,
+          "update_ms": 2.484697
+        }
+      ]
+    },
+    "verified_decisions": 208
+  },
+  "4096": {
+    "abstentions": 328,
+    "events": 131072,
+    "medians": {
+      "compiled": {
+        "build_ms": 946.947069,
+        "cached_ms": 2.784963,
+        "disk_bytes": 2387968,
+        "first_ms": 0.245012,
+        "read_ms": 12.039726,
+        "update_ms": 133.131472
+      },
+      "indexed": {
+        "build_ms": 874.773962,
+        "cached_ms": 6.181707,
+        "disk_bytes": 2314240,
+        "first_ms": 0.257745,
+        "read_ms": 35.651121,
+        "update_ms": 33.415676
+      }
+    },
+    "queries_per_phase": 512,
+    "samples": {
+      "compiled": [
+        {
+          "build_ms": 1432.349589,
+          "cached_ms": 4.796751,
+          "disk_bytes": 2387968,
+          "first_ms": 0.245012,
+          "read_ms": 12.039726,
+          "update_ms": 150.778097
+        },
+        {
+          "build_ms": 946.947069,
+          "cached_ms": 2.784963,
+          "disk_bytes": 2387968,
+          "first_ms": 0.598907,
+          "read_ms": 12.133762,
+          "update_ms": 131.482502
+        },
+        {
+          "build_ms": 859.387451,
+          "cached_ms": 2.11929,
+          "disk_bytes": 2387968,
+          "first_ms": 0.236585,
+          "read_ms": 5.383785,
+          "update_ms": 133.131472
+        }
+      ],
+      "indexed": [
+        {
+          "build_ms": 1715.400215,
+          "cached_ms": 4.089198,
+          "disk_bytes": 2314240,
+          "first_ms": 0.410263,
+          "read_ms": 35.651121,
+          "update_ms": 42.07512
+        },
+        {
+          "build_ms": 874.773962,
+          "cached_ms": 30.82478,
+          "disk_bytes": 2314240,
+          "first_ms": 0.257745,
+          "read_ms": 40.213349,
+          "update_ms": 33.415676
+        },
+        {
+          "build_ms": 710.087061,
+          "cached_ms": 6.181707,
+          "disk_bytes": 2314240,
+          "first_ms": 0.237077,
+          "read_ms": 8.02603,
+          "update_ms": 27.658384
+        }
+      ]
+    },
+    "verified_decisions": 184
+  }
+}

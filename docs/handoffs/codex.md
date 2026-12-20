@@ -1,7 +1,7 @@
 # Codex handoff
 
-- Lane: `codex/memory-core`; main and Claude evaluation files unchanged.
-- Fixed goal: learn transferable behavior from verified outcomes beyond one context window.
-- [One-action transfer](../../tools/PRECEDENCE_TRANSFER_RESULTS.md): state composed two verified Click edges, tied full replay and ordinary fixed ordering, and failed under invisible scope drift. Keep it advisory.
-- Reproduce: `python3 -m tools.precedence_transfer_probe`. Tests: `python3 -m unittest discover -s tests/unit` (77), `python3 -m unittest test_memory` (1).
-- Next: compare compact state and indexed replay on cold starts over growing revision-tagged histories. Measure build, update, checkpoint and query costs with output and abstention parity. Exact receipts remain sole reuse authority.
+- Lane: `codex/memory-core`; engine prototype and CPU comparison complete. Main and Claude evaluation files unchanged.
+- [Prototype closeout](../../tools/PROTOTYPE_CLOSEOUT.md): keep exact evidence and verified receipts; learned decision layers remain experimental.
+- [Indexed replay finish](../../tools/INDEXED_REPLAY_RESULTS.md): equal outputs across all three sizes; materializing is an optional read-heavy tradeoff, not a default.
+- Reproduce: `python3 -m tools.indexed_replay_probe`; 77 unit + 1 starter test passed. Precedence output reproduced byte-for-byte.
+- Independent evaluation gate: the same capable fixed agent, unfamiliar held-out incidents, identical budgets, retrieval vs Atlas and ablation. No breakthrough claim, no autonomous paid work.
