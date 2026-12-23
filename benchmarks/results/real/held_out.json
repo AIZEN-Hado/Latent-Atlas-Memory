@@ -1,0 +1,2274 @@
+{
+ "counted": [
+  "scipy",
+  "scikit-learn",
+  "xarray",
+  "sympy",
+  "scikit-image",
+  "statsmodels",
+  "astropy",
+  "biopython",
+  "pyarrow",
+  "geopandas"
+ ],
+ "not_counted": {
+  "dask": 2,
+  "shapely": 6
+ },
+ "zero_runs_vs_trusting": [
+  0.22,
+  0.116,
+  0.355
+ ],
+ "wrongly_withheld": 0.897,
+ "zero_runs_vs_rivals_running_10": {
+  "oldest": [
+   0.321,
+   0.165,
+   0.528
+  ],
+  "warned_first": [
+   0.377,
+   0.198,
+   0.607
+  ],
+  "similar_to_failures": [
+   0.341,
+   0.186,
+   0.544
+  ]
+ },
+ "vs_text_names": {
+  "0": [
+   0.499,
+   0.339,
+   0.708
+  ],
+  "0.05": [
+   0.495,
+   0.327,
+   0.721
+  ],
+  "0.1": [
+   0.505,
+   0.34,
+   0.721
+  ]
+ },
+ "notices_and_causes_add": {
+  "0.05": [
+   0.918,
+   0.84,
+   0.989
+  ],
+  "0.1": [
+   0.868,
+   0.76,
+   0.977
+  ]
+ },
+ "gate": {
+  "1 zero runs at least halves silent breakage": true,
+  "2 zero runs beats every rival re-running 10%": true,
+  "3 tracing beats a text check, both with no runs": true
+ },
+ "missing": [],
+ "libraries": {
+  "scipy": {
+   "random@0": {
+    "exposure": 3.069767441860465,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 2.5440413035886977,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 2.2076290979553788,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 1.6324043731889037,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 3.069767441860465,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 2.4962559979779506,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 2.0610662157540225,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 1.235414016658836,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 3.069767441860465,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 2.3888452813951466,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 1.8833712242866643,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 0.8638720189921667,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 3.0423589983618067,
+    "wrong": 0.5998080614203455
+   },
+   "distrust_warned@0.05": {
+    "exposure": 2.355194299320522,
+    "wrong": 0.7247064224750673
+   },
+   "distrust_warned@0.1": {
+    "exposure": 1.8053742685756742,
+    "wrong": 0.8159671325924984
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.8350756007220003,
+    "wrong": 1.0756903612169753
+   },
+   "text_names@0": {
+    "exposure": 1.233396584440228,
+    "wrong": 0.09596928982725528
+   },
+   "text_names@0.05": {
+    "exposure": 0.9795929649337026,
+    "wrong": 0.08637236084452975
+   },
+   "text_names@0.1": {
+    "exposure": 0.7199327835863751,
+    "wrong": 0.08637236084452975
+   },
+   "text_names@0.2": {
+    "exposure": 0.35887363746950796,
+    "wrong": 0.04798464491362764
+   },
+   "similar_to_failures@0": {
+    "exposure": 3.069767441860465,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 2.44334292411428,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 1.9450654595514902,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 1.0755538204053772,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 0.4784688995215311,
+    "wrong": 0.19193857965451055
+   },
+   "atlas@0.05": {
+    "exposure": 0.4216360486917273,
+    "wrong": 0.8733366705939402
+   },
+   "atlas@0.1": {
+    "exposure": 0.36804261706165214,
+    "wrong": 0.5854311058501626
+   },
+   "atlas@0.2": {
+    "exposure": 0.2055295070545496,
+    "wrong": 1.0298836937021654
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 0.4784688995215311,
+    "wrong": 0.19193857965451055
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 0.41889228312161403,
+    "wrong": 0.1823508696237377
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 0.34969386136649366,
+    "wrong": 0.1823508696237377
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.20148494603981937,
+    "wrong": 0.14400002950064625
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 3.024662633783155,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 2.0220583226901754,
+    "wrong": 0.6718103809086567
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 1.4127786198732988,
+    "wrong": 1.082519299875913
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.8673441551639638,
+    "wrong": 0.670028818443804
+   },
+   "atlas_no_notices@0": {
+    "exposure": 0.4784688995215311,
+    "wrong": 0.19193857965451055
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 0.4236609216202999,
+    "wrong": 0.1823508696237377
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.3568553962119503,
+    "wrong": 0.1823508696237377
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.20389621152461618,
+    "wrong": 0.14400002950064625
+   },
+   "atlas_no_causes@0": {
+    "exposure": 0.4784688995215311,
+    "wrong": 0.19193857965451055
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 0.41684556776905357,
+    "wrong": 0.8685382061025775
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.35714092034979955,
+    "wrong": 0.9383925097859176
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.2028117129684155,
+    "wrong": 0.9432854685347951
+   },
+   "broken": 132,
+   "checks": 4300,
+   "releases": 8,
+   "run_seconds": 872.958,
+   "probe_seconds": 3.56
+  },
+  "scikit-learn": {
+   "random@0": {
+    "exposure": 5.364647713226205,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 4.736037354776128,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 3.9370464328703796,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 2.8135299165329393,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 5.364647713226205,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 4.497842559878319,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 3.4225802261198717,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 1.823300956879836,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 5.364647713226205,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 4.261102998890587,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 3.066017354124267,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 1.2153808678683962,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 5.2266534555362885,
+    "wrong": 0.0522466039707419
+   },
+   "distrust_warned@0.05": {
+    "exposure": 4.19384756504269,
+    "wrong": 0.29780564263322884
+   },
+   "distrust_warned@0.1": {
+    "exposure": 2.9819042144614074,
+    "wrong": 0.6530825496342738
+   },
+   "distrust_warned@0.2": {
+    "exposure": 1.106799469986918,
+    "wrong": 1.4968652037617554
+   },
+   "text_names@0": {
+    "exposure": 4.823470909995026,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 3.762782489299154,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 2.6765332662328714,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 1.0212412827143116,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 5.364647713226205,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 4.666327606540875,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 3.963875879203157,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 3.274908462238723,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 1.607466943220119,
+    "wrong": 0.8620689655172413
+   },
+   "atlas@0.05": {
+    "exposure": 0.889493769109734,
+    "wrong": 17.382445141065833
+   },
+   "atlas@0.1": {
+    "exposure": 0.5464649148666377,
+    "wrong": 27.35965848787969
+   },
+   "atlas@0.2": {
+    "exposure": 0.2500317002809764,
+    "wrong": 17.721573159868594
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 1.607466943220119,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 1.2874144940593173,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 1.0041880714233535,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.5736747129807338,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 5.364647713226205,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 2.5695078863872833,
+    "wrong": 24.451410658307207
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 1.6010659621829846,
+    "wrong": 29.558516196447233
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.81064061595737,
+    "wrong": 27.57949738302323
+   },
+   "atlas_no_notices@0": {
+    "exposure": 1.607466943220119,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 0.9962220720345982,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.6386732224877404,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.3438712030102512,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_no_causes@0": {
+    "exposure": 1.607466943220119,
+    "wrong": 0.8620689655172413
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 1.0790834567579097,
+    "wrong": 17.588819226750264
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.635491164448315,
+    "wrong": 25.120167189132708
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.3539100780950978,
+    "wrong": 26.610952216565245
+   },
+   "broken": 217,
+   "checks": 4045,
+   "releases": 9,
+   "run_seconds": 612.018,
+   "probe_seconds": 5.11
+  },
+  "xarray": {
+   "random@0": {
+    "exposure": 5.789270551910461,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 5.2954665611706755,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 4.778486025272517,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 4.112276160957675,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 5.789270551910461,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 5.063439265697169,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 3.979925914958153,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 3.840653268222313,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 5.789270551910461,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 4.711380985009251,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 3.8743696767642084,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 1.8768188719772838,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 5.381875741986546,
+    "wrong": 2.048340843916428
+   },
+   "distrust_warned@0.05": {
+    "exposure": 4.66508891911964,
+    "wrong": 2.3965587873822205
+   },
+   "distrust_warned@0.1": {
+    "exposure": 2.8999138065911723,
+    "wrong": 2.7570667759115115
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.7188558362620812,
+    "wrong": 6.644817697664891
+   },
+   "text_names@0": {
+    "exposure": 3.403244954491492,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 3.01943700418894,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 2.3168709739637334,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 0.6592316948056864,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 5.789270551910461,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 5.2952420366854716,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 4.742365265846069,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 3.138049972214,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 2.95173514160351,
+    "wrong": 0.3277345350266284
+   },
+   "atlas@0.05": {
+    "exposure": 2.7023364788119233,
+    "wrong": 0.3277345350266284
+   },
+   "atlas@0.1": {
+    "exposure": 1.6412481835548642,
+    "wrong": 0.3277345350266284
+   },
+   "atlas@0.2": {
+    "exposure": 0.0985390275600636,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 2.95173514160351,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 2.9478625053362157,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 2.1907895604018504,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 2.7305395116301616,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 5.789270551910461,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 3.946724304864913,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 3.4218322545271604,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 1.082848543908688,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0": {
+    "exposure": 2.95173514160351,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 2.9439867771437576,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 1.3380377197702304,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.3291426387534316,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_causes@0": {
+    "exposure": 2.95173514160351,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 2.8430004694570927,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 2.29484606533266,
+    "wrong": 0.3277345350266284
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.7070598632570988,
+    "wrong": 0.3277345350266284
+   },
+   "broken": 150,
+   "checks": 2591,
+   "releases": 8,
+   "run_seconds": 49.616,
+   "probe_seconds": 4.140000000000001
+  },
+  "sympy": {
+   "random@0": {
+    "exposure": 2.806808002388773,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 2.471825616532656,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 2.1611380247558625,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 1.6734826772265965,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 2.806808002388773,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 2.448391863140367,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 2.0879258553662927,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 1.3701053634885254,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 2.806808002388773,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 1.3396556076303288,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 1.169013554775568,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 0.9104722300949097,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 1.4866504854368932,
+    "wrong": 0.24577572964669742
+   },
+   "distrust_warned@0.05": {
+    "exposure": 1.343367451555253,
+    "wrong": 0.282642089093702
+   },
+   "distrust_warned@0.1": {
+    "exposure": 1.17593700666874,
+    "wrong": 0.32264864336500443
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.8599101185912156,
+    "wrong": 0.430317188009839
+   },
+   "text_names@0": {
+    "exposure": 0.6106870229007634,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 0.5620784553884575,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 0.47090363430201165,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 0.34915222294351145,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 2.806808002388773,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 2.059959179060738,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 1.8384399006455585,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 0.9969158885641745,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 0.4898958971218616,
+    "wrong": 0.15360983102918585
+   },
+   "atlas@0.05": {
+    "exposure": 0.4471895637277087,
+    "wrong": 0.15360983102918585
+   },
+   "atlas@0.1": {
+    "exposure": 0.4166874370358678,
+    "wrong": 0.15360983102918585
+   },
+   "atlas@0.2": {
+    "exposure": 0.27307677786300755,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 0.4898958971218616,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 0.4410939983921572,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 0.3586560937553346,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.2761170180871537,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 2.806808002388773,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 1.6446299378637321,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 1.199666915162988,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.4283368385231725,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0": {
+    "exposure": 0.4898958971218616,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 0.43193008196222404,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.3586560937553346,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.26999335571876415,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_causes@0": {
+    "exposure": 0.4898958971218616,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 0.45024482676141375,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.4166874370358678,
+    "wrong": 0.15360983102918585
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.2700046072662895,
+    "wrong": 0.15360983102918585
+   },
+   "broken": 94,
+   "checks": 3349,
+   "releases": 6,
+   "run_seconds": 465.154,
+   "probe_seconds": 3.8
+  },
+  "scikit-image": {
+   "random@0": {
+    "exposure": 11.143410852713178,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 9.834305186530532,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 8.375846050506246,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 5.74023021931822,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 11.143410852713178,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 9.299597781928787,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 7.175642291009657,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 3.736358183736241,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 11.143410852713178,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 8.037468003350458,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 6.551797743648793,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 3.4222438080773707,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 7.833163784333673,
+    "wrong": 1.1995637949836424
+   },
+   "distrust_warned@0.05": {
+    "exposure": 6.139181791689991,
+    "wrong": 1.507738774952504
+   },
+   "distrust_warned@0.1": {
+    "exposure": 4.316113500363116,
+    "wrong": 1.8023921585063711
+   },
+   "distrust_warned@0.2": {
+    "exposure": 1.8795128495955207,
+    "wrong": 2.363436384003723
+   },
+   "text_names@0": {
+    "exposure": 3.987408184679958,
+    "wrong": 0.21810250817884405
+   },
+   "text_names@0.05": {
+    "exposure": 2.6578322853776086,
+    "wrong": 0.21810250817884405
+   },
+   "text_names@0.1": {
+    "exposure": 1.9825802708272096,
+    "wrong": 0.21824615417764465
+   },
+   "text_names@0.2": {
+    "exposure": 1.1130948563592729,
+    "wrong": 0.21824615417764465
+   },
+   "similar_to_failures@0": {
+    "exposure": 11.143410852713178,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 8.228298539808653,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 6.494838224480231,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 4.141077621996938,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 2.659574468085107,
+    "wrong": 0.21810250817884405
+   },
+   "atlas@0.05": {
+    "exposure": 1.8644999099846735,
+    "wrong": 0.21810250817884405
+   },
+   "atlas@0.1": {
+    "exposure": 1.294883083033094,
+    "wrong": 0.21824615417764465
+   },
+   "atlas@0.2": {
+    "exposure": 0.8345368730947367,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 3.37909186906019,
+    "wrong": 0.21810250817884405
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 2.608055648820615,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 1.8765426658260498,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 1.0174022468708235,
+    "wrong": 0.2183898001764452
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 10.536585365853657,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 6.882063035329547,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 4.960377766163822,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 2.3305072372735247,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0": {
+    "exposure": 3.37909186906019,
+    "wrong": 0.21810250817884405
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 2.4423663960276203,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 1.772129177114372,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.995329739707335,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_no_causes@0": {
+    "exposure": 2.659574468085107,
+    "wrong": 0.21810250817884405
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 2.159119806899664,
+    "wrong": 0.21810250817884405
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 1.6346949191002718,
+    "wrong": 0.21824615417764465
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.952508152723718,
+    "wrong": 0.21824615417764465
+   },
+   "broken": 115,
+   "checks": 1032,
+   "releases": 7,
+   "run_seconds": 327.759,
+   "probe_seconds": 3.35
+  },
+  "statsmodels": {
+   "random@0": {
+    "exposure": 18.045112781954888,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 16.06960366852182,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 15.21008235398727,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 12.94227024341138,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 18.045112781954888,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 16.300379849032417,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 15.329690600068758,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 11.943786248187136,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 18.045112781954888,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 15.913907203227643,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 14.462732535913835,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 9.837367545835804,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 4.938271604938271,
+    "wrong": 64.6788990825688
+   },
+   "distrust_warned@0.05": {
+    "exposure": 2.0159444985394352,
+    "wrong": 64.6788990825688
+   },
+   "distrust_warned@0.1": {
+    "exposure": 1.27555988315482,
+    "wrong": 64.6788990825688
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.3846153846153847,
+    "wrong": 64.6788990825688
+   },
+   "text_names@0": {
+    "exposure": 18.045112781954888,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 15.913907203227643,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 14.462732535913835,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 9.837367545835804,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 18.045112781954888,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 15.83581001464215,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 14.035546290231002,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 11.102747930322451,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 3.539823008849558,
+    "wrong": 0.0
+   },
+   "atlas@0.05": {
+    "exposure": 2.9389699640276783,
+    "wrong": 6.697247706422019
+   },
+   "atlas@0.1": {
+    "exposure": 2.2043861141633068,
+    "wrong": 12.660550458715596
+   },
+   "atlas@0.2": {
+    "exposure": 1.1615865414689404,
+    "wrong": 18.623853211009173
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 3.539823008849558,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 3.1091972187104933,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 2.716383547522797,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 2.1061100377177926,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 18.045112781954888,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 13.545226236139689,
+    "wrong": 6.697247706422019
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 9.18828232292736,
+    "wrong": 12.660550458715596
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 4.350356912291582,
+    "wrong": 18.623853211009173
+   },
+   "atlas_no_notices@0": {
+    "exposure": 3.539823008849558,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 3.152451186964462,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 2.80406051019976,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 2.106497965684196,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0": {
+    "exposure": 3.539823008849558,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 2.9389699640276783,
+    "wrong": 6.697247706422019
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 2.2043861141633068,
+    "wrong": 12.660550458715596
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 1.1615865414689404,
+    "wrong": 18.623853211009173
+   },
+   "broken": 48,
+   "checks": 266,
+   "releases": 5,
+   "run_seconds": 141.072,
+   "probe_seconds": 4.05
+  },
+  "astropy": {
+   "random@0": {
+    "exposure": 2.8443113772455093,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 2.326210831338207,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 2.0210443292435265,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 1.6508919953159549,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 2.8443113772455093,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 2.253433355157226,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 1.8342321408156572,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 1.199525356293612,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 2.8443113772455093,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 2.0019022278465712,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 1.5197132993397864,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 1.01018254233067,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 2.4242424242424248,
+    "wrong": 0.7704160246533129
+   },
+   "distrust_warned@0.05": {
+    "exposure": 1.8908904833154956,
+    "wrong": 0.7718471380118019
+   },
+   "distrust_warned@0.1": {
+    "exposure": 1.4873124152451997,
+    "wrong": 0.772923811553278
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.9571144217004338,
+    "wrong": 0.7739971465721449
+   },
+   "text_names@0": {
+    "exposure": 1.9637462235649548,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 1.2097314081625739,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 0.9228626581369681,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 0.5053736069362681,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 2.8443113772455093,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 2.2033069723772014,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 1.8633778456570056,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 1.687969220131286,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 1.3677811550151975,
+    "wrong": 0.0
+   },
+   "atlas@0.05": {
+    "exposure": 0.9376176049550502,
+    "wrong": 0.0
+   },
+   "atlas@0.1": {
+    "exposure": 0.6876256891607178,
+    "wrong": 0.0
+   },
+   "atlas@0.2": {
+    "exposure": 0.5057829250761858,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 1.3677811550151975,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 1.0136034588805163,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 0.7944561303257276,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.41391201866566885,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 2.8443113772455093,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 1.8236432022284674,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 1.2284554923447248,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.9710819970460539,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0": {
+    "exposure": 1.3677811550151975,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 0.8694918504806892,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.6498696291548262,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.45992369453424287,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0": {
+    "exposure": 1.3677811550151975,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 1.0589164607097932,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.8548860799281119,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.4368298992031267,
+    "wrong": 0.0
+   },
+   "broken": 38,
+   "checks": 1336,
+   "releases": 8,
+   "run_seconds": 110.508,
+   "probe_seconds": 3.62
+  },
+  "dask": {
+   "random@0": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 0.5341246290801187,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 0.4154302670623145,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 0.3858449908153172,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "distrust_warned@0.05": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "distrust_warned@0.1": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "text_names@0": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 0.5341246290801187,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 0.4154302670623145,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 0.3858449908153172,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas@0.05": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas@0.1": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas@0.2": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.5934718100890207,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.0,
+    "wrong": 0.0
+   },
+   "broken": 2,
+   "checks": 337,
+   "releases": 5,
+   "run_seconds": 83.814,
+   "probe_seconds": 2.24
+  },
+  "shapely": {
+   "random@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 6.718794835007174,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 6.3787661406025835,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 5.004316115166259,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 6.726890756302521,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 4.819277108433736,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 4.119966768610123,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 4.238906846899794,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 2.7040424570912376,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 0.875,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 0.0,
+    "wrong": 5.063291139240507
+   },
+   "distrust_warned@0.05": {
+    "exposure": 0.0,
+    "wrong": 5.443037974683544
+   },
+   "distrust_warned@0.1": {
+    "exposure": 0.0,
+    "wrong": 6.582278481012658
+   },
+   "distrust_warned@0.2": {
+    "exposure": 0.0,
+    "wrong": 7.468354430379746
+   },
+   "text_names@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 4.238906846899794,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 2.7040424570912376,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 0.875,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 6.718794835007174,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 6.137912482065998,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 4.4065347457863,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas@0.05": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas@0.1": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas@0.2": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 6.726890756302521,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 4.819277108433736,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 4.119966768610123,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_notices@0": {
+    "exposure": 7.058823529411765,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 6.726890756302521,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 4.819277108433736,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 4.119966768610123,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.0,
+    "wrong": 3.7974683544303796
+   },
+   "broken": 6,
+   "checks": 85,
+   "releases": 4,
+   "run_seconds": 0.651,
+   "probe_seconds": 0.13
+  },
+  "biopython": {
+   "random@0": {
+    "exposure": 26.225854383358097,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 23.194578297672596,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 20.919051106556577,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 16.17156934464871,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 26.225854383358097,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 23.059699856589027,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 19.207017641577227,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 13.148837136740942,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 26.225854383358097,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 20.662294954996113,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 14.841911451749217,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 12.83177848098292,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 18.204804045512013,
+    "wrong": 34.84390735146023
+   },
+   "distrust_warned@0.05": {
+    "exposure": 15.190208285665056,
+    "wrong": 34.84390735146023
+   },
+   "distrust_warned@0.1": {
+    "exposure": 12.833157194779684,
+    "wrong": 34.84390735146023
+   },
+   "distrust_warned@0.2": {
+    "exposure": 6.122298689276481,
+    "wrong": 34.84390735146023
+   },
+   "text_names@0": {
+    "exposure": 2.647058823529412,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 2.1770409551413357,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 1.3898984196318596,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 1.0953622462045476,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 26.225854383358097,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 19.35449976193288,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 14.767848798813635,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 13.133761890764433,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 0.4012036108324975,
+    "wrong": 0.0
+   },
+   "atlas@0.05": {
+    "exposure": 0.3211241765497498,
+    "wrong": 0.0
+   },
+   "atlas@0.1": {
+    "exposure": 0.35116401453558477,
+    "wrong": 0.0
+   },
+   "atlas@0.2": {
+    "exposure": 0.20086389841062263,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 0.4012036108324975,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 0.31116449791342915,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 0.341184235639655,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.29112453908313307,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 26.225854383358097,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 16.61816942398369,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 12.148147109060417,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 5.56511434743795,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0": {
+    "exposure": 0.4012036108324975,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 0.3011445184982811,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.341184235639655,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.29112453908313307,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0": {
+    "exposure": 0.4012036108324975,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 0.35118411479519385,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.37120397336588085,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.2410446816022346,
+    "wrong": 0.0
+   },
+   "broken": 353,
+   "checks": 1346,
+   "releases": 9,
+   "run_seconds": 28.323,
+   "probe_seconds": 1.83
+  },
+  "pyarrow": {
+   "random@0": {
+    "exposure": 4.488778054862843,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 3.9370059627363325,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 3.378583231446153,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 2.5186898809650637,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 4.488778054862843,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 3.646700734198004,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 2.44505323339628,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 1.9314600629273788,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 4.488778054862843,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 3.646700734198004,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 2.2707712749198277,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 1.6166649637170978,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 4.488778054862843,
+    "wrong": 0.0
+   },
+   "distrust_warned@0.05": {
+    "exposure": 3.646700734198004,
+    "wrong": 0.0
+   },
+   "distrust_warned@0.1": {
+    "exposure": 2.25826119009296,
+    "wrong": 0.0
+   },
+   "distrust_warned@0.2": {
+    "exposure": 1.617672916598087,
+    "wrong": 0.06527415143603134
+   },
+   "text_names@0": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 0.9951169551766983,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 0.6613443678825426,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 4.488778054862843,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 2.8357194765035847,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 1.589652880811756,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 1.0028463364087665,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas@0.05": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas@0.1": {
+    "exposure": 0.9951169551766983,
+    "wrong": 0.0
+   },
+   "atlas@0.2": {
+    "exposure": 0.6617653906574762,
+    "wrong": 0.06527415143603134
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 0.9951169551766983,
+    "wrong": 0.0
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 0.6613443678825426,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 4.488778054862843,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 2.9878868619950043,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 1.3009709140913277,
+    "wrong": 0.0
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 0.7003900657814155,
+    "wrong": 0.06527415143603134
+   },
+   "atlas_no_notices@0": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 0.9951169551766983,
+    "wrong": 0.0
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 0.6613443678825426,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 1.1612903225806455,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 0.9951169551766983,
+    "wrong": 0.0
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 0.6617653906574762,
+    "wrong": 0.06527415143603134
+   },
+   "broken": 36,
+   "checks": 802,
+   "releases": 8,
+   "run_seconds": 12.686,
+   "probe_seconds": 0.7000000000000001
+  },
+  "geopandas": {
+   "random@0": {
+    "exposure": 5.8402860548271756,
+    "wrong": 0.0
+   },
+   "random@0.05": {
+    "exposure": 5.31724487407173,
+    "wrong": 0.0
+   },
+   "random@0.1": {
+    "exposure": 4.849534522272991,
+    "wrong": 0.0
+   },
+   "random@0.2": {
+    "exposure": 3.9268606475597267,
+    "wrong": 0.0
+   },
+   "oldest@0": {
+    "exposure": 5.8402860548271756,
+    "wrong": 0.0
+   },
+   "oldest@0.05": {
+    "exposure": 5.173314637450747,
+    "wrong": 0.0
+   },
+   "oldest@0.1": {
+    "exposure": 4.238185056245712,
+    "wrong": 0.0
+   },
+   "oldest@0.2": {
+    "exposure": 3.0513895475449915,
+    "wrong": 0.0
+   },
+   "warned_first@0": {
+    "exposure": 5.8402860548271756,
+    "wrong": 0.0
+   },
+   "warned_first@0.05": {
+    "exposure": 4.826304484729042,
+    "wrong": 0.0
+   },
+   "warned_first@0.1": {
+    "exposure": 3.5876725754254353,
+    "wrong": 0.0
+   },
+   "warned_first@0.2": {
+    "exposure": 2.013253767353901,
+    "wrong": 0.0
+   },
+   "distrust_warned@0": {
+    "exposure": 5.634373733279287,
+    "wrong": 1.7721518987341771
+   },
+   "distrust_warned@0.05": {
+    "exposure": 4.65577897529,
+    "wrong": 1.848101265822785
+   },
+   "distrust_warned@0.1": {
+    "exposure": 3.323493302191223,
+    "wrong": 1.949367088607595
+   },
+   "distrust_warned@0.2": {
+    "exposure": 1.7488808824421302,
+    "wrong": 2.1097046413502105
+   },
+   "text_names@0": {
+    "exposure": 4.704463208685163,
+    "wrong": 0.0
+   },
+   "text_names@0.05": {
+    "exposure": 3.7870168627786462,
+    "wrong": 0.0
+   },
+   "text_names@0.1": {
+    "exposure": 2.8325536709006043,
+    "wrong": 0.0
+   },
+   "text_names@0.2": {
+    "exposure": 1.4017731256971975,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0": {
+    "exposure": 5.8402860548271756,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.05": {
+    "exposure": 5.070112594113518,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.1": {
+    "exposure": 4.637895862687319,
+    "wrong": 0.0
+   },
+   "similar_to_failures@0.2": {
+    "exposure": 4.436980232618152,
+    "wrong": 0.0
+   },
+   "atlas@0": {
+    "exposure": 2.871024734982332,
+    "wrong": 7.215189873417723
+   },
+   "atlas@0.05": {
+    "exposure": 2.3225661527520653,
+    "wrong": 7.215189873417723
+   },
+   "atlas@0.1": {
+    "exposure": 1.8296626318276903,
+    "wrong": 7.194092827004221
+   },
+   "atlas@0.2": {
+    "exposure": 1.0788015281187575,
+    "wrong": 7.172995780590719
+   },
+   "atlas_footprint_only@0": {
+    "exposure": 2.6705012325390305,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_footprint_only@0.05": {
+    "exposure": 2.337399714372898,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_footprint_only@0.1": {
+    "exposure": 1.9653335102988088,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_footprint_only@0.2": {
+    "exposure": 1.3364954768110593,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_no_footprint@0": {
+    "exposure": 6.263314870046869,
+    "wrong": 7.172995780590719
+   },
+   "atlas_no_footprint@0.05": {
+    "exposure": 5.040327861389118,
+    "wrong": 7.172995780590719
+   },
+   "atlas_no_footprint@0.1": {
+    "exposure": 3.895023910849992,
+    "wrong": 7.151898734177214
+   },
+   "atlas_no_footprint@0.2": {
+    "exposure": 2.0598984302310237,
+    "wrong": 7.130801687763713
+   },
+   "atlas_no_notices@0": {
+    "exposure": 2.6705012325390305,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_no_notices@0.05": {
+    "exposure": 2.204124711782638,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_no_notices@0.1": {
+    "exposure": 1.688495846088148,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_no_notices@0.2": {
+    "exposure": 1.2624880158137737,
+    "wrong": 0.04219409282700422
+   },
+   "atlas_no_causes@0": {
+    "exposure": 2.871024734982332,
+    "wrong": 7.215189873417723
+   },
+   "atlas_no_causes@0.05": {
+    "exposure": 2.3575241861317706,
+    "wrong": 7.215189873417723
+   },
+   "atlas_no_causes@0.1": {
+    "exposure": 1.8778389106253495,
+    "wrong": 7.194092827004221
+   },
+   "atlas_no_causes@0.2": {
+    "exposure": 1.0031651066317813,
+    "wrong": 7.172995780590719
+   },
+   "broken": 147,
+   "checks": 2517,
+   "releases": 9,
+   "run_seconds": 41.963,
+   "probe_seconds": 2.3200000000000003
+  }
+ }
+}

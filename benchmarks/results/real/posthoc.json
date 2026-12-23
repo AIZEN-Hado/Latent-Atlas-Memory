@@ -1,0 +1,236 @@
+{
+ "all_failures": {
+  "columns": "broken, caught, caught_by_text, never_broken, false_alarms",
+  "per_library": {
+   "scipy": [
+    34,
+    27,
+    23,
+    685,
+    1
+   ],
+   "scikit-learn": [
+    45,
+    31,
+    6,
+    590,
+    5
+   ],
+   "xarray": [
+    96,
+    22,
+    15,
+    391,
+    1
+   ],
+   "sympy": [
+    24,
+    19,
+    18,
+    691,
+    1
+   ],
+   "scikit-image": [
+    21,
+    15,
+    14,
+    148,
+    0
+   ],
+   "statsmodels": [
+    16,
+    12,
+    0,
+    50,
+    0
+   ],
+   "astropy": [
+    12,
+    8,
+    7,
+    202,
+    0
+   ],
+   "dask": [
+    1,
+    1,
+    1,
+    76,
+    0
+   ],
+   "shapely": [
+    2,
+    0,
+    0,
+    110,
+    0
+   ],
+   "biopython": [
+    78,
+    75,
+    71,
+    94,
+    0
+   ],
+   "pyarrow": [
+    9,
+    7,
+    7,
+    200,
+    0
+   ],
+   "geopandas": [
+    50,
+    27,
+    9,
+    432,
+    0
+   ]
+  },
+  "total": [
+   388,
+   244,
+   171,
+   3669,
+   8
+  ],
+  "without_biopython": [
+   310,
+   169,
+   100,
+   3575,
+   8
+  ]
+ },
+ "without_environment_errors": {
+  "columns": "broken, caught, caught_by_text, never_broken, false_alarms",
+  "per_library": {
+   "scipy": [
+    34,
+    27,
+    23,
+    685,
+    1
+   ],
+   "scikit-learn": [
+    45,
+    31,
+    6,
+    590,
+    5
+   ],
+   "xarray": [
+    96,
+    22,
+    15,
+    391,
+    1
+   ],
+   "sympy": [
+    24,
+    19,
+    18,
+    691,
+    1
+   ],
+   "scikit-image": [
+    16,
+    14,
+    13,
+    148,
+    0
+   ],
+   "statsmodels": [
+    16,
+    12,
+    0,
+    50,
+    0
+   ],
+   "astropy": [
+    10,
+    8,
+    7,
+    202,
+    0
+   ],
+   "dask": [
+    1,
+    1,
+    1,
+    76,
+    0
+   ],
+   "shapely": [
+    2,
+    0,
+    0,
+    110,
+    0
+   ],
+   "biopython": [
+    78,
+    75,
+    71,
+    94,
+    0
+   ],
+   "pyarrow": [
+    1,
+    1,
+    1,
+    200,
+    0
+   ],
+   "geopandas": [
+    47,
+    26,
+    8,
+    432,
+    0
+   ]
+  },
+  "total": [
+   370,
+   236,
+   163,
+   3669,
+   8
+  ],
+  "without_biopython": [
+   292,
+   161,
+   92,
+   3575,
+   8
+  ]
+ },
+ "leave_one_out_vs_trusting": {
+  "scipy": 0.227,
+  "scikit-learn": 0.212,
+  "xarray": 0.201,
+  "sympy": 0.224,
+  "scikit-image": 0.218,
+  "statsmodels": 0.223,
+  "astropy": 0.202,
+  "biopython": 0.293,
+  "pyarrow": 0.216,
+  "geopandas": 0.201
+ },
+ "leave_one_out_vs_text_names": {
+  "scipy": 0.51,
+  "scikit-learn": 0.521,
+  "xarray": 0.469,
+  "sympy": 0.472,
+  "scikit-image": 0.483,
+  "statsmodels": 0.553,
+  "astropy": 0.48,
+  "biopython": 0.564,
+  "pyarrow": 0.462,
+  "geopandas": 0.488
+ },
+ "seconds": {
+  "run_everything": 2747,
+  "look_up_footprints": 34.9
+ }
+}

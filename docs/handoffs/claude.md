@@ -1,8 +1,8 @@
 # Claude handoff
 
-- State: evaluation v2 scored once on 200 held-out worlds per family. Conditions 1 to 4 pass, 5 (silent drift) fails. See `docs/RESULTS.md`.
-- Files: `benchmarks/`, `tests/eval/`, `docs/EVALUATION.md`, `docs/RESULTS.md`.
-- Verification: `python3 -m unittest`; `python3 -m benchmarks.run --worlds 40` reproduces `benchmarks/results/dev.json` (about 3 minutes).
-- Note: one agent worked both lanes at the owner's request. Code was frozen before each seed was drawn. Both seeds are spent.
-- Open: history scaling with distractors, a dense baseline, and a fixture written by someone else.
-- Next: extract real episodes from a repository's CI and commit history, then check whether conditions like these exist there.
+- State: real-library audit scored once on 12 held-out libraries. All three gate conditions pass. See `docs/REAL_CODE.md`. The synthetic stage 1 results are in `docs/RESULTS.md`.
+- Files: `benchmarks/real/`, `benchmarks/results/real/`, `docs/REAL_CODE.md`.
+- Verification: `python3 -m unittest`; `sha256sum -c benchmarks/real/FROZEN.sha256` covers the protocol section as it was frozen, so `docs/REAL_CODE.md` and later scripts now differ.
+- Note: held-out libraries are spent. New tuning needs new libraries.
+- Open: real agent memories in place of documentation examples, and detection of changed results.
+- Next: give one fixed, capable agent the same tasks with plain memory and with footprint-checked memory after a library upgrade. Count tasks passed and stale actions. Needs owner approval for model cost.

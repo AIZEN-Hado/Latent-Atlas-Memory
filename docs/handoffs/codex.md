@@ -1,9 +1,8 @@
 # Codex handoff
 
-- State: `atlas/` has contract v2: five recall states, learned conditions, silent-change detection, and leads to verify. `memory.py` is unchanged as the exact-key control.
-- Files: `atlas/contract.py`, `atlas/engine.py`, `atlas/rules.py`, `tests/unit/`.
-- Verification: `python3 -m unittest` covers restart, conflicts, denied recall, overrides, leads, change and long histories.
-- Open: change detection hurts rare exceptions. After a change it declines more than recent-first voting.
-- Open: rules outside the vocabulary get confident wrong answers. Two fixes were tried and rejected.
-- Open: recall refits a topic on every call, about 1 s at 1,600 episodes. Any cache must be kept per permission set.
-- Next: cache fitted rules per topic and grants, with identical answers as the test. Tune on development only.
+- State: `atlas/footprint.py` (what a solution used, and what is gone) and `atlas/expiry.py` (risk of not working) are new and tested. The conditional recall engine is unchanged.
+- Files: `atlas/`, `tests/unit/`. Branch `codex/memory-core` has a separate, earlier `atlas/` package. The two are not merged and share file names.
+- Verification: `python3 -m unittest`.
+- Open: footprints are not yet stored by `Atlas.record` or checked by `Atlas.recall`.
+- Open: dated notices should rank re-runs only. They wrongly withheld 7% of working geopandas lessons.
+- Next: store the footprint with each verified event, and return `stale` with the missing names when the current workspace lacks one.
