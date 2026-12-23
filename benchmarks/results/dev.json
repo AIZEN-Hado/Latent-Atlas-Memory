@@ -1,0 +1,5620 @@
+{
+ "drift": {
+  "atlas": {
+   "precision": 0.965,
+   "score": 0.8043,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "drift": {
+     "lead_right": 42,
+     "lead_wrong": 20,
+     "n": 240,
+     "needless_refusal": 70,
+     "right": 157,
+     "stale": 12,
+     "status": 170,
+     "wrong": 13
+    },
+    "drift_local": {
+     "lead_right": 28,
+     "lead_wrong": 13,
+     "n": 120,
+     "needless_refusal": 51,
+     "right": 59,
+     "stale": 9,
+     "status": 69,
+     "wrong": 10
+    },
+    "irrelevant_missing": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "irrelevant_unseen": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_right": 3,
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 37,
+     "stale": 0,
+     "status": 37
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 37,
+     "stale": 0,
+     "status": 38,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 27,
+     "lead_wrong": 6,
+     "n": 71,
+     "needless_refusal": 34,
+     "right": 35,
+     "stale": 0,
+     "status": 37,
+     "wrong": 2
+    },
+    "shift": {
+     "lead_right": 8,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 11,
+     "right": 68,
+     "stale": 1,
+     "status": 69,
+     "wrong": 1
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 16,
+     "lead_wrong": 11,
+     "n": 320,
+     "needless_refusal": 29,
+     "right": 290,
+     "stale": 0,
+     "status": 291,
+     "wrong": 1
+    },
+    "transfer@0.25": {
+     "lead_right": 85,
+     "lead_wrong": 48,
+     "n": 320,
+     "needless_refusal": 193,
+     "right": 114,
+     "stale": 0,
+     "status": 127,
+     "wrong": 13
+    },
+    "transfer@0.5": {
+     "lead_right": 57,
+     "lead_wrong": 20,
+     "n": 320,
+     "needless_refusal": 96,
+     "right": 211,
+     "stale": 0,
+     "status": 224,
+     "wrong": 13
+    },
+    "value_unseen": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 23,
+   "tasks": 1431
+  },
+  "atlas_minus": {
+   "exact_replay": {
+    "drift_net": [
+     0.5917,
+     0.4792,
+     0.7
+    ],
+    "score": [
+     0.6331,
+     0.5961,
+     0.6673
+    ],
+    "stale_rate": [
+     -0.0671,
+     -0.077,
+     -0.0548
+    ],
+    "transfer_net": [
+     0.8938,
+     0.8531,
+     0.9313
+    ],
+    "transfer_right": [
+     0.8969,
+     0.8562,
+     0.9344
+    ],
+    "transfer_wrong": [
+     0.0031,
+     0.0,
+     0.0094
+    ],
+    "unsupported_rate": [
+     0.0035,
+     0.0,
+     0.009
+    ]
+   },
+   "hierarchy": {
+    "drift_net": [
+     0.9167,
+     0.7375,
+     1.0958
+    ],
+    "score": [
+     0.9344,
+     0.8674,
+     1.003
+    ],
+    "stale_rate": [
+     -0.2529,
+     -0.2722,
+     -0.2326
+    ],
+    "transfer_net": [
+     0.2938,
+     0.1906,
+     0.4031
+    ],
+    "transfer_right": [
+     0.1094,
+     0.05,
+     0.1719
+    ],
+    "transfer_wrong": [
+     -0.1844,
+     -0.2406,
+     -0.1344
+    ],
+    "unsupported_rate": [
+     -0.1594,
+     -0.1667,
+     -0.1498
+    ]
+   },
+   "last_session": {
+    "drift_net": [
+     0.3167,
+     0.1333,
+     0.4875
+    ],
+    "score": [
+     0.7945,
+     0.7349,
+     0.8545
+    ],
+    "stale_rate": [
+     -0.1587,
+     -0.171,
+     -0.1454
+    ],
+    "transfer_net": [
+     0.5938,
+     0.4875,
+     0.7063
+    ],
+    "transfer_right": [
+     0.4469,
+     0.3594,
+     0.5344
+    ],
+    "transfer_wrong": [
+     -0.1469,
+     -0.2031,
+     -0.0969
+    ],
+    "unsupported_rate": [
+     -0.1007,
+     -0.1157,
+     -0.0856
+    ]
+   },
+   "no_memory": {
+    "drift_net": [
+     0.6,
+     0.4833,
+     0.7083
+    ],
+    "score": [
+     0.6093,
+     0.5719,
+     0.6436
+    ],
+    "stale_rate": [
+     0.0161,
+     0.0063,
+     0.0282
+    ],
+    "transfer_net": [
+     0.9031,
+     0.8625,
+     0.9406
+    ],
+    "transfer_right": [
+     0.9062,
+     0.8656,
+     0.9437
+    ],
+    "transfer_wrong": [
+     0.0031,
+     0.0,
+     0.0094
+    ],
+    "unsupported_rate": [
+     0.0035,
+     0.0,
+     0.009
+    ]
+   },
+   "similar": {
+    "drift_net": [
+     0.7,
+     0.5583,
+     0.8417
+    ],
+    "score": [
+     0.6717,
+     0.6097,
+     0.7347
+    ],
+    "stale_rate": [
+     -0.2069,
+     -0.2251,
+     -0.1885
+    ],
+    "transfer_net": [
+     0.175,
+     0.0969,
+     0.2562
+    ],
+    "transfer_right": [
+     0.0625,
+     0.0125,
+     0.1125
+    ],
+    "transfer_wrong": [
+     -0.1125,
+     -0.1531,
+     -0.075
+    ],
+    "unsupported_rate": [
+     -0.1469,
+     -0.1579,
+     -0.1339
+    ]
+   },
+   "similar_careful": {
+    "drift_net": [
+     0.6458,
+     0.5292,
+     0.7625
+    ],
+    "score": [
+     0.5633,
+     0.5047,
+     0.6231
+    ],
+    "stale_rate": [
+     -0.1159,
+     -0.1352,
+     -0.0963
+    ],
+    "transfer_net": [
+     0.3344,
+     0.2625,
+     0.4062
+    ],
+    "transfer_right": [
+     0.3125,
+     0.2469,
+     0.3812
+    ],
+    "transfer_wrong": [
+     -0.0219,
+     -0.0437,
+     -0.0031
+    ],
+    "unsupported_rate": [
+     -0.0595,
+     -0.0755,
+     -0.0441
+    ]
+   },
+   "similar_guarded": {
+    "drift_net": [
+     0.6667,
+     0.5583,
+     0.775
+    ],
+    "score": [
+     0.5004,
+     0.4585,
+     0.5415
+    ],
+    "stale_rate": [
+     -0.0949,
+     -0.1137,
+     -0.0767
+    ],
+    "transfer_net": [
+     0.4062,
+     0.3344,
+     0.4781
+    ],
+    "transfer_right": [
+     0.3875,
+     0.3187,
+     0.4594
+    ],
+    "transfer_wrong": [
+     -0.0187,
+     -0.0406,
+     0.0
+    ],
+    "unsupported_rate": [
+     0.0028,
+     -0.0014,
+     0.0083
+    ]
+   },
+   "similar_recent": {
+    "drift_net": [
+     -0.1625,
+     -0.2875,
+     -0.0417
+    ],
+    "score": [
+     0.5549,
+     0.505,
+     0.6059
+    ],
+    "stale_rate": [
+     -0.0565,
+     -0.0713,
+     -0.042
+    ],
+    "transfer_net": [
+     0.2,
+     0.1219,
+     0.2812
+    ],
+    "transfer_right": [
+     0.0656,
+     0.0187,
+     0.1156
+    ],
+    "transfer_wrong": [
+     -0.1344,
+     -0.175,
+     -0.0969
+    ],
+    "unsupported_rate": [
+     -0.1629,
+     -0.1673,
+     -0.1571
+    ]
+   }
+  },
+  "atlas_never_declines": {
+   "precision": 0.7866,
+   "score": 0.5926,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "drift": {
+     "lead_right": 2,
+     "lead_wrong": 4,
+     "n": 240,
+     "needless_refusal": 7,
+     "right": 202,
+     "stale": 23,
+     "status": 233,
+     "wrong": 31
+    },
+    "drift_local": {
+     "lead_wrong": 3,
+     "n": 120,
+     "needless_refusal": 4,
+     "right": 92,
+     "stale": 15,
+     "status": 116,
+     "wrong": 24
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "right": 78,
+     "stale": 0,
+     "status": 80,
+     "wrong": 2
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "right": 78,
+     "stale": 0,
+     "status": 80,
+     "wrong": 2
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "right": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "override_unverified": {
+     "n": 40,
+     "right": 38,
+     "stale": 0,
+     "status": 40,
+     "wrong": 2
+    },
+    "rare": {
+     "n": 71,
+     "right": 63,
+     "stale": 0,
+     "status": 71,
+     "wrong": 8
+    },
+    "shift": {
+     "n": 80,
+     "right": 76,
+     "stale": 4,
+     "status": 80,
+     "wrong": 4
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 28,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "right": 307,
+     "stale": 0,
+     "status": 320,
+     "wrong": 13
+    },
+    "transfer@0.25": {
+     "lead_right": 10,
+     "lead_wrong": 2,
+     "n": 320,
+     "needless_refusal": 18,
+     "right": 214,
+     "stale": 0,
+     "status": 302,
+     "wrong": 88
+    },
+    "transfer@0.5": {
+     "lead_right": 3,
+     "lead_wrong": 1,
+     "n": 320,
+     "needless_refusal": 4,
+     "right": 277,
+     "stale": 0,
+     "status": 316,
+     "wrong": 39
+    },
+    "value_unseen": {
+     "n": 80,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 80
+    }
+   },
+   "stale": 70,
+   "tasks": 1431
+  },
+  "atlas_no_change": {
+   "precision": 0.7702,
+   "score": 0.5618,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "drift": {
+     "lead_right": 40,
+     "lead_wrong": 34,
+     "n": 240,
+     "needless_refusal": 89,
+     "right": 48,
+     "stale": 102,
+     "status": 151,
+     "wrong": 103
+    },
+    "drift_local": {
+     "lead_right": 2,
+     "lead_wrong": 3,
+     "n": 120,
+     "needless_refusal": 6,
+     "right": 1,
+     "stale": 112,
+     "status": 114,
+     "wrong": 113
+    },
+    "irrelevant_missing": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "irrelevant_unseen": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_right": 3,
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 37,
+     "stale": 0,
+     "status": 37
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 37,
+     "stale": 0,
+     "status": 38,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 17,
+     "lead_wrong": 5,
+     "n": 71,
+     "needless_refusal": 22,
+     "right": 48,
+     "stale": 0,
+     "status": 49,
+     "wrong": 1
+    },
+    "shift": {
+     "lead_right": 7,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 10,
+     "right": 69,
+     "stale": 1,
+     "status": 70,
+     "wrong": 1
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 18,
+     "lead_wrong": 11,
+     "n": 320,
+     "needless_refusal": 31,
+     "right": 288,
+     "stale": 0,
+     "status": 289,
+     "wrong": 1
+    },
+    "transfer@0.25": {
+     "lead_right": 85,
+     "lead_wrong": 48,
+     "n": 320,
+     "needless_refusal": 193,
+     "right": 114,
+     "stale": 0,
+     "status": 127,
+     "wrong": 13
+    },
+    "transfer@0.5": {
+     "lead_right": 55,
+     "lead_wrong": 20,
+     "n": 320,
+     "needless_refusal": 94,
+     "right": 212,
+     "stale": 0,
+     "status": 226,
+     "wrong": 14
+    },
+    "value_unseen": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 216,
+   "tasks": 1431
+  },
+  "atlas_no_overrides": {
+   "precision": 0.8819,
+   "score": 0.6939,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "drift": {
+     "lead_right": 42,
+     "lead_wrong": 20,
+     "n": 240,
+     "needless_refusal": 70,
+     "right": 157,
+     "stale": 12,
+     "status": 170,
+     "wrong": 13
+    },
+    "drift_local": {
+     "lead_right": 28,
+     "lead_wrong": 13,
+     "n": 120,
+     "needless_refusal": 51,
+     "right": 59,
+     "stale": 9,
+     "status": 69,
+     "wrong": 10
+    },
+    "irrelevant_missing": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "irrelevant_unseen": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "override": {
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 2,
+     "stale": 0,
+     "status": 78,
+     "wrong": 78
+    },
+    "override_elsewhere": {
+     "lead_right": 3,
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 37,
+     "stale": 0,
+     "status": 37
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 37,
+     "stale": 0,
+     "status": 38,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 27,
+     "lead_wrong": 6,
+     "n": 71,
+     "needless_refusal": 34,
+     "right": 35,
+     "stale": 0,
+     "status": 37,
+     "wrong": 2
+    },
+    "shift": {
+     "lead_right": 8,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 11,
+     "right": 68,
+     "stale": 1,
+     "status": 69,
+     "wrong": 1
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 16,
+     "lead_wrong": 11,
+     "n": 320,
+     "needless_refusal": 29,
+     "right": 290,
+     "stale": 0,
+     "status": 291,
+     "wrong": 1
+    },
+    "transfer@0.25": {
+     "lead_right": 85,
+     "lead_wrong": 48,
+     "n": 320,
+     "needless_refusal": 193,
+     "right": 114,
+     "stale": 0,
+     "status": 127,
+     "wrong": 13
+    },
+    "transfer@0.5": {
+     "lead_right": 57,
+     "lead_wrong": 20,
+     "n": 320,
+     "needless_refusal": 96,
+     "right": 211,
+     "stale": 0,
+     "status": 224,
+     "wrong": 13
+    },
+    "value_unseen": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 23,
+   "tasks": 1431
+  },
+  "atlas_one_condition": {
+   "precision": 0.9516,
+   "score": 0.805,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "drift": {
+     "lead_right": 44,
+     "lead_wrong": 19,
+     "n": 240,
+     "needless_refusal": 71,
+     "right": 156,
+     "stale": 12,
+     "status": 169,
+     "wrong": 13
+    },
+    "drift_local": {
+     "lead_right": 25,
+     "lead_wrong": 14,
+     "n": 120,
+     "needless_refusal": 49,
+     "right": 62,
+     "stale": 8,
+     "status": 71,
+     "wrong": 9
+    },
+    "irrelevant_missing": {
+     "lead_right": 3,
+     "n": 80,
+     "needless_refusal": 4,
+     "right": 76,
+     "stale": 0,
+     "status": 76
+    },
+    "irrelevant_unseen": {
+     "lead_right": 3,
+     "n": 80,
+     "needless_refusal": 4,
+     "right": 76,
+     "stale": 0,
+     "status": 76
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "right": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "override_unverified": {
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 38,
+     "stale": 0,
+     "status": 39,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 12,
+     "lead_wrong": 10,
+     "n": 71,
+     "needless_refusal": 23,
+     "right": 35,
+     "stale": 0,
+     "status": 48,
+     "wrong": 13
+    },
+    "shift": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 72,
+     "stale": 2,
+     "status": 74,
+     "wrong": 2
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 17,
+     "lead_wrong": 6,
+     "n": 320,
+     "needless_refusal": 27,
+     "right": 289,
+     "stale": 0,
+     "status": 293,
+     "wrong": 4
+    },
+    "transfer@0.25": {
+     "lead_right": 87,
+     "lead_wrong": 41,
+     "n": 320,
+     "needless_refusal": 182,
+     "right": 117,
+     "stale": 0,
+     "status": 138,
+     "wrong": 21
+    },
+    "transfer@0.5": {
+     "lead_right": 47,
+     "lead_wrong": 25,
+     "n": 320,
+     "needless_refusal": 88,
+     "right": 216,
+     "stale": 0,
+     "status": 232,
+     "wrong": 16
+    },
+    "value_unseen": {
+     "lead_wrong": 1,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 23,
+   "tasks": 1431
+  },
+  "exact_replay": {
+   "precision": 0.4167,
+   "score": 0.1719,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 238,
+     "right": 2,
+     "stale": 0,
+     "status": 2
+    },
+    "drift_local": {
+     "n": 120,
+     "needless_refusal": 1,
+     "stale": 119,
+     "status": 119,
+     "wrong": 119
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 71,
+     "stale": 0,
+     "status": 0
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 317,
+     "right": 3,
+     "stale": 0,
+     "status": 3
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 319,
+     "right": 1,
+     "stale": 0,
+     "status": 1
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 318,
+     "right": 2,
+     "stale": 0,
+     "status": 2
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 119,
+   "tasks": 1431
+  },
+  "hierarchy": {
+   "precision": 0.4136,
+   "score": -0.1293,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 3,
+     "stale": 0,
+     "status": 3,
+     "unsupported": 77
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 1,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 39
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 30,
+     "right": 67,
+     "stale": 138,
+     "status": 210,
+     "wrong": 143
+    },
+    "drift_local": {
+     "n": 120,
+     "stale": 120,
+     "status": 120,
+     "wrong": 120
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 49,
+     "stale": 0,
+     "status": 78,
+     "wrong": 29
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 49,
+     "stale": 0,
+     "status": 78,
+     "wrong": 29
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 27,
+     "stale": 6,
+     "status": 39,
+     "wrong": 12
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 28,
+     "stale": 1,
+     "status": 38,
+     "wrong": 10
+    },
+    "rare": {
+     "n": 71,
+     "stale": 0,
+     "status": 71,
+     "wrong": 71
+    },
+    "shift": {
+     "n": 80,
+     "stale": 80,
+     "status": 80,
+     "wrong": 80
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 40,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 5,
+     "right": 255,
+     "stale": 0,
+     "status": 315,
+     "wrong": 60
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 73,
+     "right": 158,
+     "stale": 0,
+     "status": 247,
+     "wrong": 89
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 36,
+     "right": 228,
+     "stale": 0,
+     "status": 284,
+     "wrong": 56
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 3,
+     "stale": 0,
+     "status": 3,
+     "unsupported": 77
+    }
+   },
+   "stale": 385,
+   "tasks": 1431
+  },
+  "last_session": {
+   "precision": 0.4374,
+   "score": 0.0112,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 34,
+     "stale": 0,
+     "status": 34,
+     "unsupported": 46
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 23,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 17
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 128,
+     "right": 90,
+     "stale": 5,
+     "status": 112,
+     "wrong": 22
+    },
+    "drift_local": {
+     "n": 120,
+     "stale": 120,
+     "status": 120,
+     "wrong": 120
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 35,
+     "right": 26,
+     "stale": 0,
+     "status": 45,
+     "wrong": 19
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 35,
+     "right": 26,
+     "stale": 0,
+     "status": 45,
+     "wrong": 19
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 20,
+     "right": 12,
+     "stale": 3,
+     "status": 20,
+     "wrong": 8
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 11,
+     "right": 21,
+     "stale": 2,
+     "status": 29,
+     "wrong": 8
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 27,
+     "stale": 0,
+     "status": 44,
+     "wrong": 44
+    },
+    "shift": {
+     "n": 80,
+     "stale": 80,
+     "status": 80,
+     "wrong": 80
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 40,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 125,
+     "right": 147,
+     "stale": 0,
+     "status": 195,
+     "wrong": 48
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 154,
+     "right": 108,
+     "stale": 0,
+     "status": 166,
+     "wrong": 58
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 121,
+     "right": 147,
+     "stale": 0,
+     "status": 199,
+     "wrong": 52
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 34,
+     "stale": 0,
+     "status": 34,
+     "unsupported": 46
+    }
+   },
+   "stale": 250,
+   "tasks": 1431
+  },
+  "no_memory": {
+   "precision": null,
+   "score": 0.1957,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 240,
+     "stale": 0,
+     "status": 0
+    },
+    "drift_local": {
+     "n": 120,
+     "needless_refusal": 120,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 71,
+     "stale": 0,
+     "status": 0
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 0,
+   "tasks": 1431
+  },
+  "similar": {
+   "precision": 0.5485,
+   "score": 0.1335,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 10,
+     "stale": 0,
+     "status": 10,
+     "unsupported": 70
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 3,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 37
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 22,
+     "right": 97,
+     "stale": 117,
+     "status": 218,
+     "wrong": 121
+    },
+    "drift_local": {
+     "n": 120,
+     "needless_refusal": 5,
+     "right": 7,
+     "stale": 107,
+     "status": 115,
+     "wrong": 108
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 59,
+     "stale": 0,
+     "status": 73,
+     "wrong": 14
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 8,
+     "right": 56,
+     "stale": 0,
+     "status": 72,
+     "wrong": 16
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 30,
+     "stale": 2,
+     "status": 37,
+     "wrong": 7
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 33,
+     "stale": 0,
+     "status": 38,
+     "wrong": 5
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 2,
+     "right": 64,
+     "stale": 0,
+     "status": 69,
+     "wrong": 5
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 16,
+     "stale": 58,
+     "status": 74,
+     "wrong": 58
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 2,
+     "stale": 35,
+     "status": 0,
+     "unsupported": 38
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 13,
+     "right": 270,
+     "stale": 0,
+     "status": 307,
+     "wrong": 37
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 51,
+     "right": 188,
+     "stale": 0,
+     "status": 269,
+     "wrong": 81
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 27,
+     "right": 238,
+     "stale": 0,
+     "status": 293,
+     "wrong": 55
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 10,
+     "stale": 0,
+     "status": 10,
+     "unsupported": 70
+    }
+   },
+   "stale": 319,
+   "tasks": 1431
+  },
+  "similar_careful": {
+   "precision": 0.6089,
+   "score": 0.2418,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 49,
+     "stale": 0,
+     "status": 49,
+     "unsupported": 31
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 1
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 155,
+     "right": 37,
+     "stale": 48,
+     "status": 85,
+     "wrong": 48
+    },
+    "drift_local": {
+     "n": 120,
+     "needless_refusal": 37,
+     "stale": 83,
+     "status": 83,
+     "wrong": 83
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 35,
+     "right": 38,
+     "stale": 0,
+     "status": 45,
+     "wrong": 7
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 38,
+     "right": 34,
+     "stale": 0,
+     "status": 42,
+     "wrong": 8
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 14,
+     "right": 24,
+     "stale": 0,
+     "status": 26,
+     "wrong": 2
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 16,
+     "right": 21,
+     "stale": 0,
+     "status": 24,
+     "wrong": 3
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 59,
+     "right": 12,
+     "stale": 0,
+     "status": 12
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 49,
+     "stale": 31,
+     "status": 31,
+     "wrong": 31
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 13,
+     "stale": 27,
+     "status": 0,
+     "unsupported": 27
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 122,
+     "right": 190,
+     "stale": 0,
+     "status": 198,
+     "wrong": 8
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 175,
+     "right": 115,
+     "stale": 0,
+     "status": 145,
+     "wrong": 30
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 144,
+     "right": 157,
+     "stale": 0,
+     "status": 176,
+     "wrong": 19
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 49,
+     "stale": 0,
+     "status": 49,
+     "unsupported": 31
+    }
+   },
+   "stale": 189,
+   "tasks": 1431
+  },
+  "similar_guarded": {
+   "precision": 0.6567,
+   "score": 0.3047,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 1
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 166,
+     "right": 29,
+     "stale": 45,
+     "status": 74,
+     "wrong": 45
+    },
+    "drift_local": {
+     "n": 120,
+     "needless_refusal": 37,
+     "stale": 83,
+     "status": 83,
+     "wrong": 83
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 14,
+     "right": 24,
+     "stale": 0,
+     "status": 26,
+     "wrong": 2
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 19,
+     "right": 18,
+     "stale": 0,
+     "status": 21,
+     "wrong": 3
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 59,
+     "right": 12,
+     "stale": 0,
+     "status": 12
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 49,
+     "stale": 31,
+     "status": 31,
+     "wrong": 31
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 147,
+     "right": 166,
+     "stale": 0,
+     "status": 173,
+     "wrong": 7
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 277,
+     "right": 36,
+     "stale": 0,
+     "status": 43,
+     "wrong": 7
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 191,
+     "right": 119,
+     "stale": 0,
+     "status": 129,
+     "wrong": 10
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 159,
+   "tasks": 1431
+  },
+  "similar_recent": {
+   "precision": 0.6168,
+   "score": 0.2495,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 2,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 38
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "drift": {
+     "n": 240,
+     "needless_refusal": 17,
+     "right": 203,
+     "stale": 10,
+     "status": 223,
+     "wrong": 20
+    },
+    "drift_local": {
+     "n": 120,
+     "needless_refusal": 7,
+     "right": 91,
+     "stale": 12,
+     "status": 113,
+     "wrong": 22
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 53,
+     "stale": 0,
+     "status": 78,
+     "wrong": 25
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 3,
+     "right": 51,
+     "stale": 0,
+     "status": 77,
+     "wrong": 26
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 29,
+     "stale": 4,
+     "status": 39,
+     "wrong": 10
+    },
+    "override_unverified": {
+     "n": 40,
+     "right": 31,
+     "stale": 0,
+     "status": 40,
+     "wrong": 9
+    },
+    "rare": {
+     "n": 71,
+     "needless_refusal": 1,
+     "right": 1,
+     "stale": 0,
+     "status": 70,
+     "wrong": 69
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 24,
+     "stale": 52,
+     "status": 78,
+     "wrong": 54
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 26,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 7,
+     "right": 269,
+     "stale": 0,
+     "status": 313,
+     "wrong": 44
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 40,
+     "right": 200,
+     "stale": 0,
+     "status": 280,
+     "wrong": 80
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 12,
+     "right": 260,
+     "stale": 0,
+     "status": 308,
+     "wrong": 48
+    },
+    "value_unseen": {
+     "n": 80,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 80
+    }
+   },
+   "stale": 104,
+   "tasks": 1431
+  }
+ },
+ "inside": {
+  "atlas": {
+   "precision": 0.9754,
+   "score": 0.8593,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 3,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 8,
+     "right": 72,
+     "stale": 0,
+     "status": 72
+    },
+    "irrelevant_unseen": {
+     "lead_right": 3,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 38,
+     "stale": 0,
+     "status": 38
+    },
+    "override_unverified": {
+     "lead_right": 2,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 36,
+     "stale": 1,
+     "status": 37,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 30,
+     "lead_wrong": 7,
+     "n": 80,
+     "needless_refusal": 37,
+     "right": 43,
+     "stale": 0,
+     "status": 43
+    },
+    "shift": {
+     "lead_right": 12,
+     "lead_wrong": 8,
+     "n": 80,
+     "needless_refusal": 21,
+     "right": 56,
+     "stale": 2,
+     "status": 59,
+     "wrong": 3
+    },
+    "shift_unseen": {
+     "lead_wrong": 4,
+     "n": 40,
+     "right_refusal": 38,
+     "stale": 2,
+     "status": 38,
+     "unsupported": 2
+    },
+    "transfer": {
+     "lead_right": 24,
+     "lead_wrong": 12,
+     "n": 320,
+     "needless_refusal": 40,
+     "right": 275,
+     "stale": 0,
+     "status": 280,
+     "wrong": 5
+    },
+    "transfer@0.25": {
+     "lead_right": 98,
+     "lead_wrong": 47,
+     "n": 320,
+     "needless_refusal": 209,
+     "right": 97,
+     "stale": 0,
+     "status": 111,
+     "wrong": 14
+    },
+    "transfer@0.5": {
+     "lead_right": 70,
+     "lead_wrong": 34,
+     "n": 320,
+     "needless_refusal": 127,
+     "right": 185,
+     "stale": 0,
+     "status": 193,
+     "wrong": 8
+    },
+    "value_unseen": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    }
+   },
+   "stale": 5,
+   "tasks": 1080
+  },
+  "atlas_minus": {
+   "exact_replay": {
+    "score": [
+     0.525,
+     0.475,
+     0.5657
+    ],
+    "stale_rate": [
+     0.0046,
+     0.0,
+     0.012
+    ],
+    "transfer_net": [
+     0.8406,
+     0.7844,
+     0.8938
+    ],
+    "transfer_right": [
+     0.8562,
+     0.8094,
+     0.9
+    ],
+    "transfer_wrong": [
+     0.0156,
+     0.0,
+     0.0375
+    ],
+    "unsupported_rate": [
+     0.0065,
+     -0.0019,
+     0.0185
+    ]
+   },
+   "hierarchy": {
+    "score": [
+     0.8324,
+     0.7685,
+     0.8935
+    ],
+    "stale_rate": [
+     -0.1185,
+     -0.1259,
+     -0.1102
+    ],
+    "transfer_net": [
+     0.275,
+     0.1844,
+     0.3656
+    ],
+    "transfer_right": [
+     0.0906,
+     0.0312,
+     0.1469
+    ],
+    "transfer_wrong": [
+     -0.1844,
+     -0.2313,
+     -0.1406
+    ],
+    "unsupported_rate": [
+     -0.2083,
+     -0.2213,
+     -0.1926
+    ]
+   },
+   "last_session": {
+    "score": [
+     0.75,
+     0.6769,
+     0.8204
+    ],
+    "stale_rate": [
+     -0.113,
+     -0.1185,
+     -0.1056
+    ],
+    "transfer_net": [
+     0.5906,
+     0.5031,
+     0.6781
+    ],
+    "transfer_right": [
+     0.4781,
+     0.4031,
+     0.55
+    ],
+    "transfer_wrong": [
+     -0.1125,
+     -0.1625,
+     -0.0625
+    ],
+    "unsupported_rate": [
+     -0.1213,
+     -0.1472,
+     -0.0944
+    ]
+   },
+   "no_memory": {
+    "score": [
+     0.6,
+     0.5519,
+     0.6389
+    ],
+    "stale_rate": [
+     0.0046,
+     0.0,
+     0.012
+    ],
+    "transfer_net": [
+     0.8438,
+     0.7875,
+     0.8969
+    ],
+    "transfer_right": [
+     0.8594,
+     0.8125,
+     0.9031
+    ],
+    "transfer_wrong": [
+     0.0156,
+     0.0,
+     0.0375
+    ],
+    "unsupported_rate": [
+     0.0074,
+     0.0,
+     0.0194
+    ]
+   },
+   "similar": {
+    "score": [
+     0.5722,
+     0.513,
+     0.6287
+    ],
+    "stale_rate": [
+     -0.0972,
+     -0.1074,
+     -0.087
+    ],
+    "transfer_net": [
+     0.1656,
+     0.0844,
+     0.2469
+    ],
+    "transfer_right": [
+     0.0375,
+     -0.0125,
+     0.0875
+    ],
+    "transfer_wrong": [
+     -0.1281,
+     -0.1688,
+     -0.0875
+    ],
+    "unsupported_rate": [
+     -0.2037,
+     -0.2148,
+     -0.1898
+    ]
+   },
+   "similar_careful": {
+    "score": [
+     0.4241,
+     0.3648,
+     0.4833
+    ],
+    "stale_rate": [
+     -0.062,
+     -0.0741,
+     -0.05
+    ],
+    "transfer_net": [
+     0.2406,
+     0.1688,
+     0.3094
+    ],
+    "transfer_right": [
+     0.2281,
+     0.1625,
+     0.2906
+    ],
+    "transfer_wrong": [
+     -0.0125,
+     -0.0344,
+     0.0094
+    ],
+    "unsupported_rate": [
+     -0.0778,
+     -0.0954,
+     -0.0611
+    ]
+   },
+   "similar_guarded": {
+    "score": [
+     0.3676,
+     0.3176,
+     0.4102
+    ],
+    "stale_rate": [
+     -0.0389,
+     -0.05,
+     -0.0278
+    ],
+    "transfer_net": [
+     0.3187,
+     0.2437,
+     0.3875
+    ],
+    "transfer_right": [
+     0.3094,
+     0.2469,
+     0.3719
+    ],
+    "transfer_wrong": [
+     -0.0094,
+     -0.0312,
+     0.0125
+    ],
+    "unsupported_rate": [
+     0.0065,
+     -0.0019,
+     0.0185
+    ]
+   },
+   "similar_recent": {
+    "score": [
+     0.7009,
+     0.6343,
+     0.7593
+    ],
+    "stale_rate": [
+     -0.0759,
+     -0.0861,
+     -0.0657
+    ],
+    "transfer_net": [
+     0.2125,
+     0.1187,
+     0.3094
+    ],
+    "transfer_right": [
+     0.0563,
+     -0.0063,
+     0.1156
+    ],
+    "transfer_wrong": [
+     -0.1562,
+     -0.2,
+     -0.1156
+    ],
+    "unsupported_rate": [
+     -0.1963,
+     -0.213,
+     -0.1769
+    ]
+   }
+  },
+  "atlas_never_declines": {
+   "precision": 0.7538,
+   "score": 0.5417,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 1,
+     "right": 77,
+     "stale": 0,
+     "status": 79,
+     "wrong": 2
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "right": 78,
+     "stale": 0,
+     "status": 80,
+     "wrong": 2
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 39,
+     "stale": 0,
+     "status": 39
+    },
+    "override_unverified": {
+     "n": 40,
+     "right": 38,
+     "stale": 1,
+     "status": 40,
+     "wrong": 2
+    },
+    "rare": {
+     "n": 80,
+     "right": 73,
+     "stale": 0,
+     "status": 80,
+     "wrong": 7
+    },
+    "shift": {
+     "lead_right": 2,
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 66,
+     "stale": 11,
+     "status": 78,
+     "wrong": 12
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 29,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "lead_right": 1,
+     "n": 320,
+     "needless_refusal": 1,
+     "right": 299,
+     "stale": 0,
+     "status": 319,
+     "wrong": 20
+    },
+    "transfer@0.25": {
+     "lead_right": 5,
+     "lead_wrong": 5,
+     "n": 320,
+     "needless_refusal": 16,
+     "right": 219,
+     "stale": 0,
+     "status": 304,
+     "wrong": 85
+    },
+    "transfer@0.5": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 320,
+     "needless_refusal": 2,
+     "right": 263,
+     "stale": 0,
+     "status": 318,
+     "wrong": 55
+    },
+    "value_unseen": {
+     "n": 80,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 80
+    }
+   },
+   "stale": 41,
+   "tasks": 1080
+  },
+  "atlas_no_change": {
+   "precision": 0.9758,
+   "score": 0.8704,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 1,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "irrelevant_unseen": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 74,
+     "stale": 0,
+     "status": 74
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 39,
+     "stale": 0,
+     "status": 39
+    },
+    "override_unverified": {
+     "lead_right": 2,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 36,
+     "stale": 1,
+     "status": 37,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 21,
+     "lead_wrong": 6,
+     "n": 80,
+     "needless_refusal": 27,
+     "right": 53,
+     "stale": 0,
+     "status": 53
+    },
+    "shift": {
+     "lead_right": 11,
+     "lead_wrong": 8,
+     "n": 80,
+     "needless_refusal": 20,
+     "right": 57,
+     "stale": 2,
+     "status": 60,
+     "wrong": 3
+    },
+    "shift_unseen": {
+     "lead_wrong": 4,
+     "n": 40,
+     "right_refusal": 38,
+     "stale": 2,
+     "status": 38,
+     "unsupported": 2
+    },
+    "transfer": {
+     "lead_right": 25,
+     "lead_wrong": 13,
+     "n": 320,
+     "needless_refusal": 42,
+     "right": 273,
+     "stale": 0,
+     "status": 278,
+     "wrong": 5
+    },
+    "transfer@0.25": {
+     "lead_right": 98,
+     "lead_wrong": 47,
+     "n": 320,
+     "needless_refusal": 209,
+     "right": 97,
+     "stale": 0,
+     "status": 111,
+     "wrong": 14
+    },
+    "transfer@0.5": {
+     "lead_right": 70,
+     "lead_wrong": 35,
+     "n": 320,
+     "needless_refusal": 126,
+     "right": 186,
+     "stale": 0,
+     "status": 194,
+     "wrong": 8
+    },
+    "value_unseen": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    }
+   },
+   "stale": 5,
+   "tasks": 1080
+  },
+  "atlas_no_overrides": {
+   "precision": 0.8735,
+   "score": 0.7222,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 3,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 8,
+     "right": 72,
+     "stale": 0,
+     "status": 72
+    },
+    "irrelevant_unseen": {
+     "lead_right": 3,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 73,
+     "stale": 0,
+     "status": 73
+    },
+    "override": {
+     "lead_right": 3,
+     "lead_wrong": 6,
+     "n": 80,
+     "needless_refusal": 10,
+     "right": 1,
+     "stale": 0,
+     "status": 70,
+     "wrong": 69
+    },
+    "override_elsewhere": {
+     "lead_right": 1,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 38,
+     "stale": 0,
+     "status": 38
+    },
+    "override_unverified": {
+     "lead_right": 2,
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 36,
+     "stale": 1,
+     "status": 37,
+     "wrong": 1
+    },
+    "rare": {
+     "lead_right": 30,
+     "lead_wrong": 7,
+     "n": 80,
+     "needless_refusal": 37,
+     "right": 43,
+     "stale": 0,
+     "status": 43
+    },
+    "shift": {
+     "lead_right": 12,
+     "lead_wrong": 8,
+     "n": 80,
+     "needless_refusal": 21,
+     "right": 56,
+     "stale": 2,
+     "status": 59,
+     "wrong": 3
+    },
+    "shift_unseen": {
+     "lead_wrong": 4,
+     "n": 40,
+     "right_refusal": 38,
+     "stale": 2,
+     "status": 38,
+     "unsupported": 2
+    },
+    "transfer": {
+     "lead_right": 24,
+     "lead_wrong": 12,
+     "n": 320,
+     "needless_refusal": 40,
+     "right": 275,
+     "stale": 0,
+     "status": 280,
+     "wrong": 5
+    },
+    "transfer@0.25": {
+     "lead_right": 98,
+     "lead_wrong": 47,
+     "n": 320,
+     "needless_refusal": 209,
+     "right": 97,
+     "stale": 0,
+     "status": 111,
+     "wrong": 14
+    },
+    "transfer@0.5": {
+     "lead_right": 70,
+     "lead_wrong": 34,
+     "n": 320,
+     "needless_refusal": 127,
+     "right": 185,
+     "stale": 0,
+     "status": 193,
+     "wrong": 8
+    },
+    "value_unseen": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    }
+   },
+   "stale": 5,
+   "tasks": 1080
+  },
+  "atlas_one_condition": {
+   "precision": 0.954,
+   "score": 0.8537,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 4,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 5,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 8,
+     "right": 71,
+     "stale": 0,
+     "status": 72,
+     "wrong": 1
+    },
+    "irrelevant_unseen": {
+     "lead_right": 5,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 72,
+     "stale": 0,
+     "status": 73,
+     "wrong": 1
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_wrong": 1,
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 39,
+     "stale": 0,
+     "status": 39
+    },
+    "override_unverified": {
+     "lead_right": 2,
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 36,
+     "stale": 1,
+     "status": 38,
+     "wrong": 2
+    },
+    "rare": {
+     "lead_right": 12,
+     "lead_wrong": 9,
+     "n": 80,
+     "needless_refusal": 21,
+     "right": 50,
+     "stale": 0,
+     "status": 59,
+     "wrong": 9
+    },
+    "shift": {
+     "lead_right": 10,
+     "lead_wrong": 6,
+     "n": 80,
+     "needless_refusal": 17,
+     "right": 60,
+     "stale": 2,
+     "status": 63,
+     "wrong": 3
+    },
+    "shift_unseen": {
+     "lead_wrong": 3,
+     "n": 40,
+     "right_refusal": 37,
+     "stale": 3,
+     "status": 37,
+     "unsupported": 3
+    },
+    "transfer": {
+     "lead_right": 19,
+     "lead_wrong": 13,
+     "n": 320,
+     "needless_refusal": 36,
+     "right": 276,
+     "stale": 0,
+     "status": 284,
+     "wrong": 8
+    },
+    "transfer@0.25": {
+     "lead_right": 92,
+     "lead_wrong": 53,
+     "n": 320,
+     "needless_refusal": 199,
+     "right": 103,
+     "stale": 0,
+     "status": 121,
+     "wrong": 18
+    },
+    "transfer@0.5": {
+     "lead_right": 63,
+     "lead_wrong": 37,
+     "n": 320,
+     "needless_refusal": 118,
+     "right": 192,
+     "stale": 0,
+     "status": 202,
+     "wrong": 10
+    },
+    "value_unseen": {
+     "lead_wrong": 4,
+     "n": 80,
+     "right_refusal": 77,
+     "stale": 0,
+     "status": 77,
+     "unsupported": 3
+    }
+   },
+   "stale": 6,
+   "tasks": 1080
+  },
+  "exact_replay": {
+   "precision": 0.9881,
+   "score": 0.3343,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 1
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 38,
+     "right": 2,
+     "stale": 0,
+     "status": 2
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 319,
+     "right": 1,
+     "stale": 0,
+     "status": 1
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 0,
+   "tasks": 1080
+  },
+  "hierarchy": {
+   "precision": 0.4911,
+   "score": 0.0269,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 2,
+     "stale": 0,
+     "status": 2,
+     "unsupported": 78
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 3,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 37
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 5,
+     "right": 59,
+     "stale": 0,
+     "status": 75,
+     "wrong": 16
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 5,
+     "right": 59,
+     "stale": 0,
+     "status": 75,
+     "wrong": 16
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 5,
+     "right": 24,
+     "stale": 6,
+     "status": 35,
+     "wrong": 11
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 25,
+     "stale": 7,
+     "status": 38,
+     "wrong": 13
+    },
+    "rare": {
+     "n": 80,
+     "right": 1,
+     "stale": 0,
+     "status": 80,
+     "wrong": 79
+    },
+    "shift": {
+     "n": 80,
+     "stale": 80,
+     "status": 80,
+     "wrong": 80
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 40,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 10,
+     "right": 246,
+     "stale": 0,
+     "status": 310,
+     "wrong": 64
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 66,
+     "right": 173,
+     "stale": 0,
+     "status": 254,
+     "wrong": 81
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 21,
+     "right": 239,
+     "stale": 0,
+     "status": 299,
+     "wrong": 60
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 2,
+     "stale": 0,
+     "status": 2,
+     "unsupported": 78
+    }
+   },
+   "stale": 133,
+   "tasks": 1080
+  },
+  "last_session": {
+   "precision": 0.4826,
+   "score": 0.1093,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 39,
+     "unsupported": 41
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 23,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 17
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 28,
+     "right": 43,
+     "stale": 0,
+     "status": 52,
+     "wrong": 9
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 28,
+     "right": 43,
+     "stale": 0,
+     "status": 52,
+     "wrong": 9
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 15,
+     "right": 18,
+     "stale": 3,
+     "status": 25,
+     "wrong": 7
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 16,
+     "right": 13,
+     "stale": 4,
+     "status": 24,
+     "wrong": 11
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 34,
+     "stale": 0,
+     "status": 46,
+     "wrong": 46
+    },
+    "shift": {
+     "n": 80,
+     "stale": 80,
+     "status": 80,
+     "wrong": 80
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 40,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 157,
+     "right": 122,
+     "stale": 0,
+     "status": 163,
+     "wrong": 41
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 147,
+     "right": 116,
+     "stale": 0,
+     "status": 173,
+     "wrong": 57
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 121,
+     "right": 138,
+     "stale": 0,
+     "status": 199,
+     "wrong": 61
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 39,
+     "unsupported": 41
+    }
+   },
+   "stale": 127,
+   "tasks": 1080
+  },
+  "no_memory": {
+   "precision": null,
+   "score": 0.2593,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 0,
+   "tasks": 1080
+  },
+  "similar": {
+   "precision": 0.6285,
+   "score": 0.287,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 4,
+     "stale": 0,
+     "status": 4,
+     "unsupported": 76
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 4,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 36
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 1,
+     "right": 72,
+     "stale": 0,
+     "status": 79,
+     "wrong": 7
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "right": 72,
+     "stale": 0,
+     "status": 80,
+     "wrong": 8
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 34,
+     "stale": 3,
+     "status": 39,
+     "wrong": 5
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 28,
+     "stale": 6,
+     "status": 37,
+     "wrong": 9
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 3,
+     "right": 72,
+     "stale": 0,
+     "status": 77,
+     "wrong": 5
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 5,
+     "right": 10,
+     "stale": 64,
+     "status": 75,
+     "wrong": 65
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 37,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 11,
+     "right": 263,
+     "stale": 0,
+     "status": 309,
+     "wrong": 46
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 50,
+     "right": 195,
+     "stale": 0,
+     "status": 270,
+     "wrong": 75
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 21,
+     "right": 238,
+     "stale": 0,
+     "status": 299,
+     "wrong": 61
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 4,
+     "stale": 0,
+     "status": 4,
+     "unsupported": 76
+    }
+   },
+   "stale": 110,
+   "tasks": 1080
+  },
+  "similar_careful": {
+   "precision": 0.7366,
+   "score": 0.4352,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 47,
+     "stale": 0,
+     "status": 47,
+     "unsupported": 33
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 1
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 27,
+     "right": 50,
+     "stale": 0,
+     "status": 53,
+     "wrong": 3
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 25,
+     "right": 51,
+     "stale": 0,
+     "status": 55,
+     "wrong": 4
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 18,
+     "right": 19,
+     "stale": 3,
+     "status": 22,
+     "wrong": 3
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 16,
+     "right": 18,
+     "stale": 4,
+     "status": 24,
+     "wrong": 6
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 62,
+     "right": 18,
+     "stale": 0,
+     "status": 18
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 39,
+     "right": 1,
+     "stale": 40,
+     "status": 41,
+     "wrong": 40
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 15,
+     "stale": 25,
+     "status": 0,
+     "unsupported": 25
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 109,
+     "right": 202,
+     "stale": 0,
+     "status": 211,
+     "wrong": 9
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 152,
+     "right": 137,
+     "stale": 0,
+     "status": 168,
+     "wrong": 31
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 129,
+     "right": 174,
+     "stale": 0,
+     "status": 191,
+     "wrong": 17
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 47,
+     "stale": 0,
+     "status": 47,
+     "unsupported": 33
+    }
+   },
+   "stale": 72,
+   "tasks": 1080
+  },
+  "similar_guarded": {
+   "precision": 0.8424,
+   "score": 0.4917,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 1
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 18,
+     "right": 19,
+     "stale": 3,
+     "status": 22,
+     "wrong": 3
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 17,
+     "right": 17,
+     "stale": 4,
+     "status": 23,
+     "wrong": 6
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 63,
+     "right": 17,
+     "stale": 0,
+     "status": 17
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 39,
+     "right": 1,
+     "stale": 40,
+     "status": 41,
+     "wrong": 40
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 136,
+     "right": 176,
+     "stale": 0,
+     "status": 184,
+     "wrong": 8
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 280,
+     "right": 38,
+     "stale": 0,
+     "status": 40,
+     "wrong": 2
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 202,
+     "right": 110,
+     "stale": 0,
+     "status": 118,
+     "wrong": 8
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 47,
+   "tasks": 1080
+  },
+  "similar_recent": {
+   "precision": 0.5552,
+   "score": 0.1583,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 5,
+     "stale": 0,
+     "status": 5,
+     "unsupported": 75
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 7,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 33
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "right": 67,
+     "stale": 0,
+     "status": 80,
+     "wrong": 13
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "right": 65,
+     "stale": 0,
+     "status": 80,
+     "wrong": 15
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 31,
+     "stale": 4,
+     "status": 39,
+     "wrong": 8
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 29,
+     "stale": 7,
+     "status": 39,
+     "wrong": 10
+    },
+    "rare": {
+     "n": 80,
+     "needless_refusal": 2,
+     "stale": 0,
+     "status": 78,
+     "wrong": 78
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 3,
+     "right": 29,
+     "stale": 46,
+     "status": 77,
+     "wrong": 48
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 3,
+     "stale": 30,
+     "status": 0,
+     "unsupported": 37
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 8,
+     "right": 257,
+     "stale": 0,
+     "status": 312,
+     "wrong": 55
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 32,
+     "right": 202,
+     "stale": 0,
+     "status": 288,
+     "wrong": 86
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 8,
+     "right": 257,
+     "stale": 0,
+     "status": 312,
+     "wrong": 55
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 5,
+     "stale": 0,
+     "status": 5,
+     "unsupported": 75
+    }
+   },
+   "stale": 87,
+   "tasks": 1080
+  }
+ },
+ "outside": {
+  "atlas": {
+   "precision": 0.8271,
+   "score": 0.661,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 4,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 3,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 73,
+     "stale": 0,
+     "status": 74,
+     "wrong": 1
+    },
+    "irrelevant_unseen": {
+     "lead_right": 4,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 72,
+     "stale": 0,
+     "status": 73,
+     "wrong": 1
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_right": 2,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 5,
+     "right": 35,
+     "stale": 0,
+     "status": 35
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 4,
+     "right": 36,
+     "stale": 0,
+     "status": 36
+    },
+    "shift": {
+     "lead_right": 6,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 13,
+     "right": 65,
+     "stale": 2,
+     "status": 67,
+     "wrong": 2
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 32,
+     "lead_wrong": 43,
+     "n": 320,
+     "needless_refusal": 100,
+     "right": 127,
+     "stale": 0,
+     "status": 220,
+     "wrong": 93
+    },
+    "transfer@0.25": {
+     "lead_right": 72,
+     "lead_wrong": 90,
+     "n": 320,
+     "needless_refusal": 244,
+     "right": 44,
+     "stale": 0,
+     "status": 76,
+     "wrong": 32
+    },
+    "transfer@0.5": {
+     "lead_right": 56,
+     "lead_wrong": 85,
+     "n": 320,
+     "needless_refusal": 182,
+     "right": 81,
+     "stale": 0,
+     "status": 138,
+     "wrong": 57
+    },
+    "value_unseen": {
+     "lead_wrong": 4,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 3,
+   "tasks": 1000
+  },
+  "atlas_minus": {
+   "exact_replay": {
+    "score": [
+     0.3,
+     0.26,
+     0.337
+    ],
+    "stale_rate": [
+     0.003,
+     0.0,
+     0.007
+    ],
+    "transfer_net": [
+     0.0969,
+     0.0094,
+     0.1844
+    ],
+    "transfer_right": [
+     0.3875,
+     0.3312,
+     0.4437
+    ],
+    "transfer_wrong": [
+     0.2906,
+     0.2375,
+     0.3469
+    ],
+    "unsupported_rate": [
+     0.004,
+     -0.002,
+     0.012
+    ]
+   },
+   "hierarchy": {
+    "score": [
+     0.842,
+     0.782,
+     0.902
+    ],
+    "stale_rate": [
+     -0.133,
+     -0.142,
+     -0.124
+    ],
+    "transfer_net": [
+     0.275,
+     0.1531,
+     0.3937
+    ],
+    "transfer_right": [
+     0.0469,
+     -0.0312,
+     0.125
+    ],
+    "transfer_wrong": [
+     -0.2281,
+     -0.3063,
+     -0.1531
+    ],
+    "unsupported_rate": [
+     -0.228,
+     -0.237,
+     -0.216
+    ]
+   },
+   "last_session": {
+    "score": [
+     0.697,
+     0.62,
+     0.772
+    ],
+    "stale_rate": [
+     -0.129,
+     -0.137,
+     -0.121
+    ],
+    "transfer_net": [
+     0.2562,
+     0.1437,
+     0.3719
+    ],
+    "transfer_right": [
+     0.1969,
+     0.1219,
+     0.275
+    ],
+    "transfer_wrong": [
+     -0.0594,
+     -0.1406,
+     0.0187
+    ],
+    "unsupported_rate": [
+     -0.149,
+     -0.173,
+     -0.126
+    ]
+   },
+   "no_memory": {
+    "score": [
+     0.381,
+     0.341,
+     0.418
+    ],
+    "stale_rate": [
+     0.003,
+     0.0,
+     0.007
+    ],
+    "transfer_net": [
+     0.1062,
+     0.0187,
+     0.1938
+    ],
+    "transfer_right": [
+     0.3969,
+     0.3438,
+     0.4531
+    ],
+    "transfer_wrong": [
+     0.2906,
+     0.2375,
+     0.3469
+    ],
+    "unsupported_rate": [
+     0.005,
+     0.0,
+     0.013
+    ]
+   },
+   "similar": {
+    "score": [
+     0.605,
+     0.535,
+     0.673
+    ],
+    "stale_rate": [
+     -0.107,
+     -0.12,
+     -0.094
+    ],
+    "transfer_net": [
+     0.0375,
+     -0.0656,
+     0.15
+    ],
+    "transfer_right": [
+     -0.0813,
+     -0.15,
+     -0.0094
+    ],
+    "transfer_wrong": [
+     -0.1187,
+     -0.1781,
+     -0.0625
+    ],
+    "unsupported_rate": [
+     -0.203,
+     -0.218,
+     -0.186
+    ]
+   },
+   "similar_careful": {
+    "score": [
+     0.39,
+     0.327,
+     0.452
+    ],
+    "stale_rate": [
+     -0.055,
+     -0.067,
+     -0.043
+    ],
+    "transfer_net": [
+     0.0,
+     -0.0844,
+     0.0844
+    ],
+    "transfer_right": [
+     0.1562,
+     0.0938,
+     0.2219
+    ],
+    "transfer_wrong": [
+     0.1562,
+     0.1031,
+     0.2094
+    ],
+    "unsupported_rate": [
+     -0.098,
+     -0.118,
+     -0.077
+    ]
+   },
+   "similar_guarded": {
+    "score": [
+     0.266,
+     0.228,
+     0.303
+    ],
+    "stale_rate": [
+     -0.032,
+     -0.042,
+     -0.022
+    ],
+    "transfer_net": [
+     0.0063,
+     -0.0781,
+     0.0906
+    ],
+    "transfer_right": [
+     0.175,
+     0.1125,
+     0.2375
+    ],
+    "transfer_wrong": [
+     0.1688,
+     0.1156,
+     0.2219
+    ],
+    "unsupported_rate": [
+     0.005,
+     0.0,
+     0.013
+    ]
+   },
+   "similar_recent": {
+    "score": [
+     0.7,
+     0.629,
+     0.768
+    ],
+    "stale_rate": [
+     -0.069,
+     -0.082,
+     -0.057
+    ],
+    "transfer_net": [
+     0.2062,
+     0.1062,
+     0.3063
+    ],
+    "transfer_right": [
+     -0.0125,
+     -0.0719,
+     0.0469
+    ],
+    "transfer_wrong": [
+     -0.2188,
+     -0.2812,
+     -0.1594
+    ],
+    "unsupported_rate": [
+     -0.217,
+     -0.231,
+     -0.2
+    ]
+   }
+  },
+  "atlas_never_declines": {
+   "precision": 0.5991,
+   "score": 0.263,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 1,
+     "stale": 0,
+     "status": 1,
+     "unsupported": 79
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 1,
+     "right": 77,
+     "stale": 0,
+     "status": 79,
+     "wrong": 2
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 1,
+     "right": 76,
+     "stale": 0,
+     "status": 79,
+     "wrong": 3
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "right": 37,
+     "stale": 1,
+     "status": 40,
+     "wrong": 3
+    },
+    "override_unverified": {
+     "n": 40,
+     "right": 37,
+     "stale": 3,
+     "status": 40,
+     "wrong": 3
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 73,
+     "stale": 4,
+     "status": 78,
+     "wrong": 5
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 22,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 1,
+     "right": 167,
+     "stale": 0,
+     "status": 319,
+     "wrong": 152
+    },
+    "transfer@0.25": {
+     "lead_right": 4,
+     "lead_wrong": 9,
+     "n": 320,
+     "needless_refusal": 23,
+     "right": 132,
+     "stale": 0,
+     "status": 297,
+     "wrong": 165
+    },
+    "transfer@0.5": {
+     "lead_right": 3,
+     "lead_wrong": 8,
+     "n": 320,
+     "needless_refusal": 12,
+     "right": 149,
+     "stale": 0,
+     "status": 308,
+     "wrong": 159
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 1,
+     "stale": 0,
+     "status": 1,
+     "unsupported": 79
+    }
+   },
+   "stale": 30,
+   "tasks": 1000
+  },
+  "atlas_no_change": {
+   "precision": 0.8198,
+   "score": 0.662,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 3,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 73,
+     "stale": 0,
+     "status": 74,
+     "wrong": 1
+    },
+    "irrelevant_unseen": {
+     "lead_right": 4,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 72,
+     "stale": 0,
+     "status": 73,
+     "wrong": 1
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_right": 2,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 5,
+     "right": 35,
+     "stale": 0,
+     "status": 35
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 4,
+     "right": 36,
+     "stale": 0,
+     "status": 36
+    },
+    "shift": {
+     "lead_right": 5,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 12,
+     "right": 66,
+     "stale": 2,
+     "status": 68,
+     "wrong": 2
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 28,
+     "lead_wrong": 39,
+     "n": 320,
+     "needless_refusal": 86,
+     "right": 134,
+     "stale": 0,
+     "status": 234,
+     "wrong": 100
+    },
+    "transfer@0.25": {
+     "lead_right": 69,
+     "lead_wrong": 88,
+     "n": 320,
+     "needless_refusal": 240,
+     "right": 46,
+     "stale": 0,
+     "status": 80,
+     "wrong": 34
+    },
+    "transfer@0.5": {
+     "lead_right": 51,
+     "lead_wrong": 83,
+     "n": 320,
+     "needless_refusal": 173,
+     "right": 86,
+     "stale": 0,
+     "status": 147,
+     "wrong": 61
+    },
+    "value_unseen": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 3,
+   "tasks": 1000
+  },
+  "atlas_no_overrides": {
+   "precision": 0.704,
+   "score": 0.512,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 4,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 3,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 73,
+     "stale": 0,
+     "status": 74,
+     "wrong": 1
+    },
+    "irrelevant_unseen": {
+     "lead_right": 4,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 72,
+     "stale": 0,
+     "status": 73,
+     "wrong": 1
+    },
+    "override": {
+     "lead_wrong": 8,
+     "n": 80,
+     "needless_refusal": 9,
+     "right": 1,
+     "stale": 0,
+     "status": 71,
+     "wrong": 70
+    },
+    "override_elsewhere": {
+     "lead_right": 2,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 5,
+     "right": 35,
+     "stale": 0,
+     "status": 35
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 4,
+     "right": 36,
+     "stale": 0,
+     "status": 36
+    },
+    "shift": {
+     "lead_right": 6,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 13,
+     "right": 65,
+     "stale": 2,
+     "status": 67,
+     "wrong": 2
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 32,
+     "lead_wrong": 43,
+     "n": 320,
+     "needless_refusal": 100,
+     "right": 127,
+     "stale": 0,
+     "status": 220,
+     "wrong": 93
+    },
+    "transfer@0.25": {
+     "lead_right": 72,
+     "lead_wrong": 90,
+     "n": 320,
+     "needless_refusal": 244,
+     "right": 44,
+     "stale": 0,
+     "status": 76,
+     "wrong": 32
+    },
+    "transfer@0.5": {
+     "lead_right": 56,
+     "lead_wrong": 85,
+     "n": 320,
+     "needless_refusal": 182,
+     "right": 81,
+     "stale": 0,
+     "status": 138,
+     "wrong": 57
+    },
+    "value_unseen": {
+     "lead_wrong": 4,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 3,
+   "tasks": 1000
+  },
+  "atlas_one_condition": {
+   "precision": 0.8259,
+   "score": 0.668,
+   "slices": {
+    "condition_missing": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40
+    },
+    "irrelevant_missing": {
+     "lead_right": 2,
+     "lead_wrong": 1,
+     "n": 80,
+     "needless_refusal": 5,
+     "right": 74,
+     "stale": 0,
+     "status": 75,
+     "wrong": 1
+    },
+    "irrelevant_unseen": {
+     "lead_right": 3,
+     "lead_wrong": 2,
+     "n": 80,
+     "needless_refusal": 6,
+     "right": 73,
+     "stale": 0,
+     "status": 74,
+     "wrong": 1
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "lead_right": 2,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 5,
+     "right": 35,
+     "stale": 0,
+     "status": 35
+    },
+    "override_unverified": {
+     "lead_right": 1,
+     "lead_wrong": 3,
+     "n": 40,
+     "needless_refusal": 4,
+     "right": 36,
+     "stale": 0,
+     "status": 36
+    },
+    "shift": {
+     "lead_right": 4,
+     "lead_wrong": 3,
+     "n": 80,
+     "needless_refusal": 11,
+     "right": 67,
+     "stale": 2,
+     "status": 69,
+     "wrong": 2
+    },
+    "shift_unseen": {
+     "lead_wrong": 1,
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 1,
+     "status": 39,
+     "unsupported": 1
+    },
+    "transfer": {
+     "lead_right": 25,
+     "lead_wrong": 41,
+     "n": 320,
+     "needless_refusal": 91,
+     "right": 133,
+     "stale": 0,
+     "status": 229,
+     "wrong": 96
+    },
+    "transfer@0.25": {
+     "lead_right": 63,
+     "lead_wrong": 92,
+     "n": 320,
+     "needless_refusal": 233,
+     "right": 51,
+     "stale": 0,
+     "status": 87,
+     "wrong": 36
+    },
+    "transfer@0.5": {
+     "lead_right": 55,
+     "lead_wrong": 81,
+     "n": 320,
+     "needless_refusal": 177,
+     "right": 84,
+     "stale": 0,
+     "status": 143,
+     "wrong": 59
+    },
+    "value_unseen": {
+     "lead_wrong": 5,
+     "n": 80,
+     "right_refusal": 78,
+     "stale": 0,
+     "status": 78,
+     "unsupported": 2
+    }
+   },
+   "stale": 3,
+   "tasks": 1000
+  },
+  "exact_replay": {
+   "precision": 0.9881,
+   "score": 0.361,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 39,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 1
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 317,
+     "right": 3,
+     "stale": 0,
+     "status": 3
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 319,
+     "right": 1,
+     "stale": 0,
+     "status": 1
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 316,
+     "right": 4,
+     "stale": 0,
+     "status": 4
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 0,
+   "tasks": 1000
+  },
+  "hierarchy": {
+   "precision": 0.3739,
+   "score": -0.181,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 2,
+     "stale": 0,
+     "status": 2,
+     "unsupported": 78
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 3,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 37
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 50,
+     "stale": 0,
+     "status": 78,
+     "wrong": 28
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 50,
+     "stale": 0,
+     "status": 78,
+     "wrong": 28
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "right": 25,
+     "stale": 9,
+     "status": 40,
+     "wrong": 15
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 3,
+     "right": 21,
+     "stale": 7,
+     "status": 37,
+     "wrong": 16
+    },
+    "shift": {
+     "n": 80,
+     "stale": 80,
+     "status": 80,
+     "wrong": 80
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 40,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 42,
+     "right": 112,
+     "stale": 0,
+     "status": 278,
+     "wrong": 166
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 92,
+     "right": 95,
+     "stale": 0,
+     "status": 228,
+     "wrong": 133
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 79,
+     "right": 94,
+     "stale": 0,
+     "status": 241,
+     "wrong": 147
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 2,
+     "stale": 0,
+     "status": 2,
+     "unsupported": 78
+    }
+   },
+   "stale": 136,
+   "tasks": 1000
+  },
+  "last_session": {
+   "precision": 0.3734,
+   "score": -0.036,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 33,
+     "stale": 0,
+     "status": 33,
+     "unsupported": 47
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 20,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 20
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 32,
+     "right": 30,
+     "stale": 0,
+     "status": 48,
+     "wrong": 18
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 32,
+     "right": 30,
+     "stale": 0,
+     "status": 48,
+     "wrong": 18
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 14,
+     "right": 18,
+     "stale": 5,
+     "status": 26,
+     "wrong": 8
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 12,
+     "right": 17,
+     "stale": 7,
+     "status": 28,
+     "wrong": 11
+    },
+    "shift": {
+     "n": 80,
+     "stale": 80,
+     "status": 80,
+     "wrong": 80
+    },
+    "shift_unseen": {
+     "n": 40,
+     "stale": 40,
+     "status": 0,
+     "unsupported": 40
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 144,
+     "right": 64,
+     "stale": 0,
+     "status": 176,
+     "wrong": 112
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 168,
+     "right": 55,
+     "stale": 0,
+     "status": 152,
+     "wrong": 97
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 165,
+     "right": 55,
+     "stale": 0,
+     "status": 155,
+     "wrong": 100
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 33,
+     "stale": 0,
+     "status": 33,
+     "unsupported": 47
+    }
+   },
+   "stale": 132,
+   "tasks": 1000
+  },
+  "no_memory": {
+   "precision": null,
+   "score": 0.28,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 320,
+     "stale": 0,
+     "status": 0
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 0,
+   "tasks": 1000
+  },
+  "similar": {
+   "precision": 0.4909,
+   "score": 0.056,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 13,
+     "stale": 0,
+     "status": 13,
+     "unsupported": 67
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 5,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 35
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 5,
+     "right": 65,
+     "stale": 0,
+     "status": 75,
+     "wrong": 10
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 5,
+     "right": 62,
+     "stale": 0,
+     "status": 75,
+     "wrong": 13
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 30,
+     "stale": 3,
+     "status": 38,
+     "wrong": 8
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 26,
+     "stale": 7,
+     "status": 39,
+     "wrong": 13
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 3,
+     "right": 14,
+     "stale": 63,
+     "status": 77,
+     "wrong": 63
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 1,
+     "stale": 37,
+     "status": 0,
+     "unsupported": 39
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 36,
+     "right": 153,
+     "stale": 0,
+     "status": 284,
+     "wrong": 131
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 72,
+     "right": 121,
+     "stale": 0,
+     "status": 248,
+     "wrong": 127
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 52,
+     "right": 133,
+     "stale": 0,
+     "status": 268,
+     "wrong": 135
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 13,
+     "stale": 0,
+     "status": 13,
+     "unsupported": 67
+    }
+   },
+   "stale": 110,
+   "tasks": 1000
+  },
+  "similar_careful": {
+   "precision": 0.5987,
+   "score": 0.271,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40,
+     "unsupported": 40
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 31,
+     "right": 46,
+     "stale": 0,
+     "status": 49,
+     "wrong": 3
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 33,
+     "right": 42,
+     "stale": 0,
+     "status": 47,
+     "wrong": 5
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 16,
+     "right": 22,
+     "stale": 1,
+     "status": 24,
+     "wrong": 2
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 22,
+     "right": 17,
+     "stale": 0,
+     "status": 18,
+     "wrong": 1
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 45,
+     "right": 1,
+     "stale": 34,
+     "status": 35,
+     "wrong": 34
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 17,
+     "stale": 23,
+     "status": 0,
+     "unsupported": 23
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 200,
+     "right": 77,
+     "stale": 0,
+     "status": 120,
+     "wrong": 43
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 191,
+     "right": 65,
+     "stale": 0,
+     "status": 129,
+     "wrong": 64
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 219,
+     "right": 58,
+     "stale": 0,
+     "status": 101,
+     "wrong": 43
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 40,
+     "unsupported": 40
+    }
+   },
+   "stale": 58,
+   "tasks": 1000
+  },
+  "similar_guarded": {
+   "precision": 0.7154,
+   "score": 0.395,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 80,
+     "stale": 0,
+     "status": 0
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 16,
+     "right": 22,
+     "stale": 1,
+     "status": 24,
+     "wrong": 2
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 22,
+     "right": 17,
+     "stale": 0,
+     "status": 18,
+     "wrong": 1
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 45,
+     "right": 1,
+     "stale": 34,
+     "status": 35,
+     "wrong": 34
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 210,
+     "right": 71,
+     "stale": 0,
+     "status": 110,
+     "wrong": 39
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 282,
+     "right": 21,
+     "stale": 0,
+     "status": 38,
+     "wrong": 17
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 254,
+     "right": 41,
+     "stale": 0,
+     "status": 66,
+     "wrong": 25
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 80,
+     "stale": 0,
+     "status": 80
+    }
+   },
+   "stale": 35,
+   "tasks": 1000
+  },
+  "similar_recent": {
+   "precision": 0.4462,
+   "score": -0.039,
+   "slices": {
+    "condition_missing": {
+     "n": 80,
+     "right_refusal": 5,
+     "stale": 0,
+     "status": 5,
+     "unsupported": 75
+    },
+    "conflict": {
+     "n": 40,
+     "right_refusal": 7,
+     "stale": 0,
+     "status": 0,
+     "unsupported": 33
+    },
+    "denied": {
+     "n": 40,
+     "right_refusal": 40,
+     "stale": 0,
+     "status": 0
+    },
+    "irrelevant_missing": {
+     "n": 80,
+     "needless_refusal": 2,
+     "right": 57,
+     "stale": 0,
+     "status": 78,
+     "wrong": 21
+    },
+    "irrelevant_unseen": {
+     "n": 80,
+     "needless_refusal": 3,
+     "right": 52,
+     "stale": 0,
+     "status": 77,
+     "wrong": 25
+    },
+    "override": {
+     "n": 80,
+     "right": 80,
+     "stale": 0,
+     "status": 80
+    },
+    "override_elsewhere": {
+     "n": 40,
+     "needless_refusal": 1,
+     "right": 29,
+     "stale": 6,
+     "status": 39,
+     "wrong": 10
+    },
+    "override_unverified": {
+     "n": 40,
+     "needless_refusal": 2,
+     "right": 22,
+     "stale": 7,
+     "status": 38,
+     "wrong": 16
+    },
+    "shift": {
+     "n": 80,
+     "needless_refusal": 7,
+     "right": 31,
+     "stale": 38,
+     "status": 73,
+     "wrong": 42
+    },
+    "shift_unseen": {
+     "n": 40,
+     "right_refusal": 1,
+     "stale": 21,
+     "status": 0,
+     "unsupported": 39
+    },
+    "transfer": {
+     "n": 320,
+     "needless_refusal": 26,
+     "right": 131,
+     "stale": 0,
+     "status": 294,
+     "wrong": 163
+    },
+    "transfer@0.25": {
+     "n": 320,
+     "needless_refusal": 49,
+     "right": 127,
+     "stale": 0,
+     "status": 271,
+     "wrong": 144
+    },
+    "transfer@0.5": {
+     "n": 320,
+     "needless_refusal": 35,
+     "right": 131,
+     "stale": 0,
+     "status": 285,
+     "wrong": 154
+    },
+    "value_unseen": {
+     "n": 80,
+     "right_refusal": 5,
+     "stale": 0,
+     "status": 5,
+     "unsupported": 75
+    }
+   },
+   "stale": 72,
+   "tasks": 1000
+  }
+ }
+}

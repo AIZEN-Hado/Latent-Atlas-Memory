@@ -1,0 +1,13 @@
+{
+ "seed_sha256": "204d739f2f7de4fa1c6e735ff6aaa22d5b2141c5dd3f1fdca60d81049954b72d",
+ "worlds": 60,
+ "frozen": {
+  "atlas/contract.py": "7454b926ae49d8521ae7805070985ccc8e9c40befa619a1f50bb29b2d31974a4",
+  "atlas/rules.py": "31e2fdbe1bebe964144d994db64d197a4d6a2d65977524e97fe18c97fa44daa7",
+  "atlas/engine.py": "94985ea2c6d1ddb6db5947257d10ed75b57853ce4c9b7fe407d2376c3cf92490",
+  "benchmarks/episodes.py": "c481da223a069321add5d57c7eaf05a87e9124e001283a3bfffa07e3531741aa",
+  "benchmarks/baselines.py": "a9d2de7111c69224a436bd51eeeff94e80321b8ff16c12098aa8fd3376c34817",
+  "benchmarks/run.py": "74acbf1639a0f1c35180575e220a0903744e2844a6ec2dec546e9025955431ff",
+  "docs/EVALUATION.md": "12abf08c1d835d55d7a5655fa2e6ac787866817d0a44ba82d40d2fb0b696be5f"
+ }
+}
