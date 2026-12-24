@@ -143,3 +143,6 @@ Nine projects never used for tuning: gin and cobra (Go), express, axios and pret
 words define a name. Everything else, starting weights included, is the frozen Python
 version. The same five conditions apply. Prediction: 1, 2, 3 and 5 pass with smaller margins
 than in Python, because the vocabulary and code search were written with Python in mind.
+
+Harness fix before any score existed: the first run crashed at once, because the pattern for
+defined names lacked a group that the code index expects. Nothing else changed.

@@ -26,8 +26,8 @@ SKIP = re.compile(r"(^|/)(docs?|examples?|benchmarks?|bench|vendor|node_modules|
                   r"\.github|ci|tools|scripts|build|site)(/|$)|\.d\.ts$|\.min\.js$")
 DEFINED = re.compile(rb"^[ \t]*(?:export[ \t]+)?(?:pub(?:\([a-z]+\))?[ \t]+)?(?:async[ \t]+)?"
                      rb"(?:static[ \t]+)?(?:def|class|func|fn|function|struct|enum|trait|interface|"
-                     rb"type|module|impl|const|let|var)[ \t]+(?:\([^)]*\)[ \t]*)?([a-z_][a-z0-9_]*)",
-                     re.M)
+                     rb"type|module|impl|const|let|var)[ \t]+(?:\([^)]*\)[ \t]*)?([a-z_][a-z0-9_]*)"
+                     rb"|((?!))", re.M)      # code.identifiers expects a second group
 
 
 def kind(path):
