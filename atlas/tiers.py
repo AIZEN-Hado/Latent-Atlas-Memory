@@ -73,7 +73,7 @@ def split_names(text):
 
 class Tiers:
     def __init__(self, path, session="main"):
-        self.db = sqlite3.connect(path)
+        self.db = sqlite3.connect(path, timeout=30)
         self.db.executescript(SCHEMA)
         self.session = session
 

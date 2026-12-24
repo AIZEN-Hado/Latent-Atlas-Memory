@@ -1,0 +1,222 @@
+{
+ "budget": 8000,
+ "archive_mb": 34.4,
+ "lengths": {
+  "56061 tokens, 15 reads": {
+   "name": {
+    "asked": 100,
+    "slowest_ms": 1,
+    "window": {
+     "found": 10,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 100,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 100,
+     "outdated": 0
+    }
+   },
+   "docstring": {
+    "asked": 17,
+    "slowest_ms": 0,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 17,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 17,
+     "outdated": 0
+    }
+   },
+   "changed": {
+    "asked": 0,
+    "slowest_ms": 0,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 0,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 0,
+     "outdated": 0
+    }
+   },
+   "rule_kept": {
+    "window": false,
+    "tiers": true
+   }
+  },
+  "204587 tokens, 61 reads": {
+   "name": {
+    "asked": 100,
+    "slowest_ms": 3,
+    "window": {
+     "found": 7,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 100,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 100,
+     "outdated": 0
+    }
+   },
+   "docstring": {
+    "asked": 83,
+    "slowest_ms": 2,
+    "window": {
+     "found": 1,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 74,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 75,
+     "outdated": 0
+    }
+   },
+   "changed": {
+    "asked": 0,
+    "slowest_ms": 0,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 0,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 0,
+     "outdated": 0
+    }
+   },
+   "rule_kept": {
+    "window": false,
+    "tiers": true
+   }
+  },
+  "1001356 tokens, 266 reads": {
+   "name": {
+    "asked": 100,
+    "slowest_ms": 11,
+    "window": {
+     "found": 1,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 100,
+     "outdated": 0
+    },
+    "tiers": {
+     "found": 100,
+     "outdated": 0
+    }
+   },
+   "docstring": {
+    "asked": 100,
+    "slowest_ms": 13,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 87,
+     "outdated": 2
+    },
+    "tiers": {
+     "found": 87,
+     "outdated": 1
+    }
+   },
+   "changed": {
+    "asked": 38,
+    "slowest_ms": 10,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 36,
+     "outdated": 33
+    },
+    "tiers": {
+     "found": 38,
+     "outdated": 2
+    }
+   },
+   "rule_kept": {
+    "window": false,
+    "tiers": true
+   }
+  },
+  "4001857 tokens, 1044 reads": {
+   "name": {
+    "asked": 100,
+    "slowest_ms": 48,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 97,
+     "outdated": 2
+    },
+    "tiers": {
+     "found": 100,
+     "outdated": 0
+    }
+   },
+   "docstring": {
+    "asked": 100,
+    "slowest_ms": 37,
+    "window": {
+     "found": 2,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 82,
+     "outdated": 6
+    },
+    "tiers": {
+     "found": 83,
+     "outdated": 0
+    }
+   },
+   "changed": {
+    "asked": 100,
+    "slowest_ms": 49,
+    "window": {
+     "found": 0,
+     "outdated": 0
+    },
+    "plain": {
+     "found": 96,
+     "outdated": 77
+    },
+    "tiers": {
+     "found": 100,
+     "outdated": 2
+    }
+   },
+   "rule_kept": {
+    "window": false,
+    "tiers": true
+   }
+  }
+ }
+}

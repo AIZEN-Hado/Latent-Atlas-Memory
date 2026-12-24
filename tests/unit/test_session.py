@@ -133,7 +133,7 @@ class TestSession(unittest.TestCase):
                              capture_output=True, text=True, check=True).stdout
         replies = [json.loads(line) for line in out.splitlines()]
         self.assertEqual([r["id"] for r in replies], [1, 2, 3, 4, 5, 6, None])
-        self.assertEqual(len(replies[1]["result"]["tools"]), 3)
+        self.assertEqual(len(replies[1]["result"]["tools"]), 6)
         self.assertIn("Flush first.", replies[3]["result"]["content"][0]["text"])
         self.assertTrue(replies[4]["result"]["isError"])
 

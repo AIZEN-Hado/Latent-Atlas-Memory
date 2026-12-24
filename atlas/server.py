@@ -2,14 +2,17 @@
 
     claude mcp add atlas -- python3 -m atlas.server /path/to/project
 
-Tools: memory_begin, memory_finish, memory_forget. The project is fixed when the server
+Tools: memory_begin, memory_finish, memory_forget for notes on finished tasks, and
+memory_keep, memory_search, memory_open for the running session's archive (atlas/tiers.py). The project is fixed when the server
 starts, so an agent cannot point it at another folder.
 """
 import json
 import subprocess
 import sys
 
+from atlas.hook import clean, store_path
 from atlas.session import ProjectMemory
+from atlas.tiers import Tiers
 
 TEXT, FLAG = {"type": "string"}, {"type": "boolean"}
 TOOLS = [
@@ -30,13 +33,53 @@ TOOLS = [
                         "uncommitted changes, so pass them if the work is already committed"),
              replaces=dict(type="integer", description="Number of an older note this corrects")),
              required=["task", "note", "worked"])),
+    dict(name="memory_keep", description="Keep a goal, rule or decision word for word in the "
+         "working context for the rest of this session, through any compaction.",
+         inputSchema=dict(type="object", properties=dict(
+             kind=dict(TEXT, enum=["goal", "rule", "decision"]), text=TEXT,
+             replaces=dict(type="integer", description="Number of the item this corrects")),
+             required=["kind", "text"])),
+    dict(name="memory_search", description="Search everything seen in this and earlier sessions: "
+         "files read, command output, requests. Use it before reading or running something "
+         "again. Naming a function or file works best.",
+         inputSchema=dict(type="object", properties=dict(query=TEXT), required=["query"])),
+    dict(name="memory_open", description="Read an archived item word for word by its number.",
+         inputSchema=dict(type="object", properties=dict(
+             id=dict(type="integer"), start=dict(type="integer", description="First character")),
+             required=["id"])),
     dict(name="memory_forget", description="Delete a note for good, by its number.",
          inputSchema=dict(type="object", properties=dict(id=dict(type="integer")),
                           required=["id"])),
 ]
 
 
+def archive(repo, name, given):
+    path = store_path(repo)[1]
+    if path is None:
+        raise ValueError("not a git repository")
+    tiers = Tiers(path)
+    try:                                 # work in the session that was active last
+        last = tiers.db.execute("SELECT session FROM items ORDER BY id DESC LIMIT 1").fetchone()
+        tiers.session = last[0] if last else "main"
+        if name == "memory_keep":
+            if given["kind"] not in ("goal", "rule", "decision"):
+                raise ValueError("kind must be goal, rule or decision")
+            text = clean(given["text"])
+            old = given.get("replaces")
+            key = tiers.replace(old, given["kind"], text) if old else tiers.add(given["kind"], text)
+            return f"Kept as #{key}."
+        if name == "memory_open":
+            return tiers.open(given["id"], given.get("start", 0)) or "Nothing there."
+        found = tiers.search(given["query"])
+        return "\n\n".join(f"#{k}{f' {source}' if source else ''} (part {place + 1}):\n{body.strip()}"
+                           for k, place, source, body in found) or "Nothing found."
+    finally:
+        tiers.close()
+
+
 def call(repo, name, given):
+    if name in ("memory_keep", "memory_search", "memory_open"):
+        return archive(repo, name, given)
     memory = ProjectMemory(repo)         # reopened each time, to see new commits and branches
     try:
         if name == "memory_begin":

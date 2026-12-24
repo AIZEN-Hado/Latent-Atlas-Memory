@@ -24,4 +24,6 @@ Read only your lane before resuming.
 - Tool: `python3 -m atlas.where REPO "task"` works on any git repository.
 - State: one joined memory (`atlas/session.py`, MCP server `atlas/server.py`, `docs/BRIEFING.md`). Ranking past tasks by predicted files passes its gate in all 18 projects.
 - Owner declined the paid agent test for now. Do not run it without a new yes.
-- Next: use the memory in real sessions, and add footprint checks (`atlas/footprint.py`) to notes.
+- Direction from the owner: a persistent multi-tier memory that removes the context limit, and nothing else.
+- State: tiers (`atlas/tiers.py`), Claude Code hooks (`atlas/hook.py`), six MCP tools (`atlas/server.py`), `docs/TIERS.md`. Gate missed on one condition: sympy docstring recall 83, needed 85.
+- Next: run it inside a real Claude Code session, then improve recall when the words differ.
