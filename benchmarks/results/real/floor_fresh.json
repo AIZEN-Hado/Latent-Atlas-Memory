@@ -1,0 +1,265 @@
+{
+ "counted": [
+  "babel"
+ ],
+ "not_counted": {
+  "matplotlib": 1,
+  "PyWavelets": 0,
+  "mpmath": 2,
+  "attrs": 0,
+  "pint": 0,
+  "marshmallow": 0,
+  "more-itertools": 4
+ },
+ "overall": {
+  "broken": {
+   "n": 18,
+   "replay": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "checked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "checked_repair": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "checked_probe": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "replay_repair": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stale_runs": {
+    "replay": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "checked": [
+     0.6667,
+     0.4444,
+     0.8889
+    ],
+    "checked_repair": [
+     0.6667,
+     0.4444,
+     0.8889
+    ],
+    "checked_probe": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "replay_repair": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "working": {
+   "n": 18,
+   "replay": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "checked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "checked_repair": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "checked_probe": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "replay_repair": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "stale_runs": {
+    "replay": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "checked": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "checked_repair": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "checked_probe": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "replay_repair": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "harm_on_working": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hint_available": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "libraries": {
+  "babel": {
+   "broken": {
+    "n": 18,
+    "replay": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "checked": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "checked_repair": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "checked_probe": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "replay_repair": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale_runs": {
+     "replay": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "checked": [
+      0.6667,
+      0.4444,
+      0.8889
+     ],
+     "checked_repair": [
+      0.6667,
+      0.4444,
+      0.8889
+     ],
+     "checked_probe": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "replay_repair": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "working": {
+    "n": 18,
+    "replay": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "checked": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "checked_repair": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "checked_probe": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "replay_repair": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "stale_runs": {
+     "replay": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "checked": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "checked_repair": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "checked_probe": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "replay_repair": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "harm_on_working": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hint_available": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "gate": {
+  "1 no model fixes at least 10% of broken memories": false,
+  "2 no harm to memories that still work": true,
+  "3 the cautious policy runs broken code in at most 60% of broken tasks": false
+ }
+}

@@ -65,3 +65,29 @@ worked. Also, importing matplotlib's test package aborted its collection. Both a
 `benchmarks/real/worker.py` and that collection was discarded. Only counts of working
 examples were seen. The gate and policies are unchanged. Development data was collected
 before the fix, which matters little there because those examples name `np.` and `pd.`.
+
+## Result on the fresh libraries: gate failed, test underpowered
+
+Scored once on frozen code (commit `8859e91`). Only babel had 10 or more broken tasks, with 18.
+The others had 0 to 4, because their examples rarely broke across releases or few of them ran.
+
+| Condition | Result |
+|---|---|
+| 1. `checked_probe` fixes at least 10% | **Fail**: 0 of 18 |
+| 2. No harm to working memories | Pass: 18 of 18 kept |
+| 3. `checked_repair` runs broken code in at most 60% | **Fail**: 67% (44% to 89%) |
+
+None of the 18 babel breaks had printed a deprecation notice, so there was nothing to repair
+from. They were not deprecations: examples relied on names babel had imported incidentally
+(`date`, `time`), on a private module (`babel._compat`), or on a dependency it dropped (`pytz`).
+
+What this says:
+
+- The 26% repair rate on development libraries (numpy, pandas, networkx) is development
+  evidence only. It has not been confirmed on libraries it was not written against.
+- Repair from hints works only where a library warns before it removes something. Many
+  breakages give no warning.
+- A useful confirmation needs libraries chosen for frequent, announced breaking changes.
+  The 12 libraries from the footprint test had 388 breaks, and 47% had hints. They were not
+  used to write the repair rules, but six scipy notices were read beforehand, so they are
+  not fully fresh.
