@@ -146,3 +146,58 @@ than in Python, because the vocabulary and code search were written with Python 
 
 Harness fix before any score existed: the first run crashed at once, because the pattern for
 defined names lacked a group that the code index expects. Nothing else changed.
+
+## Version 2 results
+
+Each set was scored once, on the code frozen in `e42b83d` (Python) and `425eb34` plus the crash
+fix (other languages). Points are percentage points of a task's files found in five suggestions.
+
+| Condition | 9 held-out Python projects (3,392 tasks) | 9 projects in 5 other languages (2,883 tasks) |
+|---|---|---|
+| 1. Full, minus code search | **Pass** +12.4 (11.2 to 13.6) | **Pass** +9.6 (8.3 to 10.8) |
+| 2. Full, minus memory | **Pass** +15.1 (13.8 to 16.5) | **Pass** +13.0 (11.6 to 14.4) |
+| 3. Leak-free, minus code search | **Pass** +13.6 (12.1 to 14.9) | **Pass** +12.5 (11.1 to 13.9) |
+| 3. Leak-free, relative to memory | +32% (29 to 36) | +23% (19 to 26) |
+| 4. Leak-free, minus the same model frozen | **Pass** +1.7 (0.9 to 2.5) | **Fail** +0.1 (-0.7 to 0.8) |
+| 5. Full, tests, minus memory | **Pass** +19.7 (18.4 to 21.2) | **Pass** +13.9 (12.7 to 15.3) |
+
+Share of a task's real files found in five suggestions:
+
+| | Learning memory | Code search | Memory only |
+|---|---:|---:|---:|
+| Python, source, full | 79.3% | 66.9% | 64.2% |
+| Python, source, leak-free | 56.1% | 42.5% | 42.3% |
+| Python, tests, full | 75.7% | 58.9% | 55.9% |
+| Other languages, source, full | 76.6% | 67.0% | 63.6% |
+| Other languages, source, leak-free | 53.9% | 41.4% | 43.9% |
+| Other languages, tests, full | 62.4% | 52.1% | 48.4% |
+
+The learning memory beat both rivals on source files in all 18 projects, with full and with
+leak-free descriptions.
+
+### Limits
+
+- The nine Python projects had been scored once for version 1, so their version 1 numbers were
+  known when version 2 was designed. Nothing was tuned on them. The other-language projects
+  are the cleaner test.
+- Updating the ranking weights during use adds little: 1.7 points in Python, none measurable
+  elsewhere. The gain comes from combining remembered tasks with code search, using weights
+  learned beforehand. New tasks still enter the memory in both cases.
+- Leak-free text is still written by the person who made the fix. Real issue text could not be
+  reached from this workspace, and may be harder or easier.
+- Leak-free mode also strips words from code search, which depends on them most.
+- Code search here is one ranked lookup. A capable agent searches repeatedly.
+- The Java name pattern missed definitions behind `public`, which weakens code search and the
+  learning memory alike on gson. `atlas/where.py` includes those modifiers.
+- Finding files is not finishing tasks. That needs the agent test.
+
+## Using it
+
+```sh
+python3 -m atlas.where REPO "description of the task" [--json]
+```
+
+This learns a repository's history into a file inside its `.git` folder, then only new commits.
+On django it read 9,744 past tasks in about 4 seconds and answered in about 1 second after
+that. It uses the starting weights without updating them, and its move tracking and code
+search are close to, not identical to, the benchmark's.

@@ -20,4 +20,6 @@ Read only your lane before resuming.
 - Open: the agent test in `docs/AGENT_TEST.md` is designed but not run. It needs owner approval for model cost.
 - State: no-model repair floor built (`atlas/repair.py`, `benchmarks/agent/floor.py`). Development: 26% of broken memories fixed. Fresh libraries: gate failed, only one library had enough breaks. See `docs/AGENT_TEST.md`.
 - State: project-history memory test (`benchmarks/history/`, `docs/HISTORY.md`). Held out on 9 projects, all three gate conditions pass: +5.6 points on source files and +6.9 on tests over memory that skips missing files, and 2.45 times file-name search.
-- Next: give the engine a file-and-test recall built on `benchmarks/history/recall.py`, then run the agent test if approved.
+- State: learning memory v2 (`atlas/locate.py`, `docs/HISTORY.md`). Held-out Python: all five conditions pass. Nine projects in Go, JavaScript, Rust, Java and Ruby: four pass, weight updates from use show no gain.
+- Tool: `python3 -m atlas.where REPO "task"` works on any git repository.
+- Next: agent test (`docs/AGENT_TEST.md`), now comparing an agent with and without `atlas.where`. Needs owner approval for model cost.

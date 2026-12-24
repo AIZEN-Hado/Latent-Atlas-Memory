@@ -41,9 +41,24 @@ CREATE TABLE IF NOT EXISTS model(name TEXT PRIMARY KEY, value TEXT NOT NULL);
 """
 
 
+# Other languages, as measured in benchmarks/history/polyglot.py.
+OTHER = re.compile(r"\.(go|js|mjs|cjs|ts|tsx|jsx|rs|java|kt|rb|php|c|cc|cpp|h|hpp|cs|swift|scala)$")
+OTHER_TEST = re.compile(
+    r"(^|/)(tests?|testing|spec|specs|__tests__|test-?fixtures?)(/|$)|_test\.go$"
+    r"|\.(test|spec)\.[cm]?[jt]sx?$|(Test|Tests)\.(java|kt)$|_spec\.rb$|(^|/)test_[^/]*\.rb$"
+    r"|_test\.rb$|(^|/)src/test/")
+OTHER_SKIP = re.compile(r"(^|/)(docs?|examples?|benchmarks?|bench|vendor|node_modules|dist|website|"
+                        r"\.github|ci|tools|scripts|build|site)(/|$)|\.d\.ts$|\.min\.js$")
+
+
 def kind(path):
+    """"source", "test" or None for files that are neither."""
     if not path.endswith(".py"):
-        return None
+        if not OTHER.search(path):
+            return None
+        if OTHER_TEST.search(path):
+            return "test"
+        return None if OTHER_SKIP.search(path) else "source"
     if TEST.search(path):
         return "test"
     return None if SKIP.search(path) else "source"
@@ -122,10 +137,12 @@ class Locator:
         self.renamed[old] = new
         self.earlier[new].add(old)
 
-    def moved(self, old, new):
-        """Tell the memory a file was moved, so what it knew about old applies to new."""
-        with self.db:
-            self.db.execute("INSERT INTO moves(old, new) VALUES(?, ?)", (old, new))
+    def moved(self, old, new, save=True):
+        """Tell the memory a file was moved, so what it knew about old applies to new.
+        With save=False the caller commits the database itself, here and in learn()."""
+        self.db.execute("INSERT INTO moves(old, new) VALUES(?, ?)", (old, new))
+        if save:
+            self.db.commit()
         self._move(old, new)
 
     def _follow(self, path, alive):
@@ -287,7 +304,8 @@ class Locator:
         out["why"] = dict(why)
         return out
 
-    def learn(self, description, changed, files=None, code=None, clock=None, train=True):
+    def learn(self, description, changed, files=None, code=None, clock=None, train=True,
+              save=True):
         """Record a finished task and take one learning step on what it really changed.
         With train=False it is only remembered, as during a warm-up."""
         clock = self.clock + 1 if clock is None else clock
@@ -295,7 +313,8 @@ class Locator:
         alive = set(files) if files is not None else set(self.words_of) | set(changed)
         source = [p for p in changed if kind(p) == "source"]
         tests = [p for p in changed if kind(p) == "test"]
-        self._sync(alive)
+        if train:
+            self._sync(alive)
         picked = ()
         for wanted, gold in (("source", set(source)), ("test", set(tests))) if train else ():
             rows = self._rows(description, wanted, alive, clock, code, picked)
@@ -305,8 +324,9 @@ class Locator:
                 self._step(labelled)
             if wanted == "source":
                 picked = ranked
-        with self.db:
-            self.db.execute("INSERT INTO tasks(clock, description, source, tests) VALUES(?,?,?,?)",
-                            (clock, description, json.dumps(source), json.dumps(tests)))
-            self.db.execute("INSERT OR REPLACE INTO model VALUES('weights', ?)", (json.dumps(self.w),))
+        self.db.execute("INSERT INTO tasks(clock, description, source, tests) VALUES(?,?,?,?)",
+                        (clock, description, json.dumps(source), json.dumps(tests)))
+        self.db.execute("INSERT OR REPLACE INTO model VALUES('weights', ?)", (json.dumps(self.w),))
+        if save:
+            self.db.commit()
         self._remember(description, source, tests, clock)
