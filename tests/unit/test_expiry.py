@@ -66,6 +66,14 @@ class TestFootprint(unittest.TestCase):
         self.assertTrue(self.gone("t = fakelib.load('p'); t.append(1)\n"))
         self.assertTrue(self.gone("from fakelib import info\n"))
 
+    def test_method_left_behind_as_a_raising_attribute(self):
+        stub = NEW.replace("class Table:", """class Table:
+    @property
+    def append(self):
+        raise AttributeError("append was removed")""")
+        self.assertTrue(self.gone("t = fakelib.load('p'); t.append(1)\n", stub))
+        self.assertFalse(self.gone("fakelib.Table.rows\n", stub))
+
     def test_changed_arguments(self):
         self.assertTrue(self.gone("fakelib.load('p', ',')\n"))
         self.assertTrue(self.gone("fakelib.load('p').mean(level=1)\n"))

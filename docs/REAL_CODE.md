@@ -119,10 +119,29 @@ Looking up every footprint took 35 seconds in total. Running the lessons took 46
   that check automatically from the run that created the memory, and measuring it on real
   release histories. The literature search was short, so this is not a novelty claim.
 
+## After the held-out run
+
+These changes came later. The held-out numbers above were produced before them.
+
+- **A missed removal pattern, now fixed.** numpy 2 keeps some removed methods, such as
+  `ndarray.itemset`, as class attributes that raise only on use. The check found them on the
+  class and passed them. It now flags an attribute that was called but is no longer a method.
+  This pattern accounts for 6 held-out misses (scipy, astropy, biopython).
+- **Repair hints.** Of the 388 held-out memories that broke, 184 (47%) had printed a
+  deprecation notice naming a replacement on their last successful run. The engine now stores
+  those notices and returns them with a stale memory. This was observed after the run, so it
+  is a lead, not a tested result.
+- **End-to-end check.** `benchmarks/real/upgrade_demo.py` saves 13 numpy solutions under
+  numpy 1.26 and recalls them under numpy 2.1, using the engine itself. It answered 12 of 13
+  correctly: it picked the surviving alternative, or reported stale with the missing name and
+  a hint. The miss was `uint8 + 300`, which now raises because of a behavior change that no
+  name lookup can see.
+
 ## Reproduce
 
 ```sh
 python3 -m benchmarks.real.harvest LIBRARY OUTPUT_DIR        # needs uv, PyPI, a sandbox
 python3 -m benchmarks.real.verdict OUTPUT_DIR --split held_out
 python3 -m benchmarks.real.posthoc OUTPUT_DIR benchmarks/results/real/held_out.json
+python3 -m benchmarks.real.upgrade_demo                        # needs uv and PyPI
 ```

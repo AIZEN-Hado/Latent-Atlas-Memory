@@ -1,0 +1,19 @@
+array of missing values  applicable right np.full(3, np.nan)
+cast to float            applicable right np.array([1, 2]).astype(np.float64)
+set one element          applicable right a = np.zeros(3)
+a[0] = 1.0
+round to 2 places        stale      right numpy no longer has round_
+                                          hint: DeprecationWarning: `round_` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `r
+product of values        stale      right numpy no longer has product
+                                          hint: DeprecationWarning: `product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `
+swap byte order          stale      right numpy.ndarray.newbyteorder is no longer a method
+common dtype             stale      right numpy no longer has find_common_type
+                                          hint: DeprecationWarning: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See
+list to floats           stale      right numpy no longer has asfarray
+membership test          applicable right np.in1d([1, 2], [2])
+integrate samples        applicable right np.trapz([1, 2, 3])
+count unique             applicable right np.unique([1, 1, 2], return_counts=True)
+sort complex             applicable right np.sort_complex([2 + 1j, 1 + 1j])
+add to small ints        applicable WRONG np.array([1], dtype=np.uint8) + 300
+{"old": "1.26.4", "new": "2.1.3", "right": 12, "wrong": 1}

@@ -1,8 +1,8 @@
 # Codex handoff
 
-- State: `atlas/footprint.py` (what a solution used, and what is gone) and `atlas/expiry.py` (risk of not working) are new and tested. The conditional recall engine is unchanged.
-- Files: `atlas/`, `tests/unit/`. Branch `codex/memory-core` has a separate, earlier `atlas/` package. The two are not merged and share file names.
-- Verification: `python3 -m unittest`.
-- Open: footprints are not yet stored by `Atlas.record` or checked by `Atlas.recall`.
-- Open: dated notices should rank re-runs only. They wrongly withheld 7% of working geopandas lessons.
-- Next: store the footprint with each verified event, and return `stale` with the missing names when the current workspace lacks one.
+- State: contract v3. `Atlas.record` stores each event's footprint and notices. `Atlas.recall` sets aside successes whose footprint fails in the current process. It then returns another working action, or `stale` with `missing` names and the library's `hints`. Version 2 journals are upgraded in place.
+- Files: `atlas/contract.py`, `atlas/engine.py`, `atlas/footprint.py`, `tests/unit/test_footprint_recall.py`.
+- Verification: `python3 -m unittest` (36 tests). Synthetic results in `benchmarks/results/dev.json` are unchanged.
+- Open: behavior changes (same names, different results) are invisible to footprints.
+- Open: branch `codex/memory-core` has its own `atlas/` package and is not merged with this one.
+- Next: reconcile the two `atlas/` packages before either branch reaches main.

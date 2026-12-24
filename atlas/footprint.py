@@ -7,7 +7,9 @@ without running the code. Names and arguments only: changed behavior is not visi
 Standard library only, and valid on Python 3.8, because it runs inside old environments.
 """
 import ast
+import contextlib
 import importlib
+import io
 import inspect
 import types
 import warnings
@@ -82,6 +84,12 @@ def trace(cells, namespace):
         return function
 
     namespace = dict(namespace, __used__=used, __called__=called)
+    with contextlib.redirect_stdout(io.StringIO()):
+        _replay(cells, namespace, entries)
+    return sorted((list(e[:5]) + [list(e[5])] for e in entries if check(e) is None), key=repr)
+
+
+def _replay(cells, namespace, entries):
     for cell in cells:
         tree = ast.parse(cell)
         for node in ast.walk(tree):
@@ -94,7 +102,6 @@ def trace(cells, namespace):
                                if _third_party(a.name))
         tree = ast.fix_missing_locations(_Instrument().visit(tree))
         exec(compile(ast.Interactive(tree.body), "<trace>", "single"), namespace)
-    return sorted((list(e[:5]) + [list(e[5])] for e in entries if check(e) is None), key=repr)
 
 
 def names_in_text(cells, aliases):
@@ -164,6 +171,15 @@ def check(entry):
         return None if kind == "function" else f"{label} no longer has {attr}"
     if count is None:
         return None
+    if kind == "class":
+        # A removed method can survive as a class attribute that raises on use (numpy 2).
+        # Entries that were never methods are dropped at trace time, so this cannot misfire.
+        try:
+            static = inspect.getattr_static(owner, attr)
+        except AttributeError:
+            static = None
+        if isinstance(static, (types.GetSetDescriptorType, types.MemberDescriptorType, property)):
+            return f"{label}.{attr} is no longer a method"
     member = getattr(owner, attr)
     try:
         signature = inspect.signature(member)
