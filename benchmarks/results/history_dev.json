@@ -1,0 +1,359 @@
+{
+ "source_vs_memory_existing": [
+  0.0519,
+  0.0343,
+  0.0695
+ ],
+ "source_ratio_vs_path_search": [
+  2.6143,
+  2.4042,
+  2.8698
+ ],
+ "tests_vs_memory_existing": [
+  0.0231,
+  0.0063,
+  0.0406
+ ],
+ "source_vs_plain_memory": [
+  0.0873,
+  0.069,
+  0.1059
+ ],
+ "gate": {
+  "1 source files: Atlas beats memory that skips missing files": true,
+  "2 source files: Atlas at least doubles file-name search": true,
+  "3 tests: Atlas beats memory that skips missing files": true
+ },
+ "projects": {
+  "django": {
+   "atlas/source": {
+    "recall": 0.6106,
+    "hit": 0.7025,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.4984,
+    "hit": 0.5825,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6106,
+    "hit": 0.7025,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.476,
+    "hit": 0.5625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6058,
+    "hit": 0.6975,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.4949,
+    "hit": 0.5825,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.5802,
+    "hit": 0.6725,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.48,
+    "hit": 0.5625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.0823,
+    "hit": 0.1,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.047,
+    "hit": 0.075,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.5682,
+    "hit": 0.6575,
+    "stale": 0.056,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.4486,
+    "hit": 0.5225,
+    "stale": 0.2085,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.5743,
+    "hit": 0.6625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.4785,
+    "hit": 0.5575,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.2193,
+    "hit": 0.2725,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.1578,
+    "hit": 0.1875,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.132,
+    "hit": 0.155,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.1155,
+    "hit": 0.1425,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "sympy": {
+   "atlas/source": {
+    "recall": 0.5564,
+    "hit": 0.6275,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.5604,
+    "hit": 0.6,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.5564,
+    "hit": 0.6275,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.5544,
+    "hit": 0.5925,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.5453,
+    "hit": 0.6175,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.5516,
+    "hit": 0.5925,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.5266,
+    "hit": 0.595,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.5236,
+    "hit": 0.5675,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.0821,
+    "hit": 0.105,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.1107,
+    "hit": 0.1375,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.5144,
+    "hit": 0.5825,
+    "stale": 0.0595,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.508,
+    "hit": 0.55,
+    "stale": 0.1037,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.5166,
+    "hit": 0.5875,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.5214,
+    "hit": 0.5625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.205,
+    "hit": 0.2525,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.2062,
+    "hit": 0.2225,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.32,
+    "hit": 0.355,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.3493,
+    "hit": 0.38,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "pytest": {
+   "atlas/source": {
+    "recall": 0.6678,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.6642,
+    "hit": 0.73,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6678,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.6696,
+    "hit": 0.7375,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6456,
+    "hit": 0.7225,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.6752,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.6218,
+    "hit": 0.6975,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.6351,
+    "hit": 0.695,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.273,
+    "hit": 0.35,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.2693,
+    "hit": 0.32,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.4903,
+    "hit": 0.5625,
+    "stale": 0.3642,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.6314,
+    "hit": 0.6975,
+    "stale": 0.1973,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.5882,
+    "hit": 0.6625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.6539,
+    "hit": 0.72,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.2775,
+    "hit": 0.3325,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.2263,
+    "hit": 0.2575,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.3405,
+    "hit": 0.405,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.319,
+    "hit": 0.355,
+    "stale": 0.0,
+    "n": 400
+   }
+  }
+ }
+}
