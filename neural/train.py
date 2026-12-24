@@ -26,15 +26,15 @@ def main(out, steps, seed, longest, price=.05):
         return optax.apply_updates(p, up), state, seen
 
     began, logs = time.time(), []
-    sizes, now, grown, charge = [n for n in (16, 32, 64, 128, 256, 512, 1024) if n <= longest], 0, 0, 0.
+    sizes, now, grown, charge = [n for n in (16, 512, 1024) if n <= longest], 0, 0, 0.
     for i in range(steps):
         n = sizes[now]
-        many = max(1, min(longest, 512) // n)                                   # several short histories, kept apart
-        d = [stream(rng, n, max(1, 256 // many), hot=.2) for _ in range(many)]
+        many = 32 if n == 16 else 1                                   # several short histories, kept apart
+        d = [stream(rng, n, max(1, 512 // many), hot=.2, share=.7 if n == 512 else .3) for _ in range(many)]
         text, question, answer = (np.concatenate([x[k] for x in d]) for k in ("text", "ask", "answer"))
-        own = np.where(np.repeat(np.arange(many), max(1, 256 // many))[:, None] == np.repeat(np.arange(many), n), 0, -1e4)
+        own = np.where(np.repeat(np.arange(many), max(1, 512 // many))[:, None] == np.repeat(np.arange(many), n), 0, -1e4)
         # a longer history, and then a cost for keeping things, only once this one is recalled
-        if i - grown >= 100 and np.mean([x[1] for x in logs[-50:]]) > .8:
+        if i - grown >= 100 and (np.mean([x[1] for x in logs[-50:]]) > .8 or i - grown >= 2500):
             now, grown = min(now + 1, len(sizes) - 1), i
         if now == len(sizes) - 1 and np.mean([x[1] for x in logs[-50:]]) > .8:
             charge = min(price, charge + price / 300)

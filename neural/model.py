@@ -18,6 +18,7 @@ import numpy as np
 from neural.world import LENGTH, VALUE, VALUES, VOCAB
 
 D, HEADS, KEY, K = 128, 4, 64, 16
+FAST = 10.                               # words are rare, so their vectors must move faster
 
 
 def dense(key, a, b, scale=1.):
@@ -49,11 +50,11 @@ def block(p, x, bias=0.):
 
 def init(key):
     ks = jax.random.split(key, 16)
-    return dict(tok=jax.random.normal(ks[0], (VOCAB, D)) * .5, pos=jax.random.normal(ks[1], (LENGTH, D)) * .5,
+    return dict(tok=jax.random.normal(ks[0], (VOCAB, D)) * .05, pos=jax.random.normal(ks[1], (LENGTH, D)) * .5,
                 enc=[block_init(ks[2]), block_init(ks[3])], pool=jax.random.normal(ks[4], (6, D)) * .1,
-                key=dense(ks[5], 6 * D, KEY), ask=dense(ks[6], 6 * D, KEY), val=dense(ks[7], 6 * D, D),
-                want=dense(ks[8], 6 * D, D), worth=dense(ks[9], 6 * D, 1, .1), beta=jnp.array(2.5),
-                rank=jax.random.normal(ks[10], (K + 1, D)) * .3, sim=dense(ks[11], 2, D),
+                key=dense(ks[5], 6 * D, KEY), val=dense(ks[7], 6 * D, D),
+                want=dense(ks[8], 6 * D, D), worth=dense(ks[9], 6 * D, 1, .1), beta=jnp.array(3.2),
+                rank=jax.random.normal(ks[10], (K + 1, D)) * .3, sim=dense(ks[11], 5, D),
                 dec=[block_init(ks[12]), block_init(ks[13])], out=dense(ks[14], D, 2 * D), tell=dense(ks[15], D, 2 * D))
 
 
@@ -62,7 +63,7 @@ def unit(x):
 
 
 def encode(p, text):
-    x = p["tok"][text] + p["pos"]
+    x = FAST * p["tok"][text] + p["pos"]
     for b in p["enc"]:
         x = block(b, x)
     x = norm(x)
@@ -77,7 +78,27 @@ def write(p, text):
 
 def ask(p, text):
     h = encode(p, text)
-    return unit(lin(p["ask"], h)), lin(p["want"], h)
+    return unit(lin(p["key"], h)), lin(p["want"], h)
+
+
+def corrections(rel, values):
+    """What newer evidence says about each memory. Entries are oldest first. m_i = exp(rel_i) is
+    how well entry i fits the question, compared with the best one.
+
+        newer_i = sum_{j after i} m_j                          0 for the newest that fits
+        now     = sum_i m_i exp(-c newer_i) v_i                what holds now
+        same_i  = cos(v_i, now)                                does it still say the same?
+        older_i = sum_{j after i} m_j (1 - same_j)             0 for the last one that differs
+    """
+    m = jnp.exp(rel)
+    after = lambda x: jnp.cumsum(x[:, ::-1], 1)[:, ::-1] - x
+    newer = after(m)
+    w = m * jnp.exp(-8 * newer)
+    v = unit(norm(values))
+    now = unit((w[..., None] * v).sum(1, keepdims=True))
+    same = jnp.clip((v * now).sum(-1), 0, 1)
+    older = after(m * (1 - same))
+    return jnp.stack([rel, m, jnp.exp(-3 * newer), same, jnp.exp(-3 * older)], -1)
 
 
 def use(p, want, values, scores, at):
@@ -86,7 +107,7 @@ def use(p, want, values, scores, at):
     values = jnp.take_along_axis(values, order[..., None], 1)
     scores = jnp.take_along_axis(scores, order, 1)
     rel = scores - scores.max(1, keepdims=True)
-    slots = norm(values) + p["rank"][1:values.shape[1] + 1] + lin(p["sim"], jnp.stack([rel, jnp.exp(rel)], -1))
+    slots = norm(values) + p["rank"][1:values.shape[1] + 1] + lin(p["sim"], corrections(rel, values))
     x = jnp.concatenate([(norm(want) + p["rank"][0])[:, None], slots], 1)
     bias = jnp.concatenate([jnp.zeros((len(want), 1)), rel], 1)[:, None, None, :]
     for b in p["dec"]:
@@ -96,7 +117,7 @@ def use(p, want, values, scores, at):
 
 def name(p, x):
     """Which value words does this vector stand for? Words are read and written in one space."""
-    return x.reshape(-1, 2, D) @ p["tok"][VALUE:].T / np.sqrt(D) * 4
+    return x.reshape(-1, 2, D) @ p["tok"][VALUE:].T / np.sqrt(D) * 4 * FAST
 
 
 def find(p, score, v, answer):
