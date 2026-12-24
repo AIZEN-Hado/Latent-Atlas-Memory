@@ -21,7 +21,8 @@ LIMIT = 8
 
 def modules(root):
     yield root
-    for info in pkgutil.walk_packages(root.__path__, root.__name__ + "."):
+    for info in pkgutil.walk_packages(root.__path__, root.__name__ + ".",
+                                      onerror=lambda name: None):
         parts = info.name.split(".")
         if any(p.startswith("_") and p != "_libs" or p in ("tests", "conftest", "testing", "setup")
                for p in parts):
@@ -35,6 +36,8 @@ def modules(root):
 def collect(root):
     """One snippet per docstring. Examples meant to raise or be skipped are left out."""
     parser, seen = doctest.DocTestParser(), set()
+
+    owner = root.__name__
 
     def visit(name, thing):
         doc = getattr(thing, "__doc__", None)
@@ -53,7 +56,7 @@ def collect(root):
         if len(source) > 3000 or key in seen:
             return
         seen.add(key)
-        print(json.dumps(dict(id=key, name=name, cells=[e.source for e in examples])))
+        print(json.dumps(dict(id=key, name=name, home=owner, cells=[e.source for e in examples])))
 
     done = set()
     for module in modules(root):
@@ -62,6 +65,7 @@ def collect(root):
             if attr.startswith("_") or id(thing) in done or not str(home).startswith(root.__name__):
                 continue
             done.add(id(thing))
+            owner = module.__name__
             visit(f"{module.__name__}.{attr}", thing)
             if isinstance(thing, type):
                 for name in sorted(dir(thing)):
@@ -74,9 +78,19 @@ def collect(root):
                     visit(f"{module.__name__}.{attr}.{name}", member)
 
 
+def scope(snippet, names):
+    """As doctest does: the defining module's globals, then the usual short names."""
+    found = {}
+    try:
+        found = dict(vars(importlib.import_module(snippet.get("home") or "")))
+    except BaseException:
+        pass
+    return dict(found, **names, __name__="__main__")
+
+
 def execute(snippet, names):
     """Outcome is pass if nothing raises. Printed output is kept for later comparison."""
-    caught, namespace = [], dict(names, __name__="__main__")
+    caught, namespace = [], scope(snippet, names)
 
     def keep(message, category, *_, **__):
         if issubclass(category, (DeprecationWarning, PendingDeprecationWarning, FutureWarning)):
@@ -134,7 +148,7 @@ def followed(snippet, names):
     sys.stdout = io.StringIO()
     warnings.simplefilter("ignore")
     try:
-        return dict(footprint=footprint.trace(snippet["cells"], dict(names, __name__="__main__")))
+        return dict(footprint=footprint.trace(snippet["cells"], scope(snippet, names)))
     except BaseException as error:
         return dict(footprint=[], untraced=f"{type(error).__name__}: {error}"[:200])
 

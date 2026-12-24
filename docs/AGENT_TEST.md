@@ -57,3 +57,11 @@ over tasks within each library.
 
 Predictions: all three pass. Fix rates will be lower than development, because the repair
 patterns were written while reading numpy and pandas notices.
+
+**Harness fix after the freeze, before any fresh result was scored.** The first fresh
+collection showed two setup bugs. Examples ran without their module's own names, which
+doctest provides, so almost none of the more-itertools, babel, attrs or marshmallow examples
+worked. Also, importing matplotlib's test package aborted its collection. Both are fixed in
+`benchmarks/real/worker.py` and that collection was discarded. Only counts of working
+examples were seen. The gate and policies are unchanged. Development data was collected
+before the fix, which matters little there because those examples name `np.` and `pd.`.
