@@ -54,3 +54,39 @@ Intervals are 95% bootstraps over sessions, resampled within each project.
 3. Tests: Atlas minus memory_existing has a lower bound above 0.
 
 Predictions: 1 and 2 pass. 3 is uncertain, since development gains on tests were 1 to 2 points.
+
+## Held-out result: all three conditions pass
+
+Scored once on frozen code (commit `763269a`): 9 projects, 3,392 sessions.
+
+| Condition | Result (95% interval) |
+|---|---|
+| 1. Source files, Atlas minus memory_existing | **+5.6 points** (4.5 to 6.6) |
+| 2. Source files, Atlas divided by path_search | **2.45 times** (2.34 to 2.57) |
+| 3. Tests, Atlas minus memory_existing | **+6.9 points** (5.9 to 8.0) |
+
+Against plain memory, which still suggests deleted files, the source gain is +8.7 points.
+Plain memory's suggestions included 5% (matplotlib) to 44% (flask) files that no longer existed.
+
+| Project | Source: Atlas | memory_existing | path_search | Tests: Atlas | memory_existing |
+|---|---:|---:|---:|---:|---:|
+| scikit-learn | 61.1% | 54.3% | 37.5% | 66.3% | 58.3% |
+| sphinx | 67.6% | 62.2% | 42.1% | 64.1% | 61.3% |
+| astropy | 51.3% | 45.3% | 25.7% | 48.8% | 43.1% |
+| xarray | 67.2% | 57.0% | 39.2% | 74.3% | 66.5% |
+| matplotlib | 66.5% | 62.8% | 29.1% | 71.0% | 66.1% |
+| requests | 78.1% | 74.5% | 9.0% | 87.1% | 76.8% |
+| pylint | 68.5% | 67.9% | 21.2% | 50.9% | 41.8% |
+| seaborn | 70.7% | 67.8% | 14.3% | 77.3% | 68.7% |
+| flask | 78.1% | 66.2% | 21.8% | 75.9% | 70.4% |
+
+The prediction for condition 3 was "uncertain". It passed with more room than on development.
+
+## Limits
+
+- Commit messages are written after the fix and often name the module. Real task
+  descriptions are vaguer, so every system, path search included, would score lower on them.
+- Finding the right files is one part of an agent's task. Whether it raises tasks passed
+  needs the agent test in [AGENT_TEST.md](AGENT_TEST.md).
+- Pairing similar past reports with file-name matching is a known technique. What this adds
+  is a measured, deletion- and move-aware memory for coding agents, tested on held-out projects.

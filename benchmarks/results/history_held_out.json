@@ -1,0 +1,1019 @@
+{
+ "source_vs_memory_existing": [
+  0.0556,
+  0.0449,
+  0.0659
+ ],
+ "source_ratio_vs_path_search": [
+  2.4507,
+  2.3427,
+  2.5689
+ ],
+ "tests_vs_memory_existing": [
+  0.0691,
+  0.0587,
+  0.0796
+ ],
+ "source_vs_plain_memory": [
+  0.0874,
+  0.0762,
+  0.0983
+ ],
+ "gate": {
+  "1 source files: Atlas beats memory that skips missing files": true,
+  "2 source files: Atlas at least doubles file-name search": true,
+  "3 tests: Atlas beats memory that skips missing files": true
+ },
+ "projects": {
+  "scikit-learn": {
+   "atlas/source": {
+    "recall": 0.6114,
+    "hit": 0.6825,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.6631,
+    "hit": 0.7125,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6114,
+    "hit": 0.6825,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.6499,
+    "hit": 0.705,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6001,
+    "hit": 0.675,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.6498,
+    "hit": 0.7025,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.5447,
+    "hit": 0.6075,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.6176,
+    "hit": 0.67,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.1057,
+    "hit": 0.135,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.1432,
+    "hit": 0.1825,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.5126,
+    "hit": 0.5725,
+    "stale": 0.244,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.5637,
+    "hit": 0.615,
+    "stale": 0.2259,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.5435,
+    "hit": 0.605,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.5833,
+    "hit": 0.635,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.3748,
+    "hit": 0.43,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.3034,
+    "hit": 0.35,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.2184,
+    "hit": 0.2475,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.3015,
+    "hit": 0.3375,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "sphinx": {
+   "atlas/source": {
+    "recall": 0.6759,
+    "hit": 0.745,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.6409,
+    "hit": 0.7325,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6759,
+    "hit": 0.745,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.6246,
+    "hit": 0.71,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6759,
+    "hit": 0.745,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.6272,
+    "hit": 0.7125,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.6215,
+    "hit": 0.69,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.6285,
+    "hit": 0.72,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.2681,
+    "hit": 0.3225,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.2456,
+    "hit": 0.295,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.6026,
+    "hit": 0.6725,
+    "stale": 0.1166,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.5884,
+    "hit": 0.665,
+    "stale": 0.1739,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.6215,
+    "hit": 0.69,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.6125,
+    "hit": 0.695,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.4214,
+    "hit": 0.4725,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.2321,
+    "hit": 0.2725,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.3449,
+    "hit": 0.395,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.3438,
+    "hit": 0.3875,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "astropy": {
+   "atlas/source": {
+    "recall": 0.5128,
+    "hit": 0.585,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.4879,
+    "hit": 0.52,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.5128,
+    "hit": 0.585,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.4802,
+    "hit": 0.515,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.5049,
+    "hit": 0.575,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.4733,
+    "hit": 0.505,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.4611,
+    "hit": 0.5175,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.429,
+    "hit": 0.4625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.1295,
+    "hit": 0.165,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.0822,
+    "hit": 0.095,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.449,
+    "hit": 0.505,
+    "stale": 0.102,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.42,
+    "hit": 0.4525,
+    "stale": 0.101,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.453,
+    "hit": 0.5075,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.4308,
+    "hit": 0.4625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.2574,
+    "hit": 0.305,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.2644,
+    "hit": 0.295,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.3869,
+    "hit": 0.43,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.4037,
+    "hit": 0.4225,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "xarray": {
+   "atlas/source": {
+    "recall": 0.6724,
+    "hit": 0.785,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.7431,
+    "hit": 0.8125,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6724,
+    "hit": 0.785,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.735,
+    "hit": 0.805,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6535,
+    "hit": 0.7625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.7277,
+    "hit": 0.8,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.5859,
+    "hit": 0.7,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.6752,
+    "hit": 0.7425,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.2566,
+    "hit": 0.3625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.4387,
+    "hit": 0.5075,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.522,
+    "hit": 0.6375,
+    "stale": 0.1515,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.6113,
+    "hit": 0.68,
+    "stale": 0.2225,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.57,
+    "hit": 0.685,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.6647,
+    "hit": 0.7325,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.3918,
+    "hit": 0.4975,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.3272,
+    "hit": 0.38,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.2268,
+    "hit": 0.3325,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.3747,
+    "hit": 0.4425,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "matplotlib": {
+   "atlas/source": {
+    "recall": 0.6647,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.7095,
+    "hit": 0.75,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6647,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.7015,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6647,
+    "hit": 0.74,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.7095,
+    "hit": 0.75,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.6279,
+    "hit": 0.695,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.6723,
+    "hit": 0.715,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.294,
+    "hit": 0.3575,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.3429,
+    "hit": 0.3775,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.6223,
+    "hit": 0.6875,
+    "stale": 0.0541,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.6523,
+    "hit": 0.6925,
+    "stale": 0.0576,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.6279,
+    "hit": 0.695,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.661,
+    "hit": 0.7025,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.291,
+    "hit": 0.3275,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.3176,
+    "hit": 0.335,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.3521,
+    "hit": 0.4,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.3989,
+    "hit": 0.43,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "requests": {
+   "atlas/source": {
+    "recall": 0.7814,
+    "hit": 0.8425,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas/test": {
+    "recall": 0.8712,
+    "hit": 0.8767,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.7814,
+    "hit": 0.8425,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.813,
+    "hit": 0.8219,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.7489,
+    "hit": 0.8082,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.861,
+    "hit": 0.8664,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.7809,
+    "hit": 0.8425,
+    "stale": 0.0,
+    "n": 292
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.8592,
+    "hit": 0.8664,
+    "stale": 0.0,
+    "n": 292
+   },
+   "frequent/source": {
+    "recall": 0.8043,
+    "hit": 0.8664,
+    "stale": 0.0,
+    "n": 292
+   },
+   "frequent/test": {
+    "recall": 0.8952,
+    "hit": 0.9041,
+    "stale": 0.0,
+    "n": 292
+   },
+   "memory/source": {
+    "recall": 0.7237,
+    "hit": 0.7842,
+    "stale": 0.1741,
+    "n": 292
+   },
+   "memory/test": {
+    "recall": 0.813,
+    "hit": 0.8219,
+    "stale": 0.5318,
+    "n": 292
+   },
+   "memory_existing/source": {
+    "recall": 0.7449,
+    "hit": 0.8048,
+    "stale": 0.0,
+    "n": 292
+   },
+   "memory_existing/test": {
+    "recall": 0.7685,
+    "hit": 0.7774,
+    "stale": 0.0,
+    "n": 292
+   },
+   "path_search/source": {
+    "recall": 0.0899,
+    "hit": 0.1027,
+    "stale": 0.0,
+    "n": 292
+   },
+   "path_search/test": {
+    "recall": 0.1256,
+    "hit": 0.1336,
+    "stale": 0.0,
+    "n": 292
+   },
+   "recent/source": {
+    "recall": 0.7812,
+    "hit": 0.8527,
+    "stale": 0.0,
+    "n": 292
+   },
+   "recent/test": {
+    "recall": 0.8884,
+    "hit": 0.8973,
+    "stale": 0.0,
+    "n": 292
+   }
+  },
+  "pylint": {
+   "atlas/source": {
+    "recall": 0.6848,
+    "hit": 0.7475,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.5095,
+    "hit": 0.5875,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.6848,
+    "hit": 0.7475,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.495,
+    "hit": 0.5625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.6975,
+    "hit": 0.7475,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.4865,
+    "hit": 0.5525,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.6788,
+    "hit": 0.735,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.455,
+    "hit": 0.5275,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.3319,
+    "hit": 0.3625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.0958,
+    "hit": 0.14,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.6171,
+    "hit": 0.67,
+    "stale": 0.276,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.3856,
+    "hit": 0.435,
+    "stale": 0.3807,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.6788,
+    "hit": 0.73,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.4183,
+    "hit": 0.4775,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.2118,
+    "hit": 0.25,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.3218,
+    "hit": 0.3675,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.3882,
+    "hit": 0.4175,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.2086,
+    "hit": 0.2375,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "seaborn": {
+   "atlas/source": {
+    "recall": 0.7067,
+    "hit": 0.79,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas/test": {
+    "recall": 0.7735,
+    "hit": 0.815,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.7067,
+    "hit": 0.79,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.7418,
+    "hit": 0.7875,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.7067,
+    "hit": 0.79,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.7728,
+    "hit": 0.8175,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.678,
+    "hit": 0.7625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.7591,
+    "hit": 0.8025,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/source": {
+    "recall": 0.5407,
+    "hit": 0.625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "frequent/test": {
+    "recall": 0.6175,
+    "hit": 0.6625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory/source": {
+    "recall": 0.6658,
+    "hit": 0.7575,
+    "stale": 0.0598,
+    "n": 400
+   },
+   "memory/test": {
+    "recall": 0.6302,
+    "hit": 0.6675,
+    "stale": 0.243,
+    "n": 400
+   },
+   "memory_existing/source": {
+    "recall": 0.678,
+    "hit": 0.7625,
+    "stale": 0.0,
+    "n": 400
+   },
+   "memory_existing/test": {
+    "recall": 0.6868,
+    "hit": 0.7325,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/source": {
+    "recall": 0.1427,
+    "hit": 0.1925,
+    "stale": 0.0,
+    "n": 400
+   },
+   "path_search/test": {
+    "recall": 0.1521,
+    "hit": 0.1725,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/source": {
+    "recall": 0.651,
+    "hit": 0.7575,
+    "stale": 0.0,
+    "n": 400
+   },
+   "recent/test": {
+    "recall": 0.7127,
+    "hit": 0.775,
+    "stale": 0.0,
+    "n": 400
+   }
+  },
+  "flask": {
+   "atlas/source": {
+    "recall": 0.7811,
+    "hit": 0.84,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas/test": {
+    "recall": 0.7586,
+    "hit": 0.8067,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas_no_cochange/source": {
+    "recall": 0.7811,
+    "hit": 0.84,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas_no_cochange/test": {
+    "recall": 0.7308,
+    "hit": 0.78,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas_no_moves/source": {
+    "recall": 0.7082,
+    "hit": 0.77,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas_no_moves/test": {
+    "recall": 0.7772,
+    "hit": 0.8233,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas_no_paths/source": {
+    "recall": 0.7502,
+    "hit": 0.8167,
+    "stale": 0.0,
+    "n": 300
+   },
+   "atlas_no_paths/test": {
+    "recall": 0.7292,
+    "hit": 0.78,
+    "stale": 0.0,
+    "n": 300
+   },
+   "frequent/source": {
+    "recall": 0.6191,
+    "hit": 0.7133,
+    "stale": 0.0,
+    "n": 300
+   },
+   "frequent/test": {
+    "recall": 0.6542,
+    "hit": 0.7067,
+    "stale": 0.0,
+    "n": 300
+   },
+   "memory/source": {
+    "recall": 0.5649,
+    "hit": 0.6467,
+    "stale": 0.4366,
+    "n": 300
+   },
+   "memory/test": {
+    "recall": 0.6663,
+    "hit": 0.72,
+    "stale": 0.2676,
+    "n": 300
+   },
+   "memory_existing/source": {
+    "recall": 0.6624,
+    "hit": 0.7333,
+    "stale": 0.0,
+    "n": 300
+   },
+   "memory_existing/test": {
+    "recall": 0.7042,
+    "hit": 0.7533,
+    "stale": 0.0,
+    "n": 300
+   },
+   "path_search/source": {
+    "recall": 0.2176,
+    "hit": 0.2667,
+    "stale": 0.0,
+    "n": 300
+   },
+   "path_search/test": {
+    "recall": 0.174,
+    "hit": 0.1933,
+    "stale": 0.0,
+    "n": 300
+   },
+   "recent/source": {
+    "recall": 0.6395,
+    "hit": 0.7167,
+    "stale": 0.0,
+    "n": 300
+   },
+   "recent/test": {
+    "recall": 0.6394,
+    "hit": 0.69,
+    "stale": 0.0,
+    "n": 300
+   }
+  }
+ }
+}
