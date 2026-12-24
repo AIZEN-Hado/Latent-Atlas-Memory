@@ -90,3 +90,47 @@ The prediction for condition 3 was "uncertain". It passed with more room than on
   needs the agent test in [AGENT_TEST.md](AGENT_TEST.md).
 - Pairing similar past reports with file-name matching is a known technique. What this adds
   is a measured, deletion- and move-aware memory for coding agents, tested on held-out projects.
+
+# Version 2: a memory that learns from use, against code search
+
+Version 1 left three weaknesses: commit messages name the code they fix, the no-memory rival
+only searched file names, and the memory did not learn. Version 2 answers each.
+
+- **Leak-free descriptions.** Each description is also scored with every word removed that
+  names a file or looks like code: identifiers with `_` or `.`, CamelCase, words with digits,
+  anything in backticks or followed by brackets, issue numbers, and every word in any file
+  path. "fix issue323 - parametrize() of many module-scoped params" becomes "fix of many
+  module scoped params". Memory still stores full past descriptions.
+- **Code search rival** (`benchmarks/history/code.py`): searches every file's content as it
+  was at that point in history, weighting rare identifiers and definitions above uses.
+- **Learning memory** (`benchmarks/history/learned.py`, and `atlas/locate.py` for agents):
+  similar past tasks, a learned word-to-file vocabulary, path match, code search, change
+  history and tests changed with the top files, combined by a logistic model that takes one
+  step on every finished task. Every task is predicted before anything is learned from it.
+  `benchmarks/history/check_locate.py` confirms the engine and the benchmark agree exactly:
+  2,000 of 2,000 pytest tasks and 400 of 400 django tasks.
+
+Two fixes came from that check. Ties are now broken by file name. The benchmark also used to
+predict a task's tests after learning from its source files, a small leak in its own favor.
+
+## Development (django, sympy, pytest)
+
+| Learning memory minus | Full descriptions | Leak-free |
+|---|---|---|
+| code search | +14.1 points (11.9 to 16.3) | +13.5 (11.2 to 15.8) |
+| memory that skips missing files | +14.2 (12.0 to 16.4) | +9.4 (7.2 to 11.5), +31% relative |
+| the same model frozen | | +4.3 (2.4 to 6.1) |
+
+## Gate, fixed before the held-out projects were scored
+
+The model starts from the weights it ended with on development projects, averaged
+(`benchmarks/history/start_weights.json`). The frozen comparison starts from the same weights.
+
+1. Full: minus code search, lower bound above 5 points.
+2. Full: minus memory that skips missing files, lower bound above 5 points.
+3. Leak-free: above both code search and memory, and at least 15% above memory (lower bounds).
+4. Leak-free: minus the same model frozen, lower bound above 0.
+5. Full, tests: minus memory that skips missing files, lower bound above 5 points.
+
+Predictions: 1, 2, 3 and 5 pass. 4 is the least certain, since starting from development
+weights leaves less to learn.

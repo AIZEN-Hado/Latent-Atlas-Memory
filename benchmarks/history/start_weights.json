@@ -1,0 +1,32 @@
+{
+ "full": {
+  "bias": -2.6333,
+  "memory": 2.3236,
+  "memory_rank": 1.0338,
+  "path": 1.5286,
+  "path_rank": 1.1883,
+  "code": 4.4351,
+  "code_rank": 0.8722,
+  "changes": -3.4533,
+  "recency": 0.2002,
+  "cochange": 2.3014,
+  "first_neighbour": 1.4307,
+  "lexicon": 4.1875,
+  "lexicon_rank": -0.6111
+ },
+ "blind": {
+  "bias": -1.053,
+  "memory": 0.9202,
+  "memory_rank": 1.0301,
+  "path": 0.3069,
+  "path_rank": 0.2965,
+  "code": 1.6425,
+  "code_rank": 1.9529,
+  "changes": -1.7115,
+  "recency": 1.9729,
+  "cochange": 2.1167,
+  "first_neighbour": 1.589,
+  "lexicon": 3.3962,
+  "lexicon_rank": 0.3103
+ }
+}
