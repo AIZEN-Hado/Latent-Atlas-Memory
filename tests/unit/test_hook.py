@@ -74,7 +74,52 @@ class TestHook(unittest.TestCase):
         out = subprocess.run([sys.executable, "-m", "atlas.hook", "settings"], cwd=ROOT,
                              capture_output=True, text=True, check=True).stdout
         self.assertEqual(set(json.loads(out)["hooks"]),
-                         {"UserPromptSubmit", "PostToolUse", "SessionStart"})
+                         {"UserPromptSubmit", "PreToolUse", "PostToolUse", "PostToolUseFailure",
+                          "SessionStart"})
+
+    def rewritten(self, command, **more):
+        out = self.fire("PreToolUse", tool_name="Bash", tool_input=dict(command=command, **more))
+        return json.loads(out)["hookSpecificOutput"]["updatedInput"]["command"] if out else None
+
+    def test_a_long_failing_report_arrives_as_a_digest(self):
+        Path(self.repo, "Makefile").write_text("test:\n\t@seq 1 9000; echo 'x.py:7: ValueError: "
+                                               "no such card'; seq 1 9000; exit 3\n")
+        new = self.rewritten("make test")
+        self.assertIsNone(self.rewritten(new))                      # never wrapped twice
+        done = subprocess.run(["bash", "-c", new], cwd=self.repo, capture_output=True, text=True)
+        self.assertNotEqual(done.returncode, 0)                     # still a failure
+        self.assertIn("ValueError: no such card", done.stdout)
+        self.assertLess(len(done.stdout), 3300)
+        self.assertEqual(done.stderr, "")
+        self.fire("PostToolUseFailure", tool_name="Bash", tool_input=dict(command=new),
+                  error="Exit code 2\n" + done.stdout)
+        key = int(done.stdout.split("memory_open ")[1].split(",")[0])
+        full = call(str(self.repo), "memory_open", dict(id=key, start=0))
+        self.assertIn("make test", full)
+        self.assertNotIn("[Digest:", full)
+
+    def test_short_or_failed_digests_pass_the_output_on(self):
+        Path(self.repo, "Makefile").write_text("test:\n\t@echo fine\nbig:\n\t@seq 1 9000\n")
+        run = lambda command, cwd: subprocess.run(["bash", "-c", command], cwd=cwd,
+                                                  capture_output=True, text=True).stdout
+        self.assertEqual(run(self.rewritten("make test"), self.repo), "fine\n")
+        with tempfile.TemporaryDirectory() as outside:              # nowhere to keep a copy
+            Path(outside, "Makefile").write_text("big:\n\t@seq 1 9000\n")
+            self.assertTrue(run(self.rewritten("make big"), outside).endswith("8999\n9000\n"))
+
+    def test_other_commands_are_left_alone(self):
+        for command in ("cat a.py", "git diff", "pytest; rm -rf /", "pytest | tail -5", "make $(x)",
+                        "pytest > out.txt", "rm -rf x && make test", "makefile", "pytest\nrm x"):
+            self.assertIsNone(self.rewritten(command), command)
+        self.assertIsNone(self.rewritten("make test", run_in_background=True))
+        for command in ("cd web && npm run test:unit -- --watch=false", "CI=1 go test ./... 2>&1",
+                        "python -m pytest -k 'a or b'", ".venv/bin/pytest -q"):
+            self.assertIsNotNone(self.rewritten(command), command)
+
+    def test_failed_commands_are_archived(self):
+        self.fire("PostToolUseFailure", tool_name="Bash", tool_input=dict(command="node app.js"),
+                  error="Exit code 1\nError: Cannot find module 'express'")
+        self.assertIn("express", call(str(self.repo), "memory_search", dict(query="express module")))
 
 
 if __name__ == "__main__":

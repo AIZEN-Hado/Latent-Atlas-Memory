@@ -4,7 +4,8 @@
 
 Every request, file read or edited, and command output is archived as it happens. When
 Claude Code compacts or resumes a session, the working context is rebuilt from the archive
-and handed back. Data stays in the project's .git folder. Values that look like keys or
+and handed back. Test, build and lint commands are run through atlas/shorten.py, so a long
+report reaches the agent as a digest and the context fills more slowly in the first place. Data stays in the project's .git folder. Values that look like keys or
 passwords are blanked first, and files such as .env are skipped. A failure here is reported
 on stderr and never stops the agent.
 """
@@ -15,6 +16,7 @@ import subprocess
 import sys
 
 from atlas.session import SECRET
+from atlas.shorten import unwrapped, wrapped
 from atlas.tiers import CHARS_PER_TOKEN, Tiers
 
 BUDGET = 3000                            # tokens; Claude Code caps hook text at 10,000 characters
@@ -51,12 +53,14 @@ def tool_item(event, root):
                 or not full.is_file() or full.stat().st_size > LARGEST:
             return None
         return full.read_text(errors="replace"), full.relative_to(root.resolve()).as_posix()
-    said = event.get("tool_response")
+    said = event.get("tool_response", event.get("error"))       # "error" when it failed
     if isinstance(said, dict) and ("stdout" in said or "stderr" in said):
         said = "\n".join(x for x in (said.get("stdout"), said.get("stderr")) if x)
     elif not isinstance(said, str):
         said = json.dumps(said, ensure_ascii=False)
-    what = given.get("command") or json.dumps(given, ensure_ascii=False)
+    if said.lstrip().startswith("[Digest: ") or "\n[Digest: " in said[:200]:
+        return None                      # atlas/shorten.py has archived the full text
+    what = unwrapped(given.get("command") or "") or json.dumps(given, ensure_ascii=False)
     if any(PRIVATE.search(w.strip("'\"")) for w in what.split()):
         return None
     if len(said) > LARGEST:
@@ -75,7 +79,14 @@ def handle(event):
             first = not tiers.db.execute("SELECT 1 FROM items WHERE session=? AND kind='goal'",
                                          (tiers.session,)).fetchone()
             tiers.add("goal" if first else "message", clean(event["prompt"]))
-        elif kind == "PostToolUse":
+        elif kind == "PreToolUse" and event.get("tool_name") == "Bash":
+            given = event.get("tool_input") or {}
+            new = not given.get("run_in_background") and \
+                wrapped(given.get("command") or "", tiers.session)
+            if new:                      # no permission is given: the user's own rules decide
+                return json.dumps(dict(hookSpecificOutput=dict(
+                    hookEventName="PreToolUse", updatedInput={**given, "command": new})))
+        elif kind in ("PostToolUse", "PostToolUseFailure"):
             item = tool_item(event, root)
             if item and item[0].strip():
                 tiers.add("result", clean(item[0]), clean(item[1]))
@@ -99,9 +110,16 @@ def settings():
     """Hooks for .claude/settings.json, pointing at this copy of the code."""
     home = Path(__file__).resolve().parents[1]
     run = dict(type="command", command=f'PYTHONPATH="{home}" python3 -m atlas.hook', timeout=30)
-    return dict(hooks=dict(
+    # Claude Code checks each part of a rewritten command against the user's own rules. These
+    # two parts are the hook's: a shell option, and a script that only reads its input. The
+    # test command itself still needs, and still gets, the user's permission.
+    shorten = Path(__file__).resolve().with_name("shorten.py")
+    return dict(permissions=dict(allow=["Bash(set -o pipefail)", f"Bash(python3 {shorten}:*)"]),
+                hooks=dict(
         UserPromptSubmit=[dict(hooks=[run])],
+        PreToolUse=[dict(matcher="Bash", hooks=[run])],
         PostToolUse=[dict(matcher="*", hooks=[run])],
+        PostToolUseFailure=[dict(matcher="*", hooks=[run])],
         SessionStart=[dict(matcher="compact|resume", hooks=[run])]))
 
 

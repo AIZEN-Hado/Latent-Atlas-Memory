@@ -17,3 +17,7 @@ project does not give that many. A digest has at most 3,000 characters.
    over all runs.
 4. Size: at least 80% smaller over all runs.
 5. The archive returns the full error for at least 90% of the failures searched for.
+6. Added after stopping the first attempt before it had any result, because a test with the
+   real program showed what Claude Code does with a failed command (it keeps characters 0 to
+   5,000 and 25,000 to 30,000 and drops the rest, the end included): over all runs the digest
+   keeps more test names and more error messages than that view does, in fewer characters.

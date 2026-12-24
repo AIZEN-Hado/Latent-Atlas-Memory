@@ -6,7 +6,8 @@ A bug is planted in a real project and its real test suite is run as an agent wo
 A separate machine-readable report (JUnit XML, or go test -json) says which tests failed and
 why. Three facts are checked in each shortened text: the failing tests' names, their error
 messages, and the file the bug is in. Every method gets the digest's exact length:
-"ends" keeps the start and end, "tail" the end only. Runs with short output are not counted.
+"ends" keeps the start and end, "tail" the end only. "claude" is what Claude Code really
+shows after a failed command, up to three times longer than a digest. Runs with short output are not counted.
 """
 import argparse
 import ast
@@ -65,6 +66,16 @@ def shell(cmd, cwd):
     except subprocess.TimeoutExpired:
         return None
     return done.stdout + done.stderr
+
+
+def claude_code(text):
+    """What Claude Code 2.1.358 shows the model when a command fails, found by running it:
+    the first 30,000 characters, then only the first and last 5,000 of those."""
+    text = "Exit code 1\n" + text
+    if len(text) <= 10_000:
+        return text
+    text = text[:30_000 + 12]
+    return text[:5000] + f"\n\n... [{len(text) - 10_000} characters truncated] ...\n\n" + text[-5000:]
 
 
 def first_line(text):
@@ -166,7 +177,8 @@ def main(root, name, runs, seed=0):
             looked = [(t, e) for t, e in failing.values() if t and len(e) > 5][:5]
             opened = [any(" ".join(e.split()) in " ".join(b.split()) for *_, b in tiers.search(f"{t} {e}"))
                       for t, e in looked]
-            texts = dict(digest=short, ends=full[:n // 2] + full[-n // 2:], tail=full[-n:], full=full)
+            texts = dict(digest=short, ends=full[:n // 2] + full[-n // 2:], tail=full[-n:], full=full,
+                         claude=claude_code(full))
             records.append(dict(command=label, failing=len(failing), size=len(full), short=n,
                                 file=path.relative_to(repo).as_posix(),
                                 archive=sum(opened) / len(opened) if opened else None,
@@ -182,10 +194,12 @@ def mean(values):
 def summary(records):
     return dict(runs=len(records), shrink=round(1 - sum(r["short"] for r in records) /
                                                max(1, sum(r["size"] for r in records)), 3),
+                claude_size=mean([len(claude_code("x" * r["size"])) for r in records]),
+                digest_size=mean([r["short"] for r in records]),
                 median_full=sorted(r["size"] for r in records)[len(records) // 2] if records else 0,
                 archive=mean([r["archive"] for r in records]),
                 **{m: {f: mean([r[m][f] for r in records]) for f in ("names", "any_name", "errors", "culprit")}
-                   for m in ("digest", "ends", "tail", "full")})
+                   for m in ("digest", "claude", "ends", "tail", "full")})
 
 
 if __name__ == "__main__":
