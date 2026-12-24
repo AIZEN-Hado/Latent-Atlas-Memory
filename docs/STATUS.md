@@ -22,4 +22,6 @@ Read only your lane before resuming.
 - State: project-history memory test (`benchmarks/history/`, `docs/HISTORY.md`). Held out on 9 projects, all three gate conditions pass: +5.6 points on source files and +6.9 on tests over memory that skips missing files, and 2.45 times file-name search.
 - State: learning memory v2 (`atlas/locate.py`, `docs/HISTORY.md`). Held-out Python: all five conditions pass. Nine projects in Go, JavaScript, Rust, Java and Ruby: four pass, weight updates from use show no gain.
 - Tool: `python3 -m atlas.where REPO "task"` works on any git repository.
-- Next: agent test (`docs/AGENT_TEST.md`), now comparing an agent with and without `atlas.where`. Needs owner approval for model cost.
+- State: one joined memory (`atlas/session.py`, MCP server `atlas/server.py`, `docs/BRIEFING.md`). Ranking past tasks by predicted files passes its gate in all 18 projects.
+- Owner declined the paid agent test for now. Do not run it without a new yes.
+- Next: use the memory in real sessions, and add footprint checks (`atlas/footprint.py`) to notes.

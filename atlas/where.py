@@ -33,6 +33,28 @@ def git(repo, *args):
                           errors="replace", check=True).stdout
 
 
+class Rewritten(Exception):
+    """The commits already learned are not behind HEAD: a rebase, or another branch."""
+
+
+def open_memory(repo, path=None):
+    """(repository root, up-to-date Locator, tasks added). After a rebase or a branch
+    switch, what came from commits is relearned. Notes saved by hand are kept."""
+    root = Path(git(repo, "rev-parse", "--show-toplevel").strip())
+    path = path or root / git(root, "rev-parse", "--git-dir").strip() / "atlas-memory.sqlite"
+    locator = Locator(path)
+    try:
+        return root, locator, update(root, locator)
+    except Rewritten:
+        with locator.db:
+            for table in ("tasks", "moves", "commits"):
+                locator.db.execute(f"DELETE FROM {table}")
+            locator.db.execute("DELETE FROM model WHERE name='head'")
+        locator.close()
+        locator = Locator(path)
+        return root, locator, update(root, locator)
+
+
 def history(repo, since=None):
     """(sha, subject, body, [(status, path)]) for non-merge commits, oldest first."""
     out = git(repo, "log", "--reverse", "--no-merges", "--no-renames", "--name-status",
@@ -57,7 +79,7 @@ def update(repo, locator):
         return 0
     if last and subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor", last[0],
                                 head], capture_output=True).returncode:
-        raise SystemExit("history was rewritten since the last call: delete the memory file")
+        raise Rewritten
     alive = set(git(repo, "ls-tree", "-r", "--name-only", last[0]).splitlines()) if last else set()
     added = 0
     for sha, subject, body, changes in history(repo, last and last[0]):
@@ -105,16 +127,28 @@ def code_search(repo, files, text):
     return lambda _, side: {p: s for p, s in scores.items() if s > 0 and kind(p) == side}
 
 
+def past_tasks(locator, task, predicted, files, shown=3, pool=30):
+    """Past tasks most worth reading: alike in words, and about files this task will
+    probably touch (docs/BRIEFING.md). [(sha, subject, [files that still exist])]"""
+    found = locator._similar(task, pool)
+    best = found[0][1] if found else 1
+    place, kept = {p: 1 / (1 + i) for i, p in enumerate(predicted)}, []
+    for i, sim in found:
+        source = [p for p in (locator._follow(p, files) for p in locator.docs[i][0]) if p]
+        kept.append((sim / best + max((place.get(p, 0.) for p in source), default=0.), i, source))
+    kept.sort(key=lambda x: (-x[0], -x[1]))
+    names = {seq: (sha, subject) for seq, sha, subject in
+             locator.db.execute("SELECT seq, sha, subject FROM commits")}
+    return [(*names[i + 1], source) for _, i, source in kept[:shown] if i + 1 in names]
+
+
 def where(repo, task, memory=None):
-    repo = Path(git(repo, "rev-parse", "--show-toplevel").strip())
-    memory = memory or Path(repo, git(repo, "rev-parse", "--git-dir").strip(), "atlas-where.sqlite")
-    locator = Locator(memory)
+    root, locator, added = open_memory(repo, memory)
     try:
-        added = update(repo, locator)
-        files = [p for p in git(repo, "ls-files").splitlines() if Path(repo, p).exists()]
-        got = locator.suggest(task, files, code=code_search(repo, files, task))
-        names = dict((seq, (sha[:10], subject)) for seq, sha, subject in
-                     locator.db.execute("SELECT seq, sha, subject FROM commits"))
+        files = {p for p in git(root, "ls-files").splitlines() if Path(root, p).exists()}
+        got = locator.suggest(task, files, code=code_search(root, files, task))
+        names = {seq: (sha[:10], subject) for seq, sha, subject in
+                 locator.db.execute("SELECT seq, sha, subject FROM commits")}
         got["why"] = {p: [names[seq] for seq, _ in past if seq in names]
                       for p, past in got["why"].items()}
         return dict(got, tasks_remembered=len(locator.docs), tasks_added=added)
