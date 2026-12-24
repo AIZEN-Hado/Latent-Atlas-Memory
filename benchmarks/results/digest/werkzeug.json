@@ -1,0 +1,992 @@
+{
+ "summary": {
+  "runs": 25,
+  "shrink": 0.983,
+  "claude_size": 10040.0,
+  "digest_size": 2574.32,
+  "median_full": 91242,
+  "archive": 0.976,
+  "digest": {
+   "names": 0.947,
+   "any_name": 1.0,
+   "errors": 0.902,
+   "culprit": 0.56
+  },
+  "claude": {
+   "names": 0.224,
+   "any_name": 0.52,
+   "errors": 0.058,
+   "culprit": 0.28
+  },
+  "ends": {
+   "names": 0.826,
+   "any_name": 1.0,
+   "errors": 0.52,
+   "culprit": 0.44
+  },
+  "tail": {
+   "names": 0.907,
+   "any_name": 1.0,
+   "errors": 0.684,
+   "culprit": 0.48
+  },
+  "full": {
+   "names": 1.0,
+   "any_name": 1.0,
+   "errors": 0.985,
+   "culprit": 0.56
+  }
+ },
+ "records": [
+  {
+   "command": "pytest -v",
+   "failing": 37,
+   "size": 429561,
+   "short": 2777,
+   "file": "src/werkzeug/sansio/utils.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.375,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 0.6153846153846154,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.07692307692307693,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 88589,
+   "short": 2102,
+   "file": "src/werkzeug/user_agent.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 96785,
+   "short": 2676,
+   "file": "src/werkzeug/_reloader.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.5,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.5,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.5,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 88797,
+   "short": 2303,
+   "file": "src/werkzeug/middleware/http_proxy.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 28,
+   "size": 126008,
+   "short": 2769,
+   "file": "src/werkzeug/utils.py",
+   "archive": 0.6,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.75,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 0.3888888888888889,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 0.6111111111111112,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.75,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.1111111111111111,
+    "any_name": 1.0,
+    "errors": 0.25,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 3,
+   "size": 89336,
+   "short": 2672,
+   "file": "src/werkzeug/security.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 4,
+   "size": 93667,
+   "short": 2661,
+   "file": "src/werkzeug/datastructures/file_storage.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.25,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 88891,
+   "short": 2309,
+   "file": "src/werkzeug/routing/converters.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 88282,
+   "short": 1795,
+   "file": "src/werkzeug/user_agent.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 89,
+   "size": 709713,
+   "short": 2767,
+   "file": "src/werkzeug/routing/matcher.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.7222222222222222,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.35185185185185186,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.5370370370370371,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.037037037037037035,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 91242,
+   "short": 2672,
+   "file": "src/werkzeug/datastructures/accept.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 77,
+   "size": 239574,
+   "short": 2809,
+   "file": "src/werkzeug/sansio/response.py",
+   "archive": 0.8,
+   "digest": {
+    "names": 0.7435897435897436,
+    "any_name": 1.0,
+    "errors": 0.4230769230769231,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.3076923076923077,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.38461538461538464,
+    "any_name": 1.0,
+    "errors": 0.038461538461538464,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.8846153846153846,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.10256410256410256,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 88679,
+   "short": 2210,
+   "file": "src/werkzeug/datastructures/cache_control.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 3,
+   "size": 96551,
+   "short": 2672,
+   "file": "src/werkzeug/sansio/multipart.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 9,
+   "size": 97047,
+   "short": 2711,
+   "file": "src/werkzeug/middleware/lint.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 90099,
+   "short": 2605,
+   "file": "src/werkzeug/datastructures/callback.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 88796,
+   "short": 2404,
+   "file": "src/werkzeug/local.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 21,
+   "size": 155316,
+   "short": 2735,
+   "file": "src/werkzeug/formparser.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 0.7368421052631579,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.631578947368421,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 89304,
+   "short": 2640,
+   "file": "src/werkzeug/sansio/response.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.5,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 92979,
+   "short": 2554,
+   "file": "src/werkzeug/routing/rules.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 49,
+   "size": 211271,
+   "short": 2759,
+   "file": "src/werkzeug/sansio/request.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.6976744186046512,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 0.37209302325581395,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.6511627906976745,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.4418604651162791,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 17,
+   "size": 288398,
+   "short": 2726,
+   "file": "src/werkzeug/middleware/proxy_fix.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 90087,
+   "short": 2543,
+   "file": "src/werkzeug/datastructures/callback.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 22,
+   "size": 34636,
+   "short": 2742,
+   "file": "src/werkzeug/datastructures/accept.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.4444444444444444,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0625,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.2222222222222222,
+    "any_name": 1.0,
+    "errors": 0.1875,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 17,
+   "size": 42041,
+   "short": 2745,
+   "file": "src/werkzeug/routing/converters.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 0.9230769230769231,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.23076923076923078,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   }
+  }
+ ]
+}

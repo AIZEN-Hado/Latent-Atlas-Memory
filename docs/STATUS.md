@@ -27,3 +27,5 @@ Read only your lane before resuming.
 - Direction from the owner: a persistent multi-tier memory that removes the context limit, and nothing else.
 - State: tiers (`atlas/tiers.py`), Claude Code hooks (`atlas/hook.py`), six MCP tools (`atlas/server.py`), `docs/TIERS.md`. Gate missed on one condition: sympy docstring recall 83, needed 85.
 - Next: run it inside a real Claude Code session, then improve recall when the words differ.
+- State: digest on arrival (`atlas/digest.py`, `atlas/shorten.py`, `docs/DIGEST.md`). Held out on 7 projects: five of six conditions pass, test names miss when more than 30 tests fail. The hook has run inside the real Claude Code with a stand-in API.
+- Next: the same for files the agent reads, then a comparison with RTK, then `everythingClaudeMOD` (nothing pushed there; needs the owner's yes).

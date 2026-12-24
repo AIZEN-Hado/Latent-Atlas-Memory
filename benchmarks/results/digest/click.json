@@ -1,0 +1,992 @@
+{
+ "summary": {
+  "runs": 25,
+  "shrink": 0.993,
+  "claude_size": 9808.72,
+  "digest_size": 2624.04,
+  "median_full": 254007,
+  "archive": 1.0,
+  "digest": {
+   "names": 0.896,
+   "any_name": 1.0,
+   "errors": 0.88,
+   "culprit": 0.2
+  },
+  "claude": {
+   "names": 0.432,
+   "any_name": 0.6,
+   "errors": 0.372,
+   "culprit": 0.24
+  },
+  "ends": {
+   "names": 0.845,
+   "any_name": 1.0,
+   "errors": 0.605,
+   "culprit": 0.28
+  },
+  "tail": {
+   "names": 0.87,
+   "any_name": 1.0,
+   "errors": 0.668,
+   "culprit": 0.12
+  },
+  "full": {
+   "names": 0.989,
+   "any_name": 1.0,
+   "errors": 1.0,
+   "culprit": 0.36
+  }
+ },
+ "records": [
+  {
+   "command": "pytest",
+   "failing": 9,
+   "size": 29513,
+   "short": 2765,
+   "file": "src/click/utils.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.7142857142857143,
+    "any_name": 1.0,
+    "errors": 0.8,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.7142857142857143,
+    "any_name": 1.0,
+    "errors": 0.4,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.7142857142857143,
+    "any_name": 1.0,
+    "errors": 0.4,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 0.7142857142857143,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.7142857142857143,
+    "any_name": 1.0,
+    "errors": 0.6,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 254650,
+   "short": 2146,
+   "file": "src/click/_textwrap.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 167,
+   "size": 319926,
+   "short": 2813,
+   "file": "src/click/core.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.375,
+    "any_name": 1.0,
+    "errors": 0.16666666666666666,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.1125,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.1125,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.05,
+    "any_name": 1.0,
+    "errors": 0.041666666666666664,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 4,
+   "size": 268049,
+   "short": 2625,
+   "file": "src/click/_termui_impl.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 2,
+   "size": 259684,
+   "short": 2635,
+   "file": "src/click/_utils.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 3,
+   "size": 257581,
+   "short": 2620,
+   "file": "src/click/_utils.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 5,
+   "size": 12373,
+   "short": 2685,
+   "file": "src/click/decorators.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 10,
+   "size": 20686,
+   "short": 2758,
+   "file": "src/click/core.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.2,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.4,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 22,
+   "size": 100683,
+   "short": 2755,
+   "file": "src/click/types.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.06666666666666667,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.75,
+    "any_name": 1.0,
+    "errors": 0.06666666666666667,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 1,
+   "size": 7354,
+   "short": 2741,
+   "file": "src/click/exceptions.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 254007,
+   "short": 1484,
+   "file": "src/click/termui.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 1,
+   "size": 11401,
+   "short": 2636,
+   "file": "src/click/types.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 46,
+   "size": 186022,
+   "short": 2794,
+   "file": "src/click/exceptions.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.625,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.5,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.25,
+    "any_name": 1.0,
+    "errors": 0.125,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 289,
+   "size": 594605,
+   "short": 2842,
+   "file": "src/click/formatting.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.23387096774193547,
+    "any_name": 1.0,
+    "errors": 0.15,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 0.03225806451612903,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.03225806451612903,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.03225806451612903,
+    "any_name": 1.0,
+    "errors": 0.0125,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 1,
+   "size": 8136,
+   "short": 2706,
+   "file": "src/click/decorators.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 44,
+   "size": 338841,
+   "short": 2694,
+   "file": "src/click/core.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.75,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 0.8333333333333334,
+    "any_name": 1.0,
+    "errors": 0.1111111111111111,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 2,
+   "size": 8819,
+   "short": 2667,
+   "file": "src/click/types.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 10,
+   "size": 290543,
+   "short": 2693,
+   "file": "src/click/decorators.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 3,
+   "size": 257581,
+   "short": 2620,
+   "file": "src/click/_utils.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 9,
+   "size": 17886,
+   "short": 2735,
+   "file": "src/click/types.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.4,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.6,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.8,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 1,
+   "size": 254650,
+   "short": 2146,
+   "file": "src/click/_textwrap.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 3,
+   "size": 10054,
+   "short": 2693,
+   "file": "src/click/decorators.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest -v",
+   "failing": 3,
+   "size": 257975,
+   "short": 2753,
+   "file": "src/click/shell_completion.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.5,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.0,
+    "any_name": 0.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 1280,
+   "size": 4801006,
+   "short": 2839,
+   "file": "src/click/decorators.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 0.08469945355191257,
+    "any_name": 1.0,
+    "errors": 0.75,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 0.0273224043715847,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 1.0
+   },
+   "tail": {
+    "names": 0.06830601092896176,
+    "any_name": 1.0,
+    "errors": 0.0,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 1.0
+   },
+   "claude": {
+    "names": 0.00819672131147541,
+    "any_name": 1.0,
+    "errors": 0.25,
+    "culprit": 1.0
+   }
+  },
+  {
+   "command": "pytest",
+   "failing": 4,
+   "size": 11945,
+   "short": 2756,
+   "file": "src/click/exceptions.py",
+   "archive": 1.0,
+   "digest": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "ends": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.3333333333333333,
+    "culprit": 0.0
+   },
+   "tail": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 0.3333333333333333,
+    "culprit": 0.0
+   },
+   "full": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   },
+   "claude": {
+    "names": 1.0,
+    "any_name": 1.0,
+    "errors": 1.0,
+    "culprit": 0.0
+   }
+  }
+ ]
+}
