@@ -16,3 +16,4 @@
 - Next: run it inside a real Claude Code session, then improve recall when the words differ.
 - State: digest on arrival (`atlas/digest.py`, `atlas/shorten.py`, `docs/DIGEST.md`). Held out on 7 projects: five of six conditions pass, test names miss when more than 30 tests fail. The hook has run inside the real Claude Code with a stand-in API.
 - Next: the same for files the agent reads, then a comparison with RTK, then `everythingClaudeMOD` (nothing pushed there; needs the owner's yes).
+- State: useful rules and warnings from Interizon collected in `docs/FROM_INTERIZON.md`. Owner is considering a move to memory inside a model.
