@@ -1,11 +1,85 @@
 {
- "dev": ["numpy", "pandas", "networkx", "polars"],
- "held_out": ["scipy", "scikit-learn", "xarray", "sympy", "scikit-image", "statsmodels",
-              "astropy", "dask", "shapely", "biopython", "pyarrow", "geopandas"],
- "import_name": {"scikit-learn": "sklearn", "scikit-image": "skimage", "biopython": "Bio"},
- "alias": {"numpy": "np", "pandas": "pd", "networkx": "nx", "polars": "pl", "xarray": "xr",
-           "statsmodels": "statsmodels", "pyarrow": "pa"},
- "extras": {"dask": ["dask[array,dataframe]"], "networkx": ["numpy", "scipy", "pandas"],
-            "xarray": ["scipy"], "polars": ["numpy", "pandas", "pyarrow"],
-            "pandas": ["scipy", "pyarrow"], "statsmodels": ["matplotlib"]}
+ "dev": [
+  "numpy",
+  "pandas",
+  "networkx",
+  "polars"
+ ],
+ "held_out": [
+  "scipy",
+  "scikit-learn",
+  "xarray",
+  "sympy",
+  "scikit-image",
+  "statsmodels",
+  "astropy",
+  "dask",
+  "shapely",
+  "biopython",
+  "pyarrow",
+  "geopandas"
+ ],
+ "import_name": {
+  "scikit-learn": "sklearn",
+  "scikit-image": "skimage",
+  "biopython": "Bio",
+  "PyWavelets": "pywt",
+  "attrs": "attr",
+  "more-itertools": "more_itertools"
+ },
+ "alias": {
+  "numpy": "np",
+  "pandas": "pd",
+  "networkx": "nx",
+  "polars": "pl",
+  "xarray": "xr",
+  "statsmodels": "statsmodels",
+  "pyarrow": "pa",
+  "matplotlib": "mpl",
+  "PyWavelets": "pywt"
+ },
+ "extras": {
+  "dask": [
+   "dask[array,dataframe]"
+  ],
+  "networkx": [
+   "numpy",
+   "scipy",
+   "pandas"
+  ],
+  "xarray": [
+   "scipy"
+  ],
+  "polars": [
+   "numpy",
+   "pandas",
+   "pyarrow"
+  ],
+  "pandas": [
+   "scipy",
+   "pyarrow"
+  ],
+  "statsmodels": [
+   "matplotlib"
+  ],
+  "pint": [
+   "numpy"
+  ],
+  "PyWavelets": []
+ },
+ "agent_floor": [
+  "matplotlib",
+  "babel",
+  "PyWavelets",
+  "mpmath",
+  "attrs",
+  "pint",
+  "marshmallow",
+  "more-itertools"
+ ],
+ "names": {
+  "matplotlib": {
+   "plt": "matplotlib.pyplot"
+  }
+ }
 }

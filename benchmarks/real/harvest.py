@@ -69,7 +69,8 @@ def work(folder, mode, request, timeout):
     env = {"PATH": f"{folder}/bin:/usr/bin:/bin", "HOME": "/tmp", "MPLBACKEND": "Agg",
            "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "POLARS_MAX_THREADS": "1",
            "PYTHONHASHSEED": "0", "LANG": "C.UTF-8"}
-    for source in (HERE / "worker.py", HERE.parents[1] / "atlas" / "footprint.py"):
+    for source in (HERE / "worker.py", HERE.parents[1] / "atlas" / "footprint.py",
+                   HERE.parents[1] / "atlas" / "repair.py"):
         shutil.copy(source, folder)
     out = subprocess.run([f"{folder}/bin/python", f"{folder}/worker.py", mode], input=json.dumps(request),
                          capture_output=True, text=True, env=env, timeout=timeout, cwd="/tmp")
@@ -82,8 +83,9 @@ def main(library, target):
     target = Path(target) / library
     target.mkdir(parents=True, exist_ok=True)
     name = SPEC["import_name"].get(library, library)
-    base = dict(module=name, alias=SPEC["alias"].get(library))
-    lessons, environments = {}, []
+    base = dict(module=name, alias=SPEC["alias"].get(library),
+                names=SPEC.get("names", {}).get(library, {}))
+    lessons, environments, said = {}, [], {}
     with (target / "runs.jsonl").open("w") as runs:
         for version, day in releases(library):
             folder = Path(os.environ.get("ATLAS_ENVS", "/tmp/atlas-envs")) / library
@@ -98,8 +100,8 @@ def main(library, target):
                 fresh.sort(key=lambda s: sha256(s["id"].encode()).hexdigest())
                 room = LESSONS // 2 if step == 0 else LESSONS // (2 * (RELEASES - 1))
                 fresh = {s["id"]: s for s in fresh[:room]}
-                done = work(folder, "run", dict(base, snippets=[*lessons.values(), *fresh.values()]),
-                            5400)
+                old = [dict(s, notices=said.get(k, [])) for k, s in lessons.items()]
+                done = work(folder, "run", dict(base, snippets=[*old, *fresh.values()]), 5400)
             except (RuntimeError, subprocess.TimeoutExpired) as error:
                 print(f"skip {version}: {str(error)[-300:]}", file=sys.stderr)
                 continue
@@ -118,6 +120,8 @@ def main(library, target):
                     if r["outcome"] != "pass":
                         continue
                     lessons[r["id"]] = dict(fresh[r["id"]], origin=step)
+                if r["outcome"] == "pass":
+                    said[r["id"]] = r.get("warned", [])
                 runs.write(json.dumps(dict(r, step=step)) + "\n")
             runs.flush()
             new = [s for s in lessons.values() if s["origin"] == step]
