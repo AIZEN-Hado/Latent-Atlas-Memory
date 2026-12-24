@@ -134,3 +134,12 @@ The model starts from the weights it ended with on development projects, average
 
 Predictions: 1, 2, 3 and 5 pass. 4 is the least certain, since starting from development
 weights leaves less to learn.
+
+## Other languages, fixed before any run on them
+
+Nine projects never used for tuning: gin and cobra (Go), express, axios and prettier
+(JavaScript or TypeScript), ripgrep and serde (Rust), gson (Java), jekyll (Ruby).
+`benchmarks/history/polyglot.py` changes only which files count as source or tests and which
+words define a name. Everything else, starting weights included, is the frozen Python
+version. The same five conditions apply. Prediction: 1, 2, 3 and 5 pass with smaller margins
+than in Python, because the vocabulary and code search were written with Python in mind.
