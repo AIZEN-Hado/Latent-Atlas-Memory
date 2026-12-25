@@ -120,12 +120,15 @@ def name(p, x):
     return x.reshape(-1, 2, D) @ p["tok"][VALUE:].T / np.sqrt(D) * 4 * FAST
 
 
-def find(p, score, v, answer):
-    """-log sum_i P(i | question) P(answer | i): teaches every key at once which questions it
-    can answer, from the answer alone. Nobody says which memory was the right one."""
+def find(p, score, v, answer, w):
+    """-log sum_i P(i | question) P(i was kept) P(answer | i): teaches every key at once which questions it
+    can answer, from the answer alone. Nobody says which memory was the right one.
+    Without P(kept) = g, only ratios of worth matter, and a price on storage makes the network
+    shrink all of them together (seen in training: g fell to .02 with recall unchanged)."""
     told = jax.nn.log_softmax(name(p, lin(p["tell"], norm(v))))                  # [N, 2, words]
     explains = told[:, 0, answer[:, 0]].T + told[:, 1, answer[:, 1]].T            # [Q, N]
-    return -jax.nn.logsumexp(jax.nn.log_softmax(score) + jax.lax.stop_gradient(explains), 1).mean()
+    return -jax.nn.logsumexp(jax.nn.log_softmax(score) + jax.lax.stop_gradient(explains)
+                                + jax.nn.log_sigmoid(w), 1).mean()
 
 
 def retell(p, text, v):
@@ -148,7 +151,7 @@ def loss(p, text, question, answer, price, own):
     logit = use(p, want, v[i], s, i)
     each = -jnp.take_along_axis(jax.nn.log_softmax(logit), answer[..., None], -1).sum((1, 2))
     right = (logit.argmax(-1) == answer).all(1).mean()
-    return each.mean() + .5 * retell(p, text, v) + find(p, score, v, answer) + price * jax.nn.sigmoid(w).mean(), (each.mean(), right, jax.nn.sigmoid(w).mean())
+    return each.mean() + .5 * retell(p, text, v) + find(p, score, v, answer, w) + price * jax.nn.sigmoid(w).mean(), (each.mean(), right, jax.nn.sigmoid(w).mean())
 
 
 write_fast = jax.jit(write)

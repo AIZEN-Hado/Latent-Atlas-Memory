@@ -19,3 +19,8 @@ must pass.
 6. It keeps at least 99% of facts and stores at most 1.2 times as many sentences as there are facts.
 7. A store of fixed size, the same keys and values in one matrix, falls at least 30 points behind
    at 10,000.
+
+Amended before any history over 4,096 sentences was run: the first training let the network
+shrink the worth of every memory together, as only ratios counted. `find` in `neural/model.py`
+now includes the probability that the memory was kept. The first network goes on from its last
+state for 1,000 steps with this change; the second is trained with it from the start.

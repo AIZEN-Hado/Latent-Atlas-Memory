@@ -13,8 +13,10 @@ from neural import model
 from neural.world import stream
 
 
-def main(out, steps, seed, longest, price=.05):
+def main(out, steps, seed, longest, start=None, price=.05):
     p, rng = model.init(jax.random.PRNGKey(seed)), np.random.default_rng(seed)
+    if start:
+        p = jax.tree.map(jnp.asarray, pickle.load(open(start, "rb")))
     opt = optax.chain(optax.clip_by_global_norm(1.), optax.adamw(
         optax.warmup_cosine_decay_schedule(0, 1.5e-3, 300, steps, 5e-5), weight_decay=.01))
     state = opt.init(p)
@@ -27,6 +29,7 @@ def main(out, steps, seed, longest, price=.05):
 
     began, logs = time.time(), []
     sizes, now, grown, charge = [n for n in (16, 512, 1024) if n <= longest], 0, 0, 0.
+    now = len(sizes) - 1 if start else 0
     for i in range(steps):
         n = sizes[now]
         many = 32 if n == 16 else 1                                   # several short histories, kept apart
@@ -52,5 +55,6 @@ if __name__ == "__main__":
     cli.add_argument("--steps", type=int, default=6000)
     cli.add_argument("--seed", type=int, default=0)
     cli.add_argument("--longest", type=int, default=1024)
+    cli.add_argument("--start", help="go on from this network")
     a = cli.parse_args()
-    main(a.out, a.steps, a.seed, a.longest)
+    main(a.out, a.steps, a.seed, a.longest, a.start)
