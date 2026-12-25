@@ -57,3 +57,14 @@ In the look-alike histories a quarter of the facts are followed by their swapped
 price of storage goes from .05 to .2. Nothing else changes. Seed 1 goes on from the second version
 for 1,500 steps; seed 3 is trained from the start for 4,500. Same seven marks, new test seed 300.
 Prediction: A-B against B-A under 2%, recall at 1,000,000 of at least 93%.
+
+## Third version: prediction failed, not tested further
+
+After 1,500 more steps full of swapped twins, A-B and B-A are still confused 48% of the time. So
+it is the design: a key was a sum over words that could all see each other. Stopped there.
+
+## Fourth version, frozen before it is trained
+
+The network reads each sentence left to right, as language models do. Practice and price as in
+the third version. Two seeds from the start (4 and 5), 4,500 steps each. Same seven marks, new
+test seed 400. Prediction: A-B against B-A under 2%, recall at 1,000,000 of at least 93%.

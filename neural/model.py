@@ -18,6 +18,7 @@ import numpy as np
 from neural.world import LENGTH, VALUE, VALUES, VOCAB
 
 D, HEADS, KEY, K = 128, 4, 64, 16
+LEFT = np.where(np.tri(LENGTH, dtype=bool), 0., -1e9).astype(np.float32)
 FAST = 10.                               # words are rare, so their vectors must move faster
 
 
@@ -64,8 +65,10 @@ def unit(x):
 
 def encode(p, text):
     x = FAST * p["tok"][text] + p["pos"]
+    # Left to right, as in a language model. Each word knows only those before it, so A-B and
+    # B-A cannot add up to the same key. Without this they did, however much it practised.
     for b in p["enc"]:
-        x = block(b, x)
+        x = block(b, x, LEFT)
     x = norm(x)
     att = jax.nn.softmax(p["pool"] @ x.swapaxes(-1, -2) / np.sqrt(D) * 4, -1)
     return (att @ x).reshape(*x.shape[:-2], 6 * D)
