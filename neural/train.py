@@ -13,7 +13,7 @@ from neural import model
 from neural.world import stream
 
 
-def main(out, steps, seed, longest, start=None, price=.05):
+def main(out, steps, seed, longest, start=None, price=.2):
     p, rng = model.init(jax.random.PRNGKey(seed)), np.random.default_rng(seed)
     if start:
         p = jax.tree.map(jnp.asarray, pickle.load(open(start, "rb")))

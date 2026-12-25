@@ -128,7 +128,8 @@ def test(p, d, slow=True):
     began = time.time()
     right["memory"] = ok(answer(p, want, v[keep], *nearest(p, q, k[keep], w[keep], model.K), keep))
     asking = (time.time() - began) / len(q)
-    right["all"] = ok(answer(p, want, v, *nearest(p, q, k, w, model.K), np.arange(len(k))))
+    if len(k) <= 200_000:                                     # too much memory here beyond that
+        right["all"] = ok(answer(p, want, v, *nearest(p, q, k, w, model.K), np.arange(len(k))))
     a = max(0, len(k) - model.K)
     right["window"] = ok(answer(p, want, v[a:], *nearest(p, q, k[a:], w[a:], model.K), np.arange(a, len(k))))
     x, y = k[keep], v[keep]
@@ -154,12 +155,13 @@ def main():
     cli.add_argument("--questions", type=int, default=1000)
     cli.add_argument("--same-words", action="store_true")
     cli.add_argument("--hot", type=float, default=.2)
+    cli.add_argument("--no-search", action="store_true", help="search does not depend on the network")
     cli.add_argument("--out")
     a = cli.parse_args()
     p, rows = pickle.load(open(a.model, "rb")), []
     for n in a.sizes:
         d = stream(np.random.default_rng([a.seed, n]), n, a.questions, hot=a.hot, same_words=a.same_words)
-        r = dict(n=n, **test(p, d))
+        r = dict(n=n, **test(p, d, not a.no_search))
         rows.append(r)
         print(f"--- {n:,} sentences, {r['facts']:,} facts; stored {r['stored']:.3f} (facts {r['facts_kept']:.3f}, "
               f"other {r['other_kept']:.4f}); write {r['seconds_to_write']:.0f}s, ask {1000 * r['seconds_per_question']:.1f}ms")

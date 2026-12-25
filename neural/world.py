@@ -67,7 +67,10 @@ def stream(rng, n, questions, share=.3, change=.2, repeat=.2, hot=0., same_words
         np.array(list(dict.fromkeys(rng.integers(0, RELATIONS * THINGS * THINGS, count * 2)))[:count])
     if near:
         nr, nt = near
-        keys = rng.permutation(nr * nt * nt)[:count]
+        keys = rng.permutation(nr * nt * nt)
+        twin = keys // nt ** 2 * nt ** 2 + keys % nt * nt + keys // nt % nt     # A-B becomes B-A
+        both = np.stack([keys, np.where(rng.random(len(keys)) < .25, twin, keys)], 1).ravel()
+        keys = both[np.sort(np.unique(both, return_index=True)[1])][:count]
         rel, thing = rng.permutation(RELATIONS)[:nr], rng.permutation(THINGS)[:nt]
         keys = (rel[keys // nt ** 2] * THINGS + thing[keys // nt % nt]) * THINGS + thing[keys % nt]
     facts = np.stack([keys // THINGS ** 2, keys // THINGS % THINGS, keys % THINGS], 1)

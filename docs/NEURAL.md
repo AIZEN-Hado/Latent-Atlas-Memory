@@ -44,3 +44,16 @@ Half of the practice histories now draw their facts from 16 to 48 things and 2 t
 Nothing else changes: same network, same longest practice history (1,024). Two seeds, from the
 start, 4,500 steps each. Same seven marks, new test seed 200. Prediction: A-B against B-A
 confusion falls under 1%, and recall at 1,000,000 passes 85%.
+
+## Second version, seed 1: better, still misses
+
+1,000: 100.0. 10,000: 99.6. 100,000: 97.7. 1,000,000: 87.7. Mark 1 passes. Mark 2 fails by 2.3
+points, and mark 6 fails (it stores 19% of the filler). The prediction about A-B against B-A
+failed: still 50% confused, as such twins stayed rare in practice. Seed 2 was not trained.
+
+## Third version, frozen before it is trained
+
+In the look-alike histories a quarter of the facts are followed by their swapped twin, and the
+price of storage goes from .05 to .2. Nothing else changes. Seed 1 goes on from the second version
+for 1,500 steps; seed 3 is trained from the start for 4,500. Same seven marks, new test seed 300.
+Prediction: A-B against B-A under 2%, recall at 1,000,000 of at least 93%.
