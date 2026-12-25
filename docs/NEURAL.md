@@ -105,3 +105,26 @@ shrinking together), and reading left to right (58% and 88% to 99% at 1,000,000)
   compared; this network is in effect a trained one, joined to its writer and reader.
 - Stored keys and values with nearest-neighbour lookup is known from Memorizing Transformers
   (2022). Learning to find from answers alone is known from REALM and RAG (2020).
+
+# Joining facts, "I do not know" and merging
+
+`neural/world2.py`, `model2.py`, `train2.py`, `merge.py`, `long2.py`. Some facts now point at
+others, and some questions need two facts or have no answer. The network gets final answers and
+how many reads a question takes, never which facts were needed.
+
+What did not work first, on the way: with nothing else said, it guessed the second fact from its
+own half of the question and never used the first (it found the first in 0.7% of cases). That
+passes for skill in short histories. Decoys, a first question of its own that starts out vague,
+and turning what was found back into words fixed it (90% after 400 steps).
+
+## Pass marks, written before any history over 1,024 sentences was run
+
+Trained on at most 1,024 sentences, from the weights of the fourth version. Two seeds. Test seed
+500; 2,000 questions, 800 of them joining two facts; sizes 1,000 to 1,000,000. Each seed must pass.
+
+1. One fact, answer exists: at least 95% at 1,000,000.
+2. Two facts, answer exists: at least 90% at 100,000 and 85% at 1,000,000.
+3. No answer exists: it says so in at least 90% at 1,000,000, and says so wrongly in at most 5%.
+4. It keeps at least 99% of facts and at most 1% of the rest.
+5. Merging: facts corrected more than 16 times, at least 90% at 100,000 (`--often`).
+6. Merging costs at most 1 point on marks 1 and 2, and searches at least 15% fewer memories.
