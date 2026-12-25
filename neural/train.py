@@ -33,7 +33,9 @@ def main(out, steps, seed, longest, start=None, price=.05):
     for i in range(steps):
         n = sizes[now]
         many = 32 if n == 16 else 1                                   # several short histories, kept apart
-        d = [stream(rng, n, max(1, 512 // many), hot=.2, share=.7 if n == 512 else .3) for _ in range(many)]
+        # one history in two draws its facts from few things: A-B next to B-A, A-C and so on
+        near = (int(rng.integers(2, 9)), int(rng.integers(16, 49))) if n > 16 and rng.random() < .5 else None
+        d = [stream(rng, n, max(1, 512 // many), hot=.2, share=.7 if n == 512 else .3, near=near) for _ in range(many)]
         text, question, answer = (np.concatenate([x[k] for x in d]) for k in ("text", "ask", "answer"))
         own = np.where(np.repeat(np.arange(many), max(1, 512 // many))[:, None] == np.repeat(np.arange(many), n), 0, -1e4)
         # a longer history, and then a cost for keeping things, only once this one is recalled

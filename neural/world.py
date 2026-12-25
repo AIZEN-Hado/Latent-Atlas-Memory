@@ -39,9 +39,11 @@ def words(rng, facts, form=None):
                      THING + facts[:, 2] * THING_WORDS + b], 1)
 
 
-def stream(rng, n, questions, share=.3, change=.2, repeat=.2, hot=0., same_words=False):
+def stream(rng, n, questions, share=.3, change=.2, repeat=.2, hot=0., same_words=False,
+           near=None):
     """n sentences and questions about them. hot: this share of changes goes to one in 100
-    of the facts, so some facts are corrected many times."""
+    of the facts, so some facts are corrected many times. near: (relations, things) to draw all
+    facts of this history from, so that a short history has the look-alikes of a long one."""
     kind = rng.choice(3, n, p=[share, (1 - share) / 2, (1 - share) / 2])     # fact, boiler, chatter
     kind[0] = 0
     text = np.empty((n, LENGTH), np.int32)
@@ -63,6 +65,11 @@ def stream(rng, n, questions, share=.3, change=.2, repeat=.2, hot=0., same_words
     count = ids.max() + 1
     keys = rng.choice(RELATIONS * THINGS * THINGS, count, replace=False) if count > 200_000 else \
         np.array(list(dict.fromkeys(rng.integers(0, RELATIONS * THINGS * THINGS, count * 2)))[:count])
+    if near:
+        nr, nt = near
+        keys = rng.permutation(nr * nt * nt)[:count]
+        rel, thing = rng.permutation(RELATIONS)[:nr], rng.permutation(THINGS)[:nt]
+        keys = (rel[keys // nt ** 2] * THINGS + thing[keys // nt % nt]) * THINGS + thing[keys % nt]
     facts = np.stack([keys // THINGS ** 2, keys // THINGS % THINGS, keys % THINGS], 1)
     said = rng.integers(0, VALUES, (f, 2))
     order = np.lexsort((np.arange(f), ids))                  # by fact, then by time

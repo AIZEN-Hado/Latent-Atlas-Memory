@@ -24,3 +24,23 @@ Amended before any history over 4,096 sentences was run: the first training let 
 shrink the worth of every memory together, as only ratios counted. `find` in `neural/model.py`
 now includes the probability that the memory was kept. The first network goes on from its last
 state for 1,000 steps with this change; the second is trained with it from the start.
+
+## First network: misses
+
+| Sentences | Memory | Word search, perfect reader | The same with a perfect dictionary |
+|---|---|---|---|
+| 1,000 | 100.0 | 46.4 | 100.0 |
+| 10,000 | 98.2 | 33.1 | 99.9 |
+| 100,000 | 90.6 | 25.2 | 99.4 |
+| 1,000,000 | 57.6 | see below | |
+
+Marks 1 and 2 fail. Reason, measured directly: the key of a fact about A and B equals the key of
+the same fact about B and A (confused 51% of the time), and a few things are nearly the same to it.
+A history of 1,024 sentences almost never holds such twins, so nothing taught the difference.
+
+## Second version, frozen before it is trained
+
+Half of the practice histories now draw their facts from 16 to 48 things and 2 to 8 relations.
+Nothing else changes: same network, same longest practice history (1,024). Two seeds, from the
+start, 4,500 steps each. Same seven marks, new test seed 200. Prediction: A-B against B-A
+confusion falls under 1%, and recall at 1,000,000 passes 85%.
