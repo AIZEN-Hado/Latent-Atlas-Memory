@@ -24,10 +24,16 @@ CHUNK = 8192
 
 
 def chunks(f, p, x):
-    pad = -len(x) % CHUNK
-    x = np.concatenate([x, np.zeros((pad, LENGTH), x.dtype)])
-    out = [f(p, x[i:i + CHUNK]) for i in range(0, len(x), CHUNK)]
-    return [np.concatenate([np.asarray(o[j]) for o in out])[:len(x) - pad] for j in range(len(out[0]))]
+    """Run f on x in parts of one size, straight into arrays of the final size."""
+    done = None
+    for a in range(0, len(x), CHUNK):
+        part = x[a:a + CHUNK]
+        got = f(p, np.concatenate([part, np.zeros((CHUNK - len(part), LENGTH), x.dtype)]))
+        if done is None:
+            done = [np.empty((len(x), *g.shape[1:]), np.float32) for g in got]
+        for d, g in zip(done, got):
+            d[a:a + len(part)] = np.asarray(g)[:len(part)]
+    return done
 
 
 def top(score, k):
@@ -36,9 +42,9 @@ def top(score, k):
     return i, np.take_along_axis(score, i, 1)
 
 
-def nearest(p, q, k, w, size, part=128):
+def nearest(p, q, k, w, size, part=32):
     beta = float(np.exp(p["beta"]))
-    log_w = -np.logaddexp(0, -w)
+    log_w = -np.logaddexp(0, -w).astype(np.float32)
     found = [top(beta * q[a:a + part] @ k.T + log_w, size) for a in range(0, len(q), part)]
     return np.concatenate([f[0] for f in found]), np.concatenate([f[1] for f in found])
 
@@ -65,7 +71,9 @@ def search(d, text, question, size):
     from collections import defaultdict
     index = defaultdict(list)
     wanted = set(question[question >= FILL].tolist())
-    rows, cols = np.nonzero(np.isin(text, list(wanted)))
+    asked = np.zeros(VALUE + 10_000, bool)
+    asked[list(wanted)] = True
+    rows, cols = np.nonzero(asked[text])
     for r, w in zip(rows.tolist(), text[rows, cols].tolist()):
         if not index[w] or index[w][-1] != r:
             index[w].append(r)
@@ -107,7 +115,11 @@ def read_perfectly(d, hits):
 
 
 def test(p, d, slow=True):
-    right, began = {}, time.time()
+    right = {}
+    if slow:
+        right["search"] = read_perfectly(d, search(d, d["text"], d["ask"], model.K))
+        right["search+"] = read_perfectly(d, search(d, one_word(d["text"]), one_word(d["ask"]), model.K))
+    began = time.time()
     k, v, w = chunks(model.write_fast, p, d["text"])
     writing = time.time() - began
     q, want = map(np.asarray, model.ask_fast(p, d["ask"]))
@@ -119,14 +131,11 @@ def test(p, d, slow=True):
     right["all"] = ok(answer(p, want, v, *nearest(p, q, k, w, model.K), np.arange(len(k))))
     a = max(0, len(k) - model.K)
     right["window"] = ok(answer(p, want, v[a:], *nearest(p, q, k[a:], w[a:], model.K), np.arange(a, len(k))))
-    x, y = k[keep].astype(np.float64), v[keep].astype(np.float64)
-    m = np.linalg.solve(x.T @ x + 1e-2 * np.eye(x.shape[1]), x.T @ y).astype(np.float32)
+    x, y = k[keep], v[keep]
+    m = np.linalg.solve((x.T @ x).astype(np.float64) + 1e-2 * np.eye(x.shape[1]), x.T @ y).astype(np.float32)
     recalled = np.repeat((q @ m)[:, None], model.K, 1)
     right["fixed"] = ok(np.asarray(model.use_fast(p, want, recalled, np.tile([0.] + [-1e4] * (model.K - 1), (len(q), 1)).astype(np.float32),
                                                   np.tile(np.arange(model.K), (len(q), 1)))).argmax(-1))
-    if slow:
-        right["search"] = read_perfectly(d, search(d, d["text"], d["ask"], model.K))
-        right["search+"] = read_perfectly(d, search(d, one_word(d["text"]), one_word(d["ask"]), model.K))
     kinds = dict(now=~d["before"] & (d["many"] == 1), corrected=~d["before"] & (d["many"] > 1),
                  before=d["before"], many=d["many"] > model.K)
     out = {m: dict(all=float(r.mean()), **{n: float(r[s].mean()) if s.any() else None for n, s in kinds.items()})
