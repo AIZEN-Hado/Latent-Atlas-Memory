@@ -166,3 +166,20 @@ end. G-MemLLM (2602.00015): gated latent slots of fixed number. So memory as vec
 retrieval and two steps are not new. Candidates for what is: practice on look-alikes so that short
 training carries to histories 1,000 times longer, counting P(kept), and merging without labels by
 two causes. Each needs a proper literature check and a test on real text.
+
+## The fair rival: search that looks twice (`neural/rival.py`)
+
+Joined questions, percent right, 300 a size, test seed 500. The agent splits the question and reads
+perfectly. Added after the frozen test, so not one of its marks.
+
+| Sentences | Our memory | Two looks, plain words | Two looks, perfect dictionary |
+|---|---|---|---|
+| 1,000 | 96.9 / 100.0 | 48.3 | 100.0 |
+| 10,000 | 100.0 / 99.4 | 19.3 | 100.0 |
+| 100,000 | 99.2 / 100.0 | 11.0 | 100.0 |
+| 1,000,000 | 99.3 / 99.6 | 6.3 | 99.3 |
+
+So the network ties with an ideal search agent that is handed the meaning of every word, and
+beats one that is not. What it adds is learning those meanings, and what to look for next, from
+answers alone. The 3.0 for search with one look overstated the lead. On real text the rival to beat
+is a language model searching with good embeddings.
