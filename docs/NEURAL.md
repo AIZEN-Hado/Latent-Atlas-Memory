@@ -128,3 +128,41 @@ Trained on at most 1,024 sentences, from the weights of the fourth version. Two 
 4. It keeps at least 99% of facts and at most 1% of the rest.
 5. Merging: facts corrected more than 16 times, at least 90% at 100,000 (`--often`).
 6. Merging costs at most 1 point on marks 1 and 2, and searches at least 15% fewer memories.
+
+## Result: both networks pass all six marks
+
+Percent right, test seed 500, 2,000 questions a size, after merging. Trained on at most 1,024
+sentences. Search has a perfect dictionary and a perfect reader and gets one look (300 questions).
+
+| Sentences | One fact | Two facts | No answer | Search, one fact | Search, two facts |
+|---|---|---|---|---|---|
+| 1,000 | 100.0 / 100.0 | 96.9 / 100.0 | 100.0 / 100.0 | 100.0 | 99.3 |
+| 10,000 | 100.0 / 99.7 | 100.0 / 99.4 | 100.0 / 99.7 | 100.0 | 70.7 |
+| 100,000 | 100.0 / 99.7 | 99.2 / 100.0 | 99.2 / 99.7 | 99.7 | 16.7 |
+| 1,000,000 | 99.5 / 99.9 | 99.3 / 99.6 | 96.1 / 98.3 | 93.3 | 3.0 |
+
+- It wrongly says "unknown" for at most 0.1% of single questions at any size.
+- Every fact is kept and nothing else. Merging leaves 73% of the memories to be searched (45% when
+  facts change often) and finds 183,941 and 182,496 groups where there are 179,878.
+- Facts corrected more than 16 times, 192 questions over five histories: 17.2 / 20.3 before
+  merging, 100.0 / 100.0 after. (The frozen mark used the first history, 30 questions.)
+- Merging takes about four minutes at 300,000 memories, comparing all pairs on two CPU cores.
+
+## What is not shown
+
+- The language is still invented and simple. No real text, no code, no open model yet.
+- Two facts, never three. It is told how many reads a question takes while learning.
+- Search could also look twice. A search agent that reads, thinks and searches again was not
+  compared, and is the fair rival for joined questions.
+- "Search" here fails on size only for joined questions; for one fact it stays above 93%.
+- The question types were chosen to exercise what was built.
+
+## Related work found on 25 December 2026
+
+Not read in full. Memorilla (arXiv 2610.21375): a trained module attends over a growing store of
+vectors for a frozen language model. ElasticMem (2605.30690): stored keys and latent contents, with
+learned retrieval. MemReasoner (2503.07903): two-step questions and longer contexts, trained end to
+end. G-MemLLM (2602.00015): gated latent slots of fixed number. So memory as vectors, learned
+retrieval and two steps are not new. Candidates for what is: practice on look-alikes so that short
+training carries to histories 1,000 times longer, counting P(kept), and merging without labels by
+two causes. Each needs a proper literature check and a test on real text.

@@ -20,3 +20,5 @@
 - State: memory inside a small network (`neural/`, `docs/NEURAL.md`). Fourth version passes all seven frozen marks on two seeds: 99% recall at 1,000,000 sentences after training on 1,024. Three earlier versions missed; reasons recorded.
 - The project is an architecture any agent can use, inside or outside a model. It is not a Claude Code tool.
 - Next: merging, "I do not know", facts that must be joined, then real text in an open model (needs a GPU).
+- State: the network now joins two facts, says "unknown" and merges (`neural/model2.py`, `merge.py`). Two seeds pass all six frozen marks up to 1,000,000 sentences.
+- Next: real text with a small open model (needs a GPU and the owner's yes on cost), against a search agent that may look twice and against Memorilla-style memory.

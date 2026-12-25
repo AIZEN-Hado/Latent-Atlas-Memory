@@ -1,0 +1,100 @@
+[
+ {
+  "n": 1000000,
+  "facts": 300237,
+  "facts_kept": 1.0,
+  "other_kept": 0.0,
+  "memory": {
+   "one": [
+    0.9929,
+    981
+   ],
+   "now": [
+    0.9919,
+    738
+   ],
+   "before": [
+    0.9959,
+    243
+   ],
+   "joined": [
+    0.994,
+    663
+   ],
+   "unknown": [
+    0.9831,
+    356
+   ],
+   "unknown_one": [
+    0.9909,
+    219
+   ],
+   "unknown_joined": [
+    0.9708,
+    137
+   ],
+   "often": [
+    0.375,
+    8
+   ],
+   "said_unknown_wrongly": 0.0,
+   "reads_right": 1.0
+  },
+  "merging": {
+   "seconds": 231.6,
+   "searched": 0.7314787984159181,
+   "groups": 182496,
+   "true_groups": 179878,
+   "fit": {
+    "mean": [
+     0.8705,
+     0.9932
+    ],
+    "spread": [
+     0.0463,
+     0.0035
+    ],
+    "share": [
+     0.6114,
+     0.3886
+    ]
+   }
+  },
+  "merged": {
+   "one": [
+    0.999,
+    981
+   ],
+   "now": [
+    0.9986,
+    738
+   ],
+   "before": [
+    1.0,
+    243
+   ],
+   "joined": [
+    0.9955,
+    663
+   ],
+   "unknown": [
+    0.9831,
+    356
+   ],
+   "unknown_one": [
+    0.9909,
+    219
+   ],
+   "unknown_joined": [
+    0.9708,
+    137
+   ],
+   "often": [
+    1.0,
+    8
+   ],
+   "said_unknown_wrongly": 0.0,
+   "reads_right": 1.0
+  }
+ }
+]
