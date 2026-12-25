@@ -1,4 +1,4 @@
-"""Histories far longer than in training: python -m neural.test_long MODEL [--sizes ...] [--seed S]
+"""Histories far longer than in training: python -m neural.long MODEL [--sizes ...] [--seed S]
 
 Every method answers the same questions from the same history.
     memory      the network: fixed working size, its own store

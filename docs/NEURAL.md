@@ -98,6 +98,8 @@ shrinking together), and reading left to right (58% and 88% to 99% at 1,000,000)
   unlimited exact facts.
 - Facts corrected more than 16 times are few in the test (6 to 14 questions) and do worse, 50 to
   80%. Merging of memories is not built yet.
+- When questions reuse the words of the facts, plain word search does as well: 99.8 against 99.6
+  at 100,000. The gain is in meaning, corrections and living inside the network, not in lookup.
 - Mark 7 is weak evidence: the fixed-size store was not trained for that job.
 - Word search fails here mainly because questions use other words. An embedding search was not
   compared; this network is in effect a trained one, joined to its writer and reader.
