@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1000000,
+  "right": {
+   "memory": {
+    "all": 0.993,
+    "now": 1.0,
+    "corrected": 0.9915254237288136,
+    "before": 0.9844961240310077,
+    "many": 0.5
+   },
+   "window": {
+    "all": 0.0,
+    "now": 0.0,
+    "corrected": 0.0,
+    "before": 0.0,
+    "many": 0.0
+   },
+   "fixed": {
+    "all": 0.0,
+    "now": 0.0,
+    "corrected": 0.0,
+    "before": 0.0,
+    "many": 0.0
+   }
+  },
+  "stored": 0.299952,
+  "facts_kept": 1.0,
+  "other_kept": 0.00022564788076651727,
+  "facts": 299794,
+  "seconds_to_write": 116.51356148719788,
+  "seconds_per_question": 0.0033017098903656006,
+  "most_changes": 72
+ }
+]

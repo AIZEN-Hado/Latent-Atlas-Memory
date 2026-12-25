@@ -1,0 +1,56 @@
+[
+ {
+  "n": 100000,
+  "right": {
+   "search": {
+    "all": 0.998,
+    "now": 0.9974937343358395,
+    "corrected": 1.0,
+    "before": 0.9959183673469387,
+    "many": 0.875
+   },
+   "search+": {
+    "all": 0.998,
+    "now": 0.9974937343358395,
+    "corrected": 1.0,
+    "before": 0.9959183673469387,
+    "many": 0.875
+   },
+   "memory": {
+    "all": 0.996,
+    "now": 1.0,
+    "corrected": 0.9971910112359551,
+    "before": 0.9877551020408163,
+    "many": 0.5
+   },
+   "all": {
+    "all": 0.996,
+    "now": 1.0,
+    "corrected": 0.9971910112359551,
+    "before": 0.9877551020408163,
+    "many": 0.5
+   },
+   "window": {
+    "all": 0.0,
+    "now": 0.0,
+    "corrected": 0.0,
+    "before": 0.0,
+    "many": 0.0
+   },
+   "fixed": {
+    "all": 0.0,
+    "now": 0.0,
+    "corrected": 0.0,
+    "before": 0.0,
+    "many": 0.0
+   }
+  },
+  "stored": 0.30108,
+  "facts_kept": 1.0,
+  "other_kept": 1.4307584450517219e-05,
+  "facts": 30107,
+  "seconds_to_write": 13.813753843307495,
+  "seconds_per_question": 0.0008545658588409424,
+  "most_changes": 54
+ }
+]

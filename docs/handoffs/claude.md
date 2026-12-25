@@ -17,3 +17,6 @@
 - State: digest on arrival (`atlas/digest.py`, `atlas/shorten.py`, `docs/DIGEST.md`). Held out on 7 projects: five of six conditions pass, test names miss when more than 30 tests fail. The hook has run inside the real Claude Code with a stand-in API.
 - Next: the same for files the agent reads, then a comparison with RTK, then `everythingClaudeMOD` (nothing pushed there; needs the owner's yes).
 - State: useful rules and warnings from Interizon collected in `docs/FROM_INTERIZON.md`. Owner is considering a move to memory inside a model.
+- State: memory inside a small network (`neural/`, `docs/NEURAL.md`). Fourth version passes all seven frozen marks on two seeds: 99% recall at 1,000,000 sentences after training on 1,024. Three earlier versions missed; reasons recorded.
+- The project is an architecture any agent can use, inside or outside a model. It is not a Claude Code tool.
+- Next: merging, "I do not know", facts that must be joined, then real text in an open model (needs a GPU).

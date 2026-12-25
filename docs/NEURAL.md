@@ -68,3 +68,38 @@ it is the design: a key was a sum over words that could all see each other. Stop
 The network reads each sentence left to right, as language models do. Practice and price as in
 the third version. Two seeds from the start (4 and 5), 4,500 steps each. Same seven marks, new
 test seed 400. Prediction: A-B against B-A under 2%, recall at 1,000,000 of at least 93%.
+
+## Fourth version: passes all seven marks, both seeds
+
+Recall in percent, 1,000 questions each, test seed 400. Trained on at most 1,024 sentences.
+
+| Sentences | Seed 4 | Seed 5 | Word search, perfect reader | The same with a perfect dictionary |
+|---|---|---|---|---|
+| 1,000 | 99.7 | 100.0 | 45.3 | 100.0 |
+| 10,000 | 100.0 | 99.8 | 31.7 | 99.6 |
+| 100,000 | 99.9 | 99.7 | 24.7 | 99.7 |
+| 1,000,000 | 99.2 | 99.3 | 12.7 | 97.9 |
+
+- It keeps every fact and stores 30.0% of the sentences; 30.0% are facts.
+- Corrected facts at 100,000: now 100.0 and 99.4, before 99.6 and 99.6.
+- A-B against B-A: 0.18% confused, both seeds.
+- A question takes about 3.5 ms at 1,000,000 on two CPU cores, with an exact scan of the store.
+
+What made the difference, in order: the find equation (recall 13% to 83% after the same steps),
+practice on dense look-alikes (5% to 97% on 1,024 sentences), counting P(kept) (stops all worths
+shrinking together), and reading left to right (58% and 88% to 99% at 1,000,000).
+
+## Limits
+
+- An invented language: 12-word sentences, one fact each, a fixed form. Not real text or code.
+- One step only: no answer needs two facts joined.
+- Every question has an answer. It has not been taught to say "I do not know".
+- The store grows with what is kept. Only the working size is fixed; no fixed size can hold
+  unlimited exact facts.
+- Facts corrected more than 16 times are few in the test (6 to 14 questions) and do worse, 50 to
+  80%. Merging of memories is not built yet.
+- Mark 7 is weak evidence: the fixed-size store was not trained for that job.
+- Word search fails here mainly because questions use other words. An embedding search was not
+  compared; this network is in effect a trained one, joined to its writer and reader.
+- Stored keys and values with nearest-neighbour lookup is known from Memorizing Transformers
+  (2022). Learning to find from answers alone is known from REALM and RAG (2020).
