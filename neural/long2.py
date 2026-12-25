@@ -106,11 +106,16 @@ def main():
         r = dict(n=n)
         if not a.no_search:
             r["search+"] = perfect_search(d)
-        k, v, w = chunks(model.write_fast, p, d["text"])
-        keep, fact = w > 0, d["kind"] == 0
+        ks, vs, ws, keep, fact = [], [], [], [], d["kind"] == 0
+        for b in range(0, n, 2 ** 16):                      # only what is worth keeping is held
+            k, v, w = chunks(model.write_fast, p, d["text"][b:b + 2 ** 16])
+            keep.append(w > 0)
+            for all_, x in ((ks, k), (vs, v), (ws, w)):
+                all_.append(x[w > 0])
+        k, v, w, keep = map(np.concatenate, (ks, vs, ws, keep))
+        del ks, vs, ws
         r.update(facts=int(fact.sum()), facts_kept=float(keep[fact].mean()), other_kept=float(keep[~fact].mean()))
         at = np.flatnonzero(keep)
-        k, v, w = k[at], v[at], w[at]
         said, says = retold(p, v)
         r["memory"] = marks(d, *answer(p, d, k, v, w, said, at))
         began = time.time()

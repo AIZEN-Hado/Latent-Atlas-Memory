@@ -38,7 +38,7 @@ def chunks(f, p, x):
 
 def top(score, k):
     k = min(k, score.shape[1])
-    i = np.argpartition(-score, k - 1, 1)[:, :k]
+    i = np.argpartition(-score, k - 1, 1)[:, :k].copy()       # a view would keep all of it alive
     return i, np.take_along_axis(score, i, 1)
 
 
